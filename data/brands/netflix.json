@@ -4,66 +4,51 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "OTT",
-  "description": "Netflix, Inc. is a global streaming-entertainment provider offering subscription-based video on demand, television series, films, documentaries, and mobile games.",
-  "last_refreshed": "2026-11-27T13:05:34.875Z",
+  "description": "Netflix, Inc. is a standalone public entertainment company providing subscription-based video streaming, video gaming, and digital content services worldwide.",
+  "last_refreshed": "2026-11-29T12:23:44.483Z",
   "stock": {
     "applicable": true,
-    "value": 59.41,
+    "value": 60.93,
     "currency": "USD",
     "ticker": "NFLX",
-    "as_of": "2026-11-27",
-    "note": "Reflects Netflix, Inc. closing stock price on NASDAQ.",
+    "as_of": null,
+    "note": "Reflects Netflix, Inc. (NASDAQ: NFLX) stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
     "value": 45180000000,
     "currency": "USD",
-    "period": "FY 2025",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "The Wall Street Journal",
-      "url": "https://www.wsj.com/market-data/stock/nflx",
-      "date": "2026-11-27"
+      "name": "Netflix",
+      "url": "https://tavily.com/knowledge/company/NIwgV0rP9so8",
+      "date": ""
     }
   },
   "operating_profit": {
     "value": 13330000000,
     "currency": "USD",
-    "period": "FY 2025",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Netflix Knowledge Base",
+      "name": "Netflix",
       "url": "https://tavily.com/knowledge/company/NIwgV0rP9so8",
-      "date": "2026-11-27"
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of Revenue",
-        "value": 23270000000,
-        "confidence": "modeled"
-      },
-      {
-        "label": "Operating Expenses",
-        "value": 8580000000,
-        "confidence": "modeled"
-      }
-    ],
+    "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
     "value_low": 3614400000,
     "value_high": 4518000000,
     "currency": "USD",
-    "period": "FY 2025",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard OTT streaming benchmark of 8% to 10% marketing-to-revenue ratio applied against Netflix's reported FY 2025 revenue of $45.18 billion.",
-    "source": {
-      "name": "The Wall Street Journal",
-      "url": "https://www.wsj.com/market-data/stock/nflx",
-      "date": "2026-11-27"
-    }
+    "derivation": "Estimated at 8% to 10% of reported annual revenue ($45.18B USD), aligned with standard marketing-to-revenue reinvestment benchmark ratios for global OTT streaming platforms.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -201,27 +186,27 @@
   },
   "business_updates": [
     {
-      "headline": "Netflix purchases Radford Studio Center",
-      "date": "2026-11-25",
+      "headline": "Netflix announced plans to reduce approximately 1,000 corporate positions globally amid organizational shifts.",
+      "date": "",
       "source": {
-        "name": "Robinhood",
-        "url": "https://robinhood.com/us/en/stocks/NFLX"
+        "name": "TradingKey",
+        "url": "https://tradingkey.com/markets/stocks/nasdaq-nflx"
       }
     },
     {
-      "headline": "Netflix Q3 2026 advertising revenue grows over 80% with double-digit growth objectives maintained",
-      "date": "2026-10-21",
+      "headline": "Evercore ISI reported Netflix ad-supported tier reaches roughly 94 million monthly active users globally.",
+      "date": "",
+      "source": {
+        "name": "CryptoRank.io",
+        "url": "https://cryptorank.io/news/feed/b0200-netflix-stock-why-are-nflx-shares-down-this-week"
+      }
+    },
+    {
+      "headline": "Netflix Q3 2026 earnings showed advertising growth of over 80% with revenue in India up nearly 20%.",
+      "date": "",
       "source": {
         "name": "TradingKey",
         "url": "https://www.tradingkey.com/markets/stocks/nasdaq-nflx"
-      }
-    },
-    {
-      "headline": "Netflix announces plans to reduce approximately 1,000 corporate positions globally",
-      "date": "2026-10-15",
-      "source": {
-        "name": "TradingKey",
-        "url": "http://www.tradingkey.com/markets/stocks/nasdaq-nflx"
       }
     }
   ]

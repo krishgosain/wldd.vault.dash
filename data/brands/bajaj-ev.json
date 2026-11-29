@@ -4,37 +4,37 @@
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
   "category": "Auto / EV",
-  "description": "Bajaj EV is the electric vehicle business line of Bajaj Auto Ltd., encompassing electric two-wheelers (such as the Chetak EV scooter) and electric three-wheelers.",
-  "last_refreshed": "2026-11-28T12:11:08.354Z",
+  "description": "Bajaj EV is the electric vehicle division of publicly listed manufacturer Bajaj Auto Ltd., producing electric two- and three-wheelers including the Chetak scooter line.",
+  "last_refreshed": "2026-11-29T12:30:58.065Z",
   "stock": {
     "applicable": false,
     "value": 10485,
     "currency": "INR",
     "ticker": "BAJAJ-AUTO.NS",
-    "as_of": "2026-11-27",
-    "note": "Reflects parent company Bajaj Auto Ltd. (BAJAJ-AUTO.NS), not Bajaj EV specifically.",
+    "as_of": "2026-11-29",
+    "note": "Reflects parent company Bajaj Auto Ltd., as Bajaj EV is not separately listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 587324800000,
+    "value": 650872200000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance / Bajaj Auto Financials",
-      "url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS",
-      "date": "2026-03-31"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/bajaj-auto-limited-share-price/INE917I01010",
+      "date": "2026-11-29"
     }
   },
   "operating_profit": {
-    "value": 120190000000,
+    "value": 139515400000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Finology Ticker",
-      "url": "https://ticker.finology.in/company/BAJAJ-AUTO",
-      "date": "2026-03-31"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/bajaj-auto-limited-share-price/INE917I01010",
+      "date": "2026-11-29"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 2936000000,
-    "value_high": 4405000000,
+    "value_low": 9763000000,
+    "value_high": 16270000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a category-typical EV marketing-to-revenue benchmark of 2.0% to 3.0% against Bajaj EV's estimated domestic revenue contribution (~25% of parent Bajaj Auto's FY2026 revenue of Rs 58,732 crore, amounting to ~Rs 14,683 crore).",
+    "derivation": "Modeled by applying a standard automotive industry ad-spend ratio of 1.5% to 2.5% against Bajaj Auto's reported FY2026 revenue of ₹65,087.22 crore.",
     "source": null
   },
   "trend_history": {
@@ -105,7 +105,15 @@
         "value": 11210.5
       },
       {
+        "date": "2026-11-25",
+        "value": 10868
+      },
+      {
         "date": "2026-11-27",
+        "value": 10485
+      },
+      {
+        "date": "2026-11-29",
         "value": 10485
       }
     ],
@@ -132,11 +140,11 @@
       },
       {
         "period": "FY2024",
-        "value": 448704300000
+        "value": 463064500000
       },
       {
         "period": "FY2025",
-        "value": 509945500000
+        "value": 524689600000
       },
       {
         "period": "FY2025 (EV segment)",
@@ -144,7 +152,7 @@
       },
       {
         "period": "FY2026",
-        "value": 587324800000
+        "value": 650872200000
       },
       {
         "period": "Jun 2026",
@@ -162,27 +170,19 @@
   },
   "business_updates": [
     {
-      "headline": "EV portfolio contributes approximately 25% of Bajaj Auto's domestic revenue in early 2026",
-      "date": "2026-01-01",
-      "source": {
-        "name": "Trendlyne",
-        "url": "https://trendlyne.com/equity/144/BAJAJ-AUTO/bajaj-auto-ltd"
-      }
-    },
-    {
-      "headline": "Chetak EV volumes reached 260,033 units in FY2025, a 125% YoY increase",
-      "date": "2025-03-31",
-      "source": {
-        "name": "Trendlyne",
-        "url": "https://trendlyne.com/equity/144/BAJAJ-AUTO/bajaj-auto-ltd"
-      }
-    },
-    {
-      "headline": "Bajaj Auto deepens EV push with electric motorcycle plans and Chetak portfolio expansion",
-      "date": "2026-01-01",
+      "headline": "India's Bajaj Auto deepens EV push with motorcycle plans, Chetak expansion",
+      "date": "2026-11-27",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/latest-news"
+      }
+    },
+    {
+      "headline": "Bajaj Auto reports record quarterly performance driven by strong growth in exports, premium motorcycles, and EVs",
+      "date": "2026-10-15",
+      "source": {
+        "name": "StockAnalysis",
+        "url": "https://stockanalysis.com/quote/nse/BAJAJ_AUTO"
       }
     }
   ]

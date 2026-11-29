@@ -4,14 +4,14 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify is a public standalone audio streaming service providing subscription and ad-supported music, podcasts, and audiobooks.",
-  "last_refreshed": "2026-11-27T13:05:13.917Z",
+  "description": "Spotify is an audio streaming service provider offering subscription-based music and podcast streaming as well as ad-supported listening.",
+  "last_refreshed": "2026-11-29T12:23:17.814Z",
   "stock": {
     "applicable": true,
     "value": 616.99,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": "2026-11-25",
+    "as_of": "2026-11-29",
     "note": "Reflects Spotify Technology S.A. share price on the NYSE.",
     "confidence": "disclosed"
   },
@@ -21,7 +21,7 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Spotify stock: what moves SPOT shares",
+      "name": "Akka",
       "url": "https://www.akka.app/post/spotify-stock",
       "date": "2026-10-22"
     }
@@ -32,7 +32,7 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Spotify stock: what moves SPOT shares",
+      "name": "Akka",
       "url": "https://www.akka.app/post/spotify-stock",
       "date": "2026-10-22"
     }
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 397500000,
+    "value_low": 397520000,
     "value_high": 496900000,
     "currency": "EUR",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled as 8% to 10% of Q3 2026 revenue (€4.969 billion), matching standard sales and marketing expenditure ratios for mature global audio streaming platforms.",
+    "derivation": "Calculated by applying an industry-standard 8% to 10% sales and marketing expense ratio for global audio/media streaming services to Spotify's Q3 2026 revenue of €4,969 million.",
     "source": null
   },
   "trend_history": {
@@ -127,6 +127,10 @@
       {
         "date": "2026-11-27",
         "value": 616.99
+      },
+      {
+        "date": "2026-11-29",
+        "value": 616.99
       }
     ],
     "revenue": [
@@ -196,7 +200,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 4530000000
+        "value": 4533000000
       },
       {
         "period": "Q2 2026",
@@ -218,19 +222,19 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify reports Q3 2026 revenue of €4,969M and operating income of €672M",
+      "headline": "Spotify reported third-quarter 2026 revenue of €4.969 billion and operating income of €672 million with paid subscribers reaching 306 million.",
       "date": "2026-10-22",
       "source": {
-        "name": "Spotify stock: what moves SPOT shares",
+        "name": "Akka",
         "url": "https://www.akka.app/post/spotify-stock"
       }
     },
     {
-      "headline": "Spotify reaches 306 million Premium subscribers and 788 million monthly active users",
-      "date": "2026-10-22",
+      "headline": "Spotify stock rose 2.95% after restoring service following a brief streaming outage.",
+      "date": "2026-11-25",
       "source": {
-        "name": "Spotify Technology (SPOT) Stock Price & Overview",
-        "url": "https://stockanalysis.com/stocks/spot"
+        "name": "Robinhood",
+        "url": "https://robinhood.com/us/en/stocks/SPOT"
       }
     }
   ]

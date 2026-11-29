@@ -4,51 +4,81 @@
   "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the global online retail marketplace platform operated by Amazon.com, Inc.",
-  "last_refreshed": "2026-11-27T13:08:50.791Z",
+  "description": "Amazon Shopping is the flaghip online retail marketplace owned and operated by public parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-11-29T12:28:07.848Z",
   "stock": {
     "applicable": false,
-    "value": null,
+    "value": 254.12,
     "currency": "USD",
-    "ticker": null,
-    "as_of": null,
-    "note": "Amazon Shopping is a primary business unit of Amazon.com, Inc., which trades on NASDAQ under ticker AMZN ($251.46 as of 2026-11-25).",
+    "ticker": "NASDAQ:AMZN",
+    "as_of": "2026-11-27",
+    "note": "Reflects parent company Amazon.com, Inc. (AMZN), not the Amazon Shopping brand specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 529540000000,
+    "value": 716920000000,
     "currency": "USD",
-    "period": "FY2024",
-    "confidence": "press_estimate",
+    "period": "FY2025",
+    "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/could-buying-amazon-stock-today-081500148.html",
-      "date": ""
+      "name": "Tavily Knowledge Base",
+      "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+      "date": "2025"
     }
   },
   "operating_profit": {
-    "value": 28100000000,
+    "value": 79970000000,
     "currency": "USD",
-    "period": "FY2024",
-    "confidence": "press_estimate",
+    "period": "FY2025",
+    "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/news/could-buying-amazon-stock-today-081500148.html",
-      "date": ""
+      "name": "Tavily Knowledge Base",
+      "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+      "date": "2025"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Cost of sales (Q1 2026)",
+        "value": 87463000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Fulfillment (Q1 2026)",
+        "value": 27289000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Technology and infrastructure (Q1 2026)",
+        "value": 29567000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Sales and marketing (Q1 2026)",
+        "value": 10314000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "General and administrative (Q1 2026)",
+        "value": 2587000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 21180000000,
-    "value_high": 31770000000,
+    "value_low": 10314000000,
+    "value_high": 10314000000,
     "currency": "USD",
-    "period": "FY2024",
-    "tier": "3_modeled",
-    "derivation": "Estimated by applying a standard e-commerce ad/marketing spend ratio of 4-6% against Amazon's FY2024 retail/e-commerce segment revenue of approximately $529.54 billion (83% of parent total revenue of $638 billion).",
-    "source": null
+    "period": "Q1 2026",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed as 'Sales and marketing' expense of $10,314 million in Amazon.com, Inc.'s Q1 2026 quarterly results statement.",
+    "source": {
+      "name": "Amazon.com, Inc. Investor Relations",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/default.aspx",
+      "date": "2026"
+    }
   },
   "trend_history": {
     "stock": [
@@ -91,6 +121,10 @@
       {
         "date": "2026-11-25",
         "value": 251.46
+      },
+      {
+        "date": "2026-11-27",
+        "value": 254.12
       }
     ],
     "revenue": [
@@ -162,8 +196,8 @@
       }
     },
     {
-      "headline": "Bernstein Analyst Notes Walmart Maintains E-Commerce Lead Over Amazon and Costco",
-      "date": "2026-11-25",
+      "headline": "Bernstein Crowns Walmart as Clear Leader in E-Commerce Over Costco and Amazon",
+      "date": "2026-11-24",
       "source": {
         "name": "TipRanks",
         "url": "https://robinhood.com/us/en/stocks/AMZN?source=sherwood"

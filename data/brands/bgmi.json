@@ -4,28 +4,28 @@
   "parent": "Krafton Inc.",
   "entity_type": "public_parent",
   "category": "Gaming",
-  "description": "BGMI (Battlegrounds Mobile India) is a mobile battle royale game published in India by South Korean video game developer Krafton Inc. (259960.KS).",
-  "last_refreshed": "2026-11-27T13:10:00.861Z",
+  "description": "BGMI (Battlegrounds Mobile India) is a mobile battle-royale video game developed and published in India by South Korean game developer Krafton Inc.",
+  "last_refreshed": "2026-11-29T12:29:34.660Z",
   "stock": {
     "applicable": false,
-    "value": 216500,
+    "value": null,
     "currency": "KRW",
-    "ticker": "259960.KS",
-    "as_of": "2026-11-10",
-    "note": "Reflects parent company Krafton Inc., not BGMI specifically.",
+    "ticker": null,
+    "as_of": null,
+    "note": "BGMI is a game title owned by Krafton Inc. (259960.KS) and does not have a standalone stock listing.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "KRW",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "KRW",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -34,17 +34,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 14000000000,
-    "value_high": 28000000000,
-    "currency": "KRW",
-    "period": "2026",
+    "value_low": 800000000,
+    "value_high": 1200000000,
+    "currency": "INR",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using a mobile gaming user acquisition benchmark of 1,000 to 2,000 KRW per pre-registration applied to BGMI Air's reported 14M India pre-registrations.",
-    "source": {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/equities/krafton",
-      "date": "2026-11-10"
-    }
+    "derivation": "Modeled based on user acquisition metrics: applying an estimated mobile gaming CAC of ₹60–₹85 ($0.75–$1.00) across 14 million pre-registrations for BGMI Air alongside ongoing brand promotions in India.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -154,7 +150,7 @@
   },
   "business_updates": [
     {
-      "headline": "BGMI Air launches Dec 10 with 14M India pre-registrations",
+      "headline": "BGMI Air launches Dec 10 with 14 million pre-registrations in India",
       "date": "2026-11-10",
       "source": {
         "name": "Investing.com",
@@ -162,11 +158,19 @@
       }
     },
     {
-      "headline": "Krafton Q3 operating profit falls 36% YoY to KRW 225B; approves KRW 300B share buyback",
+      "headline": "BGMI cumulative registered users in India approach 250 million",
+      "date": "2025-11-10",
+      "source": {
+        "name": "Morningstar",
+        "url": "https://www.morningstar.com/stocks/xkrx/259960/earnings-transcripts"
+      }
+    },
+    {
+      "headline": "Krafton 9-month revenue surges 51% YoY driven by PUBG franchise growth",
       "date": "2026-11-10",
       "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/equities/krafton"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/krx/259960"
       }
     }
   ]

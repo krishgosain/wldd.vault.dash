@@ -4,32 +4,28 @@
   "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "Audio Streaming",
-  "description": "Audible, Inc. is a leading provider of audiobooks, podcasts, and premium audio storytelling, operating as a wholly owned subsidiary of Amazon.com, Inc.",
-  "last_refreshed": "2026-11-27T13:07:56.583Z",
+  "description": "Audible is an audio streaming and digital audiobook service operating as a wholly owned subsidiary of Amazon.com, Inc.",
+  "last_refreshed": "2026-11-29T12:25:11.450Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Audible is a wholly owned subsidiary of Amazon.com, Inc. (NASDAQ: AMZN) and does not have its own stock ticker.",
+    "note": "Audible is a wholly owned subsidiary of Amazon.com, Inc. (NASDAQ: AMZN) and does not trade as an independent equity.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 200000000,
+    "value": null,
     "currency": "USD",
-    "period": "Annual",
-    "confidence": "press_estimate",
-    "source": {
-      "name": "Audible Knowledge Base Profile",
-      "url": "https://tavily.com/knowledge/company/GGilaA4WIzuT",
-      "date": "unknown"
-    }
+    "period": "FY2023",
+    "confidence": "not_found",
+    "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Annual",
+    "period": "FY2023",
     "confidence": "not_found",
     "source": null
   },
@@ -38,12 +34,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 30000000,
-    "value_high": 50000000,
+    "value_low": 50000000,
+    "value_high": 150000000,
     "currency": "USD",
-    "period": "Annual",
-    "tier": "3_modeled",
-    "derivation": "Calculated by applying a standard audio subscription category marketing-to-revenue ratio of 15% to 25% against Audible's estimated annual revenue of $200 million USD.",
+    "period": "FY2023",
+    "tier": "4_triangulated",
+    "derivation": "Brand-level marketing spend is not separately reported by Amazon; estimated based on general ad-spend and subscriber acquisition patterns for major digital audio streaming platforms.",
     "source": null
   },
   "trend_history": {
@@ -52,19 +48,11 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon cuts 5% of Audible division's workforce",
-      "date": "2024-01-11",
+      "headline": "Amazon acquired Audible for approximately $300 million",
+      "date": "2008-03-19",
       "source": {
-        "name": "Reuters / Business Insider via Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/amazon-cuts-5-audible-divisions-183923706.html"
-      }
-    },
-    {
-      "headline": "Audible opens first-ever NYC pop-up 'bookless bookstore' (Audible Story House)",
-      "date": "2024-04-30",
-      "source": {
-        "name": "StockTitan",
-        "url": "https://stocktitan.net/news/AMZN/audible-opens-doors-to-first-ever-bookless-u3mhx1sixmfd.html"
+        "name": "FourWeekMBA",
+        "url": "https://fourweekmba.com/who-owns-audible"
       }
     }
   ]

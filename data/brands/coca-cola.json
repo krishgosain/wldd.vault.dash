@@ -4,37 +4,37 @@
   "parent": "The Coca-Cola Company",
   "entity_type": "public_parent",
   "category": "F&B",
-  "description": "Coca-Cola is a global non-alcoholic ready-to-drink beverage brand manufactured and marketed by The Coca-Cola Company.",
-  "last_refreshed": "2026-11-28T12:13:41.646Z",
+  "description": "Coca-Cola is a global non-alcoholic beverage brand owned and operated by The Coca-Cola Company (NYSE: KO).",
+  "last_refreshed": "2026-11-29T12:34:26.996Z",
   "stock": {
     "applicable": true,
     "value": null,
     "currency": "USD",
     "ticker": "KO",
-    "as_of": "2026-11-27",
+    "as_of": null,
     "note": "Reflects parent company The Coca-Cola Company (NYSE: KO)",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 47940000000,
+    "value": 47941000000,
     "currency": "USD",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "The Coca-Cola Company Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
-      "date": ""
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko",
+      "date": "2026-01-01"
     }
   },
   "operating_profit": {
-    "value": 13760000000,
+    "value": 13762000000,
     "currency": "USD",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "The Coca-Cola Company Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
-      "date": ""
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko",
+      "date": "2026-01-01"
     }
   },
   "expenses": {
@@ -42,17 +42,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3835000000,
-    "value_high": 4794000000,
+    "value_low": 3800000000,
+    "value_high": 4800000000,
     "currency": "USD",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Calculated by applying a standard beverage industry marketing-to-revenue benchmark ratio of 8% to 10% against The Coca-Cola Company's reported FY2025 revenue of $47.94 billion.",
-    "source": {
-      "name": "The Coca-Cola Company Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
-      "date": ""
-    }
+    "derivation": "Modeled using a standard 8-10% marketing-to-revenue ratio typical for global FMCG/beverage leaders applied to The Coca-Cola Company's FY2025 global revenue of $47.941 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -130,27 +126,19 @@
   },
   "business_updates": [
     {
-      "headline": "The Coca-Cola Company Exploring Potential Public Listing in India for Hindustan Coca-Cola Holdings Pvt. Ltd.",
-      "date": "2026",
+      "headline": "The Coca-Cola Company Exploring Potential Public Listing in India for Bottling Arm Parent HCCH",
+      "date": "2026-06-01",
       "source": {
-        "name": "The Coca-Cola Company (KO) Investor Relations",
-        "url": "http://investors.coca-colacompany.com/news-events/press-releases/detail/1161/the-coca-cola-company-exploring-potential-public-listing-in-india-for-hindustan-coca-cola-holdings-pvt-ltd-parent-company-of-its-largest-bottler-in-india"
+        "name": "The Coca-Cola Company Investor Relations",
+        "url": "https://investors.coca-colacompany.com/_assets/_291145780d62a813bb389c1017aa1e9c/cocacolacompany/news/2026-06-01_The_Coca_Cola_Company_Exploring_Potential_Public_1161.pdf"
       }
     },
     {
-      "headline": "Hindustan Coca-Cola Beverages Names Hemant Rupani as New CEO",
-      "date": "2026",
+      "headline": "Coca-Cola Sells 40% Stake in Indian Bottling Arm HCCH to Jubilant Bhartia Group for $1.47 Billion",
+      "date": "2025-07-01",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/hindustan-coca-cola-beverages-names-074400532.html"
-      }
-    },
-    {
-      "headline": "Coca-Cola Reports First Quarter 2026 Results and Updates Full Year Guidance",
-      "date": "2026",
-      "source": {
-        "name": "The Coca-Cola Company (KO) Investor Relations",
-        "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1158/coca-cola-reports-first-quarter-2026-results-and-updates-full-year-guidance"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/topic/coca-cola-jubilant"
       }
     }
   ]

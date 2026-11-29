@@ -4,64 +4,53 @@
   "parent": "Roppen Transportation Services Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Ride-hailing",
-  "description": "Rapido is an Indian ride-hailing and logistics platform providing bike taxi, auto rickshaw, cab hailing, and delivery services, operated by Roppen Transportation Services Pvt Ltd.",
-  "last_refreshed": "2026-11-28T12:12:57.817Z",
+  "description": "Rapido is an Indian ride-hailing and logistics platform operated by Roppen Transportation Services Pvt Ltd, offering bike taxi, auto-rickshaw, cab hailing, and parcel delivery services.",
+  "last_refreshed": "2026-11-29T12:33:41.220Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Rapido is a brand under unlisted private entity Roppen Transportation Services Pvt Ltd.",
+    "note": "Rapido is a privately registered entity under Roppen Transportation Services Pvt Ltd and is not publicly traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 934.44,
-    "currency": "INR",
+    "currency": "INR Cr",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Rediff Moneynews / PTI",
-      "url": "https://money.rediff.com/news/market/rapido-loss-narrows-revenue-rises-44-in-fy25/40628320260122",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rapido-fy25-loss-narrows-to-rs-258-crore-revenue-rises-44-pc-126012201517_1.html",
       "date": "2026-01-22"
     }
   },
   "operating_profit": {
     "value": -258,
-    "currency": "INR",
+    "currency": "INR Cr",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Rediff Moneynews / PTI",
-      "url": "https://money.rediff.com/news/market/rapido-loss-narrows-revenue-rises-44-in-fy25/40628320260122",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rapido-fy25-loss-narrows-to-rs-258-crore-revenue-rises-44-pc-126012201517_1.html",
       "date": "2026-01-22"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Consolidated Net Loss",
-        "value": -258,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Standalone EBITDA Loss",
-        "value": -433.75,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 140.16,
-    "value_high": 233.61,
-    "currency": "INR",
+    "value_low": 140.17,
+    "value_high": 186.89,
+    "currency": "INR Cr",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using a 15% to 25% marketing-to-revenue ratio on FY25 consolidated operating revenue of ₹934.44 crore, typical for high-growth Indian mobility and ride-hailing platforms.",
+    "derivation": "Modeled by applying an estimated 15% to 20% marketing-to-revenue ratio benchmark typical for Indian ride-hailing and mobility platforms against Rapido's FY25 operating revenue of ₹934.44 crore.",
     "source": {
-      "name": "Rediff Moneynews / PTI",
-      "url": "https://money.rediff.com/news/market/rapido-loss-narrows-revenue-rises-44-in-fy25/40628320260122",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/rapido-fy25-loss-narrows-to-rs-258-crore-revenue-rises-44-pc-126012201517_1.html",
       "date": "2026-01-22"
     }
   },
@@ -78,7 +67,7 @@
       },
       {
         "period": "FY2024",
-        "value": 648.1
+        "value": 648
       },
       {
         "period": "FY2025",
@@ -104,19 +93,11 @@
   },
   "business_updates": [
     {
-      "headline": "Prosus leads $240 million funding round in Rapido, valuing company at $3 billion",
-      "date": "2025-02-01",
-      "source": {
-        "name": "Prosus",
-        "url": "https://www.prosus.com/news-insights/2026/prosus-leads-us-dollars-240m-primary-funding-in-rapido-demonstrating-conviction-in-indias-digital-economy"
-      }
-    },
-    {
-      "headline": "Rapido parent Roppen Transportation narrows FY25 loss to ₹258 crore, revenue reaches ₹934 crore",
+      "headline": "Rapido FY25 loss narrows to ₹258 crore; revenue rises 44% to ₹934 crore",
       "date": "2026-01-22",
       "source": {
-        "name": "Rediff Moneynews",
-        "url": "https://money.rediff.com/news/market/rapido-loss-narrows-revenue-rises-44-in-fy25/40628320260122"
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/companies/news/rapido-fy25-loss-narrows-to-rs-258-crore-revenue-rises-44-pc-126012201517_1.html"
       }
     },
     {
@@ -125,6 +106,14 @@
       "source": {
         "name": "Rediff Moneynews",
         "url": "https://money.rediff.com/news/market/rapido-loss-narrows-revenue-rises-44-in-fy25/40628320260122"
+      }
+    },
+    {
+      "headline": "Roppen Transportation (Rapido) valued at ~US$3 billion in Prosus-led funding round",
+      "date": "2026-05-15",
+      "source": {
+        "name": "Recur Club",
+        "url": "https://www.recurclub.com/company/roppen-transportation-services-private-limited"
       }
     }
   ]

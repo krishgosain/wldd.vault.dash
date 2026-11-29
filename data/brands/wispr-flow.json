@@ -1,35 +1,35 @@
 {
   "name": "Wispr Flow",
   "slug": "wispr-flow",
-  "parent": "Wispr AI, Inc.",
+  "parent": "Wispr AI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered cross-platform dictation software developed by Wispr AI, Inc. that transforms speech into formatted text across applications.",
-  "last_refreshed": "2026-11-28T12:12:24.583Z",
+  "description": "Wispr Flow is an AI-powered voice dictation and speech software developed by US-based startup Wispr AI, Inc.",
+  "last_refreshed": "2026-11-29T12:33:12.775Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Not applicable as Wispr Flow is a privately held company.",
+    "note": "Wispr AI is a private company; private secondary share price quotes (e.g. Clarity $20.46) do not constitute a public stock listing.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 3800000,
+    "value": 67000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2026",
     "confidence": "press_estimate",
     "source": {
-      "name": "Tavily Company Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/bo0dUgNDeFdS",
-      "date": "2025-12-31"
+      "name": "Specter",
+      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
+      "date": "2026-11-01"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2026",
     "confidence": "not_found",
     "source": null
   },
@@ -38,13 +38,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1140000,
-    "value_high": 1900000,
+    "value_low": 7400000,
+    "value_high": 29100000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2026",
     "tier": "3_modeled",
-    "derivation": "Modeled assuming a standard 30% to 50% marketing-to-revenue ratio typical for high-growth SaaS and AI software startups, applied to the reported FY2025 revenue of $3.8 million.",
-    "source": null
+    "derivation": "Calculated by applying a standard 20%-30% sales and marketing revenue ratio typical for high-growth AI SaaS startups to Specter's estimated annual revenue range of $37M to $97M.",
+    "source": {
+      "name": "Specter",
+      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
+      "date": "2026-11-01"
+    }
   },
   "trend_history": {
     "stock": [],
@@ -60,6 +64,10 @@
       {
         "period": "2025-10",
         "value": 10000000
+      },
+      {
+        "period": "2026",
+        "value": 67000000
       },
       {
         "period": "2026-08",
@@ -81,7 +89,7 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr Flow raises $280M Series B at a $2B valuation led by Menlo Ventures",
+      "headline": "Wispr Flow raised $280M in Series B funding at a $2B valuation led by Menlo Ventures",
       "date": "2026-08-17",
       "source": {
         "name": "CB Insights",
@@ -89,11 +97,19 @@
       }
     },
     {
-      "headline": "Wispr previews Canto speech foundation model to slash word error rates",
-      "date": "2026-08-17",
+      "headline": "Wispr Flow's annual revenue estimated at $37M to $97M with total funding reaching $362M",
+      "date": "2026-11-01",
       "source": {
-        "name": "LinkedIn / Traded Venture Capital",
-        "url": "https://www.linkedin.com/posts/traded-venture-capital_traded-media-activity-7495188897992392704-CkJC"
+        "name": "Specter",
+        "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow"
+      }
+    },
+    {
+      "headline": "Wispr Flow valuation increased from $700M at Series A in late 2025 to $2B at Series B",
+      "date": "2026-08-28",
+      "source": {
+        "name": "Clarity",
+        "url": "https://www.clarity.com/browse-companies/wispr-flow-stock"
       }
     }
   ]

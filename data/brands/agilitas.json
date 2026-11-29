@@ -4,46 +4,50 @@
   "parent": "Agilitas Sports Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian sportswear and athletic footwear brand owned and operated by Agilitas Sports Private Limited.",
-  "last_refreshed": "2026-11-28T12:11:29.911Z",
+  "description": "Agilitas is an Indian sportswear and athletic footwear business operated by Agilitas Sports Private Limited, integrating manufacturing, retail, and brand distribution.",
+  "last_refreshed": "2026-11-29T12:32:53.058Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Agilitas Sports Private Limited is a privately held company.",
+    "note": "Unlisted private limited company",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 10000000000,
+    "value": 10151000000,
     "currency": "INR",
     "period": "FY2025",
-    "confidence": "press_estimate",
+    "confidence": "disclosed",
     "source": {
-      "name": "Tracxn",
-      "url": "https://tracxn.com/d/companies/agilitas/__TSw7AGSFziiaFwBTtn9eb_qA2C_UcO1FMp0tD8E5a2Y",
-      "date": "2026-05-01"
+      "name": "The Company Check",
+      "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205",
+      "date": "2026-09-11"
     }
   },
   "operating_profit": {
-    "value": null,
+    "value": -861400000,
     "currency": "INR",
     "period": "FY2025",
-    "confidence": "not_found",
-    "source": null
+    "confidence": "disclosed",
+    "source": {
+      "name": "The Company Check",
+      "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205",
+      "date": "2026-09-11"
+    }
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1000000000,
-    "value_high": 1500000000,
+    "value_low": 507550000,
+    "value_high": 812080000,
     "currency": "INR",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Estimated using an industry-standard 10% to 15% marketing-to-revenue benchmark for sportswear and athleisure brands, applied to Agilitas Sports' FY2025 revenue of over ₹1,000 Cr.",
+    "derivation": "Modeled based on a typical 5% to 8% marketing-to-revenue ratio for sportswear and athletic footwear brands applied to Agilitas' reported FY2025 revenue of ₹1,015.1 Cr.",
     "source": null
   },
   "trend_history": {
@@ -51,11 +55,11 @@
     "revenue": [
       {
         "period": "FY2024",
-        "value": 30130000000
+        "value": 7280000000
       },
       {
         "period": "FY2025",
-        "value": 10000000000
+        "value": 10151000000
       },
       {
         "period": "FY2026",
@@ -65,19 +69,19 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas Sports raises ₹400 crore funding round led by Convergent Finance LLP",
-      "date": "2023-05-18",
+      "headline": "Virat Kohli's stake in Agilitas Sports rises to 6.4% after one8 merger",
+      "date": "2026-06-01",
       "source": {
-        "name": "LinkedIn News / Livemint",
-        "url": "https://www.linkedin.com/posts/linkedin-news-india_agilitas-sports-a-newly-launched-sportswear-activity-7064162428955090945-YX9q"
+        "name": "Storyboard18",
+        "url": "https://www.storyboard18.com/brand-marketing/virat-kohlis-stake-in-agilitas-sports-rises-to-6-4-after-one8-merger-113653.htm"
       }
     },
     {
-      "headline": "Agilitas completes Series C funding rounds backed by Baseline Ventures and Rainmatter",
-      "date": "2026-02-01",
+      "headline": "Agilitas Sports raises Rs 225 crore from Nexus and Rainmatter for manufacturing expansion and brand building",
+      "date": "2026-06-01",
       "source": {
-        "name": "Tracxn",
-        "url": "https://tracxn.com/d/companies/agilitas/__TSw7AGSFziiaFwBTtn9eb_qA2C_UcO1FMp0tD8E5a2Y"
+        "name": "Ascendants",
+        "url": "https://ascendants.in/business-stories/agilitas-sports-raises-rs-225-crore-sportswear-ecosystem"
       }
     }
   ]

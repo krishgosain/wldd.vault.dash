@@ -4,50 +4,78 @@
   "parent": "Eternal Ltd",
   "entity_type": "public_parent",
   "category": "Events / Ticketing",
-  "description": "District is the event ticketing, dining, and entertainment discovery platform operating as a business segment under Eternal Ltd (formerly Zomato).",
-  "last_refreshed": "2026-11-27T13:07:32.230Z",
+  "description": "District is an events, ticketing, and going-out platform brand operated by Eternal Ltd (formerly Zomato).",
+  "last_refreshed": "2026-11-29T12:24:32.653Z",
   "stock": {
     "applicable": false,
-    "value": 311.75,
+    "value": null,
     "currency": "INR",
     "ticker": "ETERNAL.NS",
     "as_of": null,
-    "note": "Reflects parent company Eternal Ltd, not this brand specifically",
+    "note": "District is a product segment of Eternal Ltd (ETERNAL.NS) and does not have a separate stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 2770000000,
+    "value": 543640000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Finology Ticker",
-      "url": "https://ticker.finology.in/company/ETERNAL",
-      "date": ""
+      "name": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/nse/ETERNAL",
+      "date": "2026-03-31"
     }
   },
   "operating_profit": {
-    "value": null,
-    "currency": "INR",
-    "period": "",
-    "confidence": "not_found",
-    "source": null
-  },
-  "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
-  },
-  "marketing_spend": {
-    "value_low": 250000000,
-    "value_high": 400000000,
+    "value": 3660000000,
     "currency": "INR",
     "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Modeled using an estimated 10%–15% marketing-to-revenue benchmark typical for event discovery and ticketing platforms applied to District's reported segment revenue of Rs 277 crore.",
-    "source": null
+    "confidence": "disclosed",
+    "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ETERNAL.NS",
+      "date": "2026-03-31"
+    }
+  },
+  "expenses": {
+    "breakdown": [
+      {
+        "label": "Delivery and related charges (Q1 FY26)",
+        "value": 18690000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Employee benefit cost (Q1 FY26)",
+        "value": 8300000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Advertising and marketing spending (Q1 FY26)",
+        "value": 6710000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
+  },
+  "marketing_spend": {
+    "value_low": 6710000000,
+    "value_high": 6710000000,
+    "currency": "INR",
+    "period": "Q1 FY26",
+    "tier": "1_disclosed",
+    "derivation": "Parent company Eternal Ltd reported quarterly advertising and marketing expenditure of Rs 671 crore (INR 6.71 billion) in Q1 FY26.",
+    "source": {
+      "name": "Medial",
+      "url": "https://medial.app/news/a-full-picture-of-eternals-q4-fy26-results-from-blinkit-to-zomato-and-beyond-7b08a77c7ce49",
+      "date": "2025-07-21"
+    }
   },
   "trend_history": {
     "stock": [
+      {
+        "date": "2026-07-21",
+        "value": 274
+      },
       {
         "date": "2026-08-31",
         "value": 328.1
@@ -71,12 +99,24 @@
       {
         "date": "2026-11-20",
         "value": 364
+      },
+      {
+        "date": "2026-11-27",
+        "value": 363
+      },
+      {
+        "date": "2026-11-28",
+        "value": 367.7
       }
     ],
     "revenue": [
       {
+        "period": "FY2023",
+        "value": 70794000000
+      },
+      {
         "period": "FY2024",
-        "value": 70790000000
+        "value": 121140000000
       },
       {
         "period": "FY2024 (Eternal)",
@@ -92,7 +132,7 @@
       },
       {
         "period": "FY2026",
-        "value": 2770000000
+        "value": 543640000000
       },
       {
         "period": "Q1 FY2027",
@@ -112,5 +152,22 @@
       }
     ]
   },
-  "business_updates": []
+  "business_updates": [
+    {
+      "headline": "Eternal Ltd posts Rs 16,315 Cr operational revenue in Q3 FY26 with 54% profit growth",
+      "date": "2026-01-21",
+      "source": {
+        "name": "Medial",
+        "url": "https://medial.app/news/a-full-picture-of-eternals-q4-fy26-results-from-blinkit-to-zomato-and-beyond-7b08a77c7ce49"
+      }
+    },
+    {
+      "headline": "Eternal operates through India Food Ordering and Delivery, Hyperpure Supplies, Quick Commerce, and Going Out segments",
+      "date": "2026-11-27",
+      "source": {
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/nse/ETERNAL"
+      }
+    }
+  ]
 }

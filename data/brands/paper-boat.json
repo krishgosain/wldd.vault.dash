@@ -4,15 +4,15 @@
   "parent": "Hector Beverages Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "F&B",
-  "description": "Paper Boat is an Indian packaged beverage and traditional snack brand owned by Hector Beverages Pvt Ltd.",
-  "last_refreshed": "2026-11-27T13:11:01.161Z",
+  "description": "Paper Boat is an Indian traditional beverage and packaged foods brand owned and operated by Hector Beverages Pvt Ltd.",
+  "last_refreshed": "2026-11-29T12:30:38.199Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Paper Boat is a private company with no publicly traded shares.",
+    "note": "Hector Beverages Pvt Ltd is a privately held unlisted company.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,37 +21,42 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zane Marketing",
-      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
-      "date": "2026-08-08"
+      "name": "Entrackr",
+      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 414000000,
+    "value": 20000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zane Marketing",
-      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
-      "date": "2026-08-08"
+      "name": "Entrackr",
+      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "date": ""
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Material consumption",
-        "value": 4850000000,
+        "label": "Advertising and promotional expenses",
+        "value": 280000000,
         "confidence": "disclosed"
       },
       {
-        "label": "Advertising and promotion",
-        "value": 280000000,
+        "label": "Selling and distribution expenses",
+        "value": 670000000,
         "confidence": "disclosed"
       },
       {
         "label": "Job work charges",
         "value": 250000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Total expenditure",
+        "value": 7760000000,
         "confidence": "disclosed"
       }
     ],
@@ -63,11 +68,11 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Hector Beverages disclosed advertising and promotion expenses of ₹28 crore in its FY26 financial statements, representing a 55.6% YoY increase.",
+    "derivation": "Disclosed as advertising and promotional expenses of ₹28 crore (a 55.6% YoY increase) in Hector Beverages' annual financial filings with the Registrar of Companies (RoC) for FY26.",
     "source": {
-      "name": "Zane Marketing",
-      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
-      "date": "2026-08-08"
+      "name": "Scoop Earth",
+      "url": "https://scoopearth.com/paper-boat-parent-company-hector-beverages-recorded-760-crore-in-revenue-as-the-net-profit-shrank-96-in-fy26",
+      "date": ""
     }
   },
   "trend_history": {
@@ -105,27 +110,19 @@
   },
   "business_updates": [
     {
-      "headline": "Hector Beverages appoints Yash Malpani as Senior Vice President - Sales",
-      "date": "2026-11-24",
+      "headline": "Hector Beverages reports ₹760 crore operating revenue in FY26 as net profit plunges 96% to ₹2 crore due to rising expenditure",
+      "date": "",
       "source": {
-        "name": "Caplight",
-        "url": "https://www.caplight.com/company/paper-boat-1"
+        "name": "Entrackr",
+        "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163"
       }
     },
     {
-      "headline": "Hector Beverages appoints Sharath Kumar as AVP Marketing - Platform Head",
-      "date": "2026-10-29",
+      "headline": "Advertising and promotional spends jump 55.6% to ₹28 crore in FY26 to maintain shelf presence and distribution visibility",
+      "date": "",
       "source": {
-        "name": "Caplight",
-        "url": "https://www.caplight.com/company/paper-boat-1"
-      }
-    },
-    {
-      "headline": "GIC-backed Paper Boat maker Hector Beverages eyes fresh fundraise",
-      "date": "2026-03-25",
-      "source": {
-        "name": "Tracxn",
-        "url": "https://tracxn.com/d/companies/hectorbeverages/__-EviM7ca4W5OzMm4xkd8ge_Vq5wsximoA4Oat0Gjg00"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/paper-boat-maker-sees-profit-plunge-96-to-2-crore/story"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Food Delivery / Quick Commerce",
-  "description": "Swiggy is a public Indian technology company operating food delivery and quick commerce (Instamart) platforms.",
-  "last_refreshed": "2026-11-28T12:14:33.539Z",
+  "description": "Swiggy Limited is an Indian hyperlocal commerce platform operating on-demand food delivery, quick commerce (Instamart), and out-of-home consumption services.",
+  "last_refreshed": "2026-11-29T12:35:37.753Z",
   "stock": {
     "applicable": true,
-    "value": 188,
+    "value": 186.74,
     "currency": "INR",
     "ticker": "SWIGGY.NS",
-    "as_of": null,
-    "note": "Reflects Swiggy Ltd share price on NSE",
+    "as_of": "2026-11-06",
+    "note": "Reflects Swiggy Limited stock price on the National Stock Exchange of India",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,8 +21,8 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Screener",
-      "url": "https://www.screener.in/company/SWIGGY/consolidated",
+      "name": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/nse/SWIGGY",
       "date": ""
     }
   },
@@ -38,22 +38,16 @@
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Total Operating Expenses",
-        "value": 262880000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 18442400000,
-    "value_high": 27663600000,
+    "value_low": 23053000000,
+    "value_high": 34580000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Calculated as 8% to 12% of Swiggy's reported FY2026 revenue of INR 23,053 crore, based on typical consumer tech and food delivery sector ad-spend-to-revenue ratios.",
+    "derivation": "Estimated using a 10%-15% marketing-to-revenue ratio on FY2026 revenue of INR 230.53 billion, based on food delivery and quick commerce industry benchmarks.",
     "source": null
   },
   "trend_history": {
@@ -97,6 +91,10 @@
       {
         "date": "2026-11-13",
         "value": 189.05
+      },
+      {
+        "date": "2026-11-20",
+        "value": 178.2
       }
     ],
     "revenue": [
@@ -180,19 +178,19 @@
   },
   "business_updates": [
     {
-      "headline": "Swiggy reported 37.3% YoY revenue increase to Rs 6,812 crore for quarter ended June 30, 2026",
-      "date": "2026-06-30",
+      "headline": "Quick commerce posted over 100% GOV growth for the third straight quarter in Q2 25/26",
+      "date": "2025-11-01",
       "source": {
-        "name": "Indian Startup News",
-        "url": "https://www.facebook.com/indianstartupnews/posts/swiggy-reported-a-373-year-on-year-increase-in-revenue-from-operations-to-rs-681/1679923623767196"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/nse/SWIGGY"
       }
     },
     {
-      "headline": "Quick Commerce business Instamart achieved contribution breakeven in May 2026",
-      "date": "2026-05-31",
+      "headline": "Swiggy reported FY2026 revenue of INR 230.53 billion, up 51.40% YoY",
+      "date": "2026-03-31",
       "source": {
-        "name": "Tickertape",
-        "url": "https://www.tickertape.in/stocks/swiggy-SWIG"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/nse/SWIGGY"
       }
     }
   ]
