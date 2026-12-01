@@ -4,89 +4,83 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a technology platform that operates mobility, delivery, and freight services worldwide.",
-  "last_refreshed": "2026-11-28T12:17:52.465Z",
+  "description": "Uber Technologies, Inc. is a public standalone technology platform that operates global ride-hailing, mobility, delivery, and logistics networks.",
+  "last_refreshed": "2026-12-01T22:01:22.207Z",
   "stock": {
     "applicable": true,
-    "value": 66.7,
+    "value": 66.12,
     "currency": "USD",
     "ticker": "UBER",
-    "as_of": "2026-11-26",
-    "note": "Reflects Uber Technologies, Inc. stock price on the NYSE.",
+    "as_of": "2026-12-01",
+    "note": "Reflects standalone public stock price of Uber Technologies, Inc. (NYSE: UBER).",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 14766000000,
+    "value": 52020000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Uber Announces Results for Third Quarter 2026",
-      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/default.aspx",
-      "date": "2026-11-04"
+      "name": "Uber Financials",
+      "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
+      "date": "2025"
     }
   },
   "operating_profit": {
-    "value": 1447000000,
+    "value": 5570000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Uber Announces Results for Third Quarter 2026",
-      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/default.aspx",
-      "date": "2026-11-04"
+      "name": "Uber Financials",
+      "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
+      "date": "2025"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Cost of revenue",
-        "value": 8349000000,
+        "label": "Cost of revenue, exclusive of depreciation and amortization",
+        "value": 7258000000,
         "confidence": "disclosed"
       },
       {
         "label": "Sales and marketing",
-        "value": 1563000000,
+        "value": 1326000000,
         "confidence": "disclosed"
       },
       {
         "label": "Research and development",
-        "value": 1273000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "General and administrative",
-        "value": 1047000000,
+        "value": 951000000,
         "confidence": "disclosed"
       },
       {
         "label": "Operations and support",
-        "value": 875000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Depreciation and amortization",
-        "value": 212000000,
+        "value": 763000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1563000000,
-    "value_high": 1563000000,
+    "value_low": 1326000000,
+    "value_high": 1326000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "Q1 2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed as 'Sales and marketing' line item of $1,563 million in Uber's Q3 2026 financial statement.",
+    "derivation": "Disclosed directly as Sales and marketing expenses of $1,326 million in Uber's Q1 2026 condensed consolidated statements of operations.",
     "source": {
-      "name": "Uber Announces Results for Third Quarter 2026",
-      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/default.aspx",
-      "date": "2026-11-04"
+      "name": "SEC Edgar - Uber Q1 2026 Earnings Press Release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000019/uberq126earningspressrelea.htm",
+      "date": "2026-03-31"
     }
   },
   "trend_history": {
     "stock": [
+      {
+        "date": "2025-09-29",
+        "value": 99.57
+      },
       {
         "date": "2025-12-08",
         "value": 92.78
@@ -118,6 +112,10 @@
       {
         "date": "2026-11-26",
         "value": 66.7
+      },
+      {
+        "date": "2026-12-01",
+        "value": 66.12
       }
     ],
     "revenue": [
@@ -167,11 +165,11 @@
       },
       {
         "period": "Q1 2026",
-        "value": 13200000000
+        "value": 13203000000
       },
       {
         "period": "Q2 2025",
-        "value": 12651000000
+        "value": 12700000000
       },
       {
         "period": "Q2 2026",
@@ -193,27 +191,27 @@
   },
   "business_updates": [
     {
-      "headline": "Uber Technologies Begins Fully Driverless Robotaxi Testing In Bay Area",
-      "date": "2026-11-26",
+      "headline": "Uber Announces First Quarter 2026 Results with 20% YoY Trip Growth and $1.9B GAAP Income from Operations",
+      "date": "2026-03-31",
       "source": {
-        "name": "Simply Wall St",
+        "name": "Uber Investor Relations",
+        "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-First-Quarter-2026/default.aspx"
+      }
+    },
+    {
+      "headline": "Sally Beauty Partners with Uber Advertising for Holiday Shopping",
+      "date": "2026-12-01",
+      "source": {
+        "name": "Robinhood / TipRanks",
         "url": "https://robinhood.com/us/en/stocks/UBER"
       }
     },
     {
-      "headline": "Uber, Nuro, and Lucid take a major step forward with their robotaxi partnership",
-      "date": "2026-11-24",
+      "headline": "Uber Advertising Revenue Surpasses $1.5 Billion Annual Run Rate",
+      "date": "2025-10-07",
       "source": {
-        "name": "Seeking Alpha",
-        "url": "https://robinhood.com/us/en/stocks/UBER"
-      }
-    },
-    {
-      "headline": "Uber and China's Momenta launched robotaxi tests in Munich",
-      "date": "2026-11-01",
-      "source": {
-        "name": "TradingView",
-        "url": "https://www.tradingview.com/symbols/NYSE-UBER"
+        "name": "In-Depth Stock Analysis: Uber Technologies Inc.",
+        "url": "https://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/predictstreet-2025-10-7-in-depth-stock-analysis-uber-technologies-inc-uber"
       }
     }
   ]

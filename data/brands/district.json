@@ -4,70 +4,54 @@
   "parent": "Eternal Ltd",
   "entity_type": "public_parent",
   "category": "Events / Ticketing",
-  "description": "District is an events, ticketing, and going-out platform brand operated by Eternal Ltd (formerly Zomato).",
-  "last_refreshed": "2026-11-29T12:24:32.653Z",
+  "description": "District is the going-out and ticketing segment of Eternal Ltd (formerly Zomato), bundling dining-out, movie, and event ticketing into one app.",
+  "last_refreshed": "2026-12-01T22:11:05.131Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
-    "ticker": "ETERNAL.NS",
+    "ticker": null,
     "as_of": null,
-    "note": "District is a product segment of Eternal Ltd (ETERNAL.NS) and does not have a separate stock ticker.",
+    "note": "District is an operating segment of Eternal Ltd (ETERNAL.NS) and does not have its own stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 543640000000,
+    "value": 3040000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/ETERNAL",
-      "date": "2026-03-31"
+      "name": "Nicodigital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
+      "date": "2026-10"
     }
   },
   "operating_profit": {
-    "value": 3660000000,
+    "value": -550000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ETERNAL.NS",
-      "date": "2026-03-31"
+      "name": "Nicodigital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
+      "date": "2026-10"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Delivery and related charges (Q1 FY26)",
-        "value": 18690000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Employee benefit cost (Q1 FY26)",
-        "value": 8300000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Advertising and marketing spending (Q1 FY26)",
-        "value": 6710000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 6710000000,
-    "value_high": 6710000000,
+    "value_low": 456000000,
+    "value_high": 608000000,
     "currency": "INR",
-    "period": "Q1 FY26",
-    "tier": "1_disclosed",
-    "derivation": "Parent company Eternal Ltd reported quarterly advertising and marketing expenditure of Rs 671 crore (INR 6.71 billion) in Q1 FY26.",
+    "period": "Q2 FY2027",
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying a 15%-20% industry marketing-to-revenue benchmark for high-growth ticketing and going-out platforms to District's disclosed Q2 FY27 revenue of ₹304 crore.",
     "source": {
-      "name": "Medial",
-      "url": "https://medial.app/news/a-full-picture-of-eternals-q4-fy26-results-from-blinkit-to-zomato-and-beyond-7b08a77c7ce49",
-      "date": "2025-07-21"
+      "name": "Nicodigital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
+      "date": "2026-10"
     }
   },
   "trend_history": {
@@ -140,7 +124,7 @@
       },
       {
         "period": "Q2 FY2027",
-        "value": 241380000000
+        "value": 3040000000
       },
       {
         "period": "Q3 FY2026",
@@ -154,19 +138,19 @@
   },
   "business_updates": [
     {
-      "headline": "Eternal Ltd posts Rs 16,315 Cr operational revenue in Q3 FY26 with 54% profit growth",
-      "date": "2026-01-21",
+      "headline": "District reports ₹304 crore revenue for September 2026 quarter, aims for break-even by June 2027",
+      "date": "2026-10",
       "source": {
-        "name": "Medial",
-        "url": "https://medial.app/news/a-full-picture-of-eternals-q4-fy26-results-from-blinkit-to-zomato-and-beyond-7b08a77c7ce49"
+        "name": "Nicodigital",
+        "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
       }
     },
     {
-      "headline": "Eternal operates through India Food Ordering and Delivery, Hyperpure Supplies, Quick Commerce, and Going Out segments",
-      "date": "2026-11-27",
+      "headline": "Eternal expands headcount driven by quick-commerce and going-out segment bets",
+      "date": "2026-08",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/quote/nse/ETERNAL"
+        "name": "Medial",
+        "url": "https://medial.app/news/eternals-headcount-surges-on-quick-commerce-going-out-bets-d187a60baecd4"
       }
     }
   ]

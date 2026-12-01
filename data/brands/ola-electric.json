@@ -1,18 +1,18 @@
 {
   "name": "Ola Electric",
   "slug": "ola-electric",
-  "parent": "ANI Technologies Pvt. Ltd.",
+  "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto / EV",
-  "description": "Ola Electric Mobility Limited is an Indian electric vehicle manufacturer specializing in two-wheeler EV scooters and battery technology development.",
-  "last_refreshed": "2026-11-28T12:17:33.212Z",
+  "description": "Ola Electric Mobility Limited is an Indian electric vehicle manufacturer specializing in electric two-wheelers and battery technology.",
+  "last_refreshed": "2026-12-01T22:00:11.832Z",
   "stock": {
     "applicable": true,
-    "value": 32.04,
+    "value": 34.43,
     "currency": "INR",
     "ticker": "OLAELEC.NS",
-    "as_of": null,
-    "note": "Listed on the National Stock Exchange of India (NSE) and BSE.",
+    "as_of": "2026-11-16",
+    "note": "Listed on National Stock Exchange of India (NSE)",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,25 +21,31 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/OLAELEC.NS",
-      "date": ""
+      "name": "Tickertape",
+      "url": "https://www.tickertape.in/stocks/ola-electric-mobility-OLAE",
+      "date": "2026-11-16"
     }
   },
   "operating_profit": {
-    "value": -14690000000,
+    "value": -18290000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tavily Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/E0QzYHNezxTc",
-      "date": ""
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/ola-electric-mobility-ltd-share-price",
+      "date": "2026-11-16"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Employee benefits expense",
+        "value": 670000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
     "value_low": 900000000,
@@ -47,7 +53,7 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled at 4% to 6% of reported FY2026 revenue (₹22.53 Billion), based on standard automotive and EV industry marketing spending benchmarks.",
+    "derivation": "Estimated at 4%-6% of FY2026 total revenue (₹2,253 crore) based on standard industry benchmark marketing-to-revenue ratios for EV and auto manufacturers.",
     "source": null
   },
   "trend_history": {
@@ -98,7 +104,7 @@
       },
       {
         "date": "2026-11-06",
-        "value": 34.21
+        "value": 34.28
       },
       {
         "date": "2026-11-14",
@@ -107,6 +113,10 @@
       {
         "date": "2026-11-15",
         "value": 34.66
+      },
+      {
+        "date": "2026-11-16",
+        "value": 34.43
       }
     ],
     "revenue": [
@@ -162,19 +172,19 @@
   },
   "business_updates": [
     {
-      "headline": "Ola Electric, Axis Energy sign MoU for 20GWh of battery storage",
-      "date": "",
+      "headline": "Ola Electric initiates strategic structural reset to focus on service execution and lower breakeven target",
+      "date": "2026-11-12",
       "source": {
-        "name": "Energy Monitor",
-        "url": "https://finance.yahoo.com/quote/OLAELEC.NS/news"
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/equity/2484734/OLAELEC/ola-electric-mobility-ltd"
       }
     },
     {
-      "headline": "Ola Electric completed a follow on equity offering raising ₹7.80B",
-      "date": "",
+      "headline": "Ola Electric Mobility reports positive operating cash flow in Q4 FY26 with halved operating expenses YoY",
+      "date": "2026-05-20",
       "source": {
-        "name": "Simply Wall St",
-        "url": "https://simplywall.st/stocks/in/automobiles/nse-olaelec/ola-electric-mobility-shares/health"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/nse/OLAELEC"
       }
     }
   ]

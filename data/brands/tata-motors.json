@@ -1,40 +1,40 @@
 {
   "name": "Tata Motors",
   "slug": "tata-motors",
-  "parent": "Tata Group",
+  "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto",
-  "description": "Tata Motors Limited is a prominent Indian multinational automobile manufacturer and part of the Tata Group, specializing in commercial vehicles, passenger cars, utility vehicles, and electric vehicles.",
-  "last_refreshed": "2026-11-28T12:21:12.975Z",
+  "description": "Tata Motors Limited is a leading Indian automotive manufacturer producing commercial vehicles, passenger cars, trucks, and electric vehicles.",
+  "last_refreshed": "2026-12-01T22:05:48.030Z",
   "stock": {
     "applicable": true,
-    "value": 406.45,
+    "value": 442,
     "currency": "INR",
     "ticker": "TATAMOTORS.NS",
-    "as_of": "2026-10-01",
-    "note": "Reflects standalone ticker TATAMOTORS.NS on the National Stock Exchange of India",
+    "as_of": null,
+    "note": "Traded on NSE under TATAMOTORS.NS (and TMCV following corporate restructuring).",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 3500000000000,
-    "currency": "INR",
+    "value": 341369,
+    "currency": "INR Crore",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tata Motors",
-      "url": "https://tavily.com/knowledge/company/aZ23s7vRWCxI",
-      "date": "2026-06-22"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 840110000000,
-    "currency": "INR",
+    "value": -1623,
+    "currency": "INR Crore",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tata Motors",
-      "url": "https://tavily.com/knowledge/company/aZ23s7vRWCxI",
-      "date": "2026-06-22"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022",
+      "date": ""
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 52500000000,
-    "value_high": 87500000000,
-    "currency": "INR",
+    "value_low": 3413.69,
+    "value_high": 6827.38,
+    "currency": "INR Crore",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an auto industry benchmark ratio of 1.5% to 2.5% of annual revenue applied to Tata Motors' FY2026 reported revenue of 3.50 trillion INR.",
+    "derivation": "Calculated by applying a standard automotive industry ad spend benchmark of 1.0% to 2.0% of total revenue to Tata Motors' FY2026 revenue of ₹3,41,369.00 crore.",
     "source": null
   },
   "trend_history": {
@@ -164,11 +164,11 @@
       },
       {
         "period": "FY2025",
-        "value": 4370000000000
+        "value": 371531
       },
       {
         "period": "FY2026",
-        "value": 3500000000000
+        "value": 341369
       },
       {
         "period": "Mar 2025",
@@ -198,19 +198,19 @@
   },
   "business_updates": [
     {
-      "headline": "Tata Motors reported FY2026 annual performance with revenue of 3.50 trillion INR and net income of 826.45 billion INR.",
+      "headline": "Tata Motors reports FY26 revenue of ₹3,41,369 crore and net profit of ₹82,645 crore",
       "date": "2026-06-22",
       "source": {
-        "name": "Tata Motors",
-        "url": "https://tavily.com/knowledge/company/aZ23s7vRWCxI"
+        "name": "Upstox",
+        "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022"
       }
     },
     {
-      "headline": "Tata Motors passenger vehicles reported a Q2 net loss of 5,531 crores due to dragging luxury segment performance and geopolitical tensions.",
-      "date": "2026-06-22",
+      "headline": "Tata Motors CV business posts 23% revenue growth in Q1 FY27 standalone results",
+      "date": "2026-09-01",
       "source": {
-        "name": "ET Now",
-        "url": "https://www.youtube.com/watch?v=NEx3VZVfJgg"
+        "name": "World Review 1989",
+        "url": "https://www.worldreview1989.com/2026/09/tata-motors-Stock-Analysis.html"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": "Zerodha Broking Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech / Broking",
-  "description": "Zerodha is an Indian online discount stockbroking platform and financial services firm operated by parent company Zerodha Broking Ltd.",
-  "last_refreshed": "2026-11-28T12:16:33.759Z",
+  "description": "Zerodha is an Indian online stock brokerage and wealth management platform owned and operated by Zerodha Broking Ltd.",
+  "last_refreshed": "2026-12-01T21:54:08.087Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Zerodha is a private, unlisted company.",
+    "note": "Private unlisted entity; stock ticker not applicable.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,36 +21,42 @@
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Zerodha",
+      "name": "Nico Digital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zerodha-business-model",
       "date": "2025"
     }
   },
   "operating_profit": {
-    "value": 42830000000,
+    "value": 42370000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Inc42",
-      "url": "https://inc42.com/buzz/zerodhas-bland-fy26-net-profit-up-a-mere-1-at-%E2%82%B94238-cr-top-line-at-fy25-level",
-      "date": "2026-08-28"
+      "name": "Nico Digital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zerodha-business-model",
+      "date": "2025"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Advertising expense",
+        "value": 470000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 291000000,
-    "value_high": 291000000,
+    "value_low": 470000000,
+    "value_high": 470000000,
     "currency": "INR",
     "period": "FY2025",
     "tier": "1_disclosed",
-    "derivation": "Separately disclosed marketing expenses line item from Zerodha Broking Limited financial statement metrics for FY 2024-25 (₹29.10 Cr).",
+    "derivation": "Disclosed directly in Zerodha's FY 2024-25 RoC filings, showing ₹47 crore in advertising expenses against ₹8,847 crore of revenue (approx. 0.5% of revenue).",
     "source": {
-      "name": "Tracxn",
-      "url": "https://tracxn.com/d/legal-entities/india/zerodha-broking-limited/__v553aNZpzCj2Bvf4xhnL-tRmJFFZ-TN4gXVbm8w0W1Y",
+      "name": "The Second Angle",
+      "url": "https://thesecondangle.com/zerodha-case-study",
       "date": "2025"
     }
   },
@@ -59,11 +65,11 @@
     "revenue": [
       {
         "period": "FY2022",
-        "value": 49630000000
+        "value": 49640000000
       },
       {
         "period": "FY2023",
-        "value": 68328000000
+        "value": 68330000000
       },
       {
         "period": "FY2024",
@@ -75,25 +81,25 @@
       },
       {
         "period": "FY2026",
-        "value": 88470000000
+        "value": 85000000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Zerodha reports FY26 net profit of ₹4,283 Cr, up 1.2% YoY with operating revenue remaining flat at FY25 level",
-      "date": "2026-08-28",
+      "headline": "Zerodha's FY26 net profit rises 1.2% to Rs 4,283 crore amid revenue slowdown",
+      "date": "2026",
       "source": {
-        "name": "Inc42",
-        "url": "https://inc42.com/buzz/zerodhas-bland-fy26-net-profit-up-a-mere-1-at-%E2%82%B94238-cr-top-line-at-fy25-level"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/topic/zerodha-revenue-drop"
       }
     },
     {
-      "headline": "SEBI regulatory changes including higher STT on options and reduced weekly expiries impact top-line growth",
+      "headline": "Zerodha brokerage revenue drops 40% in Q1 FY26 due to regulatory changes in F&O segment",
       "date": "2025",
       "source": {
-        "name": "Indian Startup News",
-        "url": "https://www.instagram.com/p/DPUReNhEgnZ?hl=en"
+        "name": "Entrackr",
+        "url": "https://entrackr.com/news/zerodha-brokerage-revenue-drops-40-in-q1-fy26-10516905"
       }
     }
   ]

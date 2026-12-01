@@ -4,67 +4,50 @@
   "parent": "Meta Platforms",
   "entity_type": "public_parent",
   "category": "Social",
-  "description": "Instagram is a photo and video sharing social networking service owned by public parent company Meta Platforms, Inc.",
-  "last_refreshed": "2026-11-28T12:18:34.168Z",
+  "description": "Instagram is a photo and video sharing social media network owned by public parent company Meta Platforms.",
+  "last_refreshed": "2026-12-01T22:03:53.644Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
-    "ticker": "META",
+    "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Meta Platforms, Inc. (META), not Instagram specifically.",
+    "note": "Instagram is a division of Meta Platforms (NASDAQ: META) and does not have a standalone stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": null,
+    "value": 42520000000,
     "currency": "USD",
-    "period": "Q3 2026",
-    "confidence": "not_found",
-    "source": null
+    "period": "2026",
+    "confidence": "press_estimate",
+    "source": {
+      "name": "ResourceRa",
+      "url": "https://web.archive.org/web/20260420114519/https://resourcera.com/data/social/instagram-revenue",
+      "date": "2026"
+    }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "2026",
     "confidence": "not_found",
     "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of revenue",
-        "value": 13369000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Research and development",
-        "value": 20054000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Marketing and sales",
-        "value": 3333000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "General and administrative",
-        "value": 14857000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3333000000,
-    "value_high": 3333000000,
+    "value_low": 3400000000,
+    "value_high": 5100000000,
     "currency": "USD",
-    "period": "Q3 2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed as Marketing and sales expense of $3.333 billion ($3,333 million) in Meta Platforms' Q3 2026 financial results statement.",
+    "period": "2026",
+    "tier": "3_modeled",
+    "derivation": "Calculated using a category-typical social media platform marketing-to-revenue ratio of 8% to 12% applied against Instagram's projected 2026 US advertising revenue of $42.52 billion.",
     "source": {
-      "name": "Meta Reports Third Quarter 2026 Results",
-      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
-      "date": "2026-09-30"
+      "name": "ResourceRa",
+      "url": "https://web.archive.org/web/20260420114519/https://resourcera.com/data/social/instagram-revenue",
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -117,7 +100,11 @@
       },
       {
         "period": "2025",
-        "value": 200966000000
+        "value": 37130000000
+      },
+      {
+        "period": "2026",
+        "value": 42520000000
       },
       {
         "period": "2Q2026",
@@ -179,19 +166,19 @@
   },
   "business_updates": [
     {
-      "headline": "Meta reports Q3 2026 total revenue of $64.60 billion, up 26% year-over-year",
-      "date": "2026-09-30",
+      "headline": "Instagram projected to earn $42.52 billion in US ad revenue in 2026, comprising over 53% of Meta's total income",
+      "date": "2026-01-01",
       "source": {
-        "name": "Meta Investor Relations",
-        "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+        "name": "ResourceRa",
+        "url": "https://web.archive.org/web/20260420114519/https://resourcera.com/data/social/instagram-revenue"
       }
     },
     {
-      "headline": "Meta launches full-screen video player and AI recommendation system to boost Reels engagement on Instagram",
-      "date": "2024-07-31",
+      "headline": "Parent company Meta Platforms reports Q3 2026 revenue of $64.6 billion driven by ad growth across apps",
+      "date": "2026-10-21",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/analyst-revisits-meta-stock-price-150701674.html"
+        "name": "TheDesk.net",
+        "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report"
       }
     }
   ]

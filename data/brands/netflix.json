@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "OTT",
-  "description": "Netflix, Inc. is a standalone public entertainment company providing subscription-based video streaming, video gaming, and digital content services worldwide.",
-  "last_refreshed": "2026-11-29T12:23:44.483Z",
+  "description": "Netflix is a standalone public media streaming company providing subscription video-on-demand services globally.",
+  "last_refreshed": "2026-12-01T22:08:56.509Z",
   "stock": {
     "applicable": true,
-    "value": 60.93,
+    "value": 68.69,
     "currency": "USD",
     "ticker": "NFLX",
     "as_of": null,
-    "note": "Reflects Netflix, Inc. (NASDAQ: NFLX) stock price.",
+    "note": "Reflects closing stock price post-Q3 2026 earnings release.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 45180000000,
+    "value": 12874000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Netflix",
-      "url": "https://tavily.com/knowledge/company/NIwgV0rP9so8",
-      "date": ""
+      "name": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/netflix-q3-2026-earnings-ad-sales-stock-decline-continues-1236735383",
+      "date": "unknown"
     }
   },
   "operating_profit": {
-    "value": 13330000000,
+    "value": 4459000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Netflix",
-      "url": "https://tavily.com/knowledge/company/NIwgV0rP9so8",
-      "date": ""
+      "name": "BingX",
+      "url": "https://bingx.com/en/learn/article/netflix-nflx-stock-forecast-and-price-prediction-is-netflix-a-good-investment",
+      "date": "unknown"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3614400000,
-    "value_high": 4518000000,
+    "value_low": 4080000000,
+    "value_high": 5100000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 8% to 10% of reported annual revenue ($45.18B USD), aligned with standard marketing-to-revenue reinvestment benchmark ratios for global OTT streaming platforms.",
+    "derivation": "Modeled assuming a standard subscription OTT marketing-to-revenue ratio of 8% to 10% applied to Netflix's FY2026 revenue guidance range of $51.0 billion.",
     "source": null
   },
   "trend_history": {
@@ -99,6 +99,10 @@
       {
         "date": "2026-11-27",
         "value": 59.41
+      },
+      {
+        "date": "2026-Q3",
+        "value": 68.69
       }
     ],
     "revenue": [
@@ -164,7 +168,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 12870000000
+        "value": 12874000000
       },
       {
         "period": "Q3 FY2025",
@@ -173,6 +177,10 @@
       {
         "period": "Q4 2025",
         "value": 10250000000
+      },
+      {
+        "period": "Q4 2026",
+        "value": 13442000000
       },
       {
         "period": "Q4 FY2025",
@@ -186,27 +194,19 @@
   },
   "business_updates": [
     {
-      "headline": "Netflix announced plans to reduce approximately 1,000 corporate positions globally amid organizational shifts.",
-      "date": "",
+      "headline": "Netflix Q3 2026 revenue reaches $12.874B, up 11.8% YoY with 34.6% operating margin",
+      "date": "2026",
       "source": {
-        "name": "TradingKey",
-        "url": "https://tradingkey.com/markets/stocks/nasdaq-nflx"
+        "name": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/business/business-news/netflix-q3-2026-earnings-ad-sales-stock-decline-continues-1236735383"
       }
     },
     {
-      "headline": "Evercore ISI reported Netflix ad-supported tier reaches roughly 94 million monthly active users globally.",
-      "date": "",
+      "headline": "Netflix lowers full-year 2026 ad revenue expectations from $3B to $2.7B",
+      "date": "2026",
       "source": {
-        "name": "CryptoRank.io",
-        "url": "https://cryptorank.io/news/feed/b0200-netflix-stock-why-are-nflx-shares-down-this-week"
-      }
-    },
-    {
-      "headline": "Netflix Q3 2026 earnings showed advertising growth of over 80% with revenue in India up nearly 20%.",
-      "date": "",
-      "source": {
-        "name": "TradingKey",
-        "url": "https://www.tradingkey.com/markets/stocks/nasdaq-nflx"
+        "name": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/business/business-news/netflix-q3-2026-earnings-ad-sales-stock-decline-continues-1236735383"
       }
     }
   ]
