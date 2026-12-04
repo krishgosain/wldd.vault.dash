@@ -4,60 +4,54 @@
   "parent": "Imagine Marketing Ltd.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "boAt is an Indian consumer electronics brand specializing in audio products and wearables, owned by Imagine Marketing Ltd.",
-  "last_refreshed": "2026-12-01T21:52:40.055Z",
+  "description": "boAt is an Indian consumer electronics brand specializing in audio devices and smart wearables, owned by Imagine Marketing Ltd.",
+  "last_refreshed": "2026-12-04T04:57:48.080Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Imagine Marketing Ltd. is a privately held Indian registered company preparing for an IPO.",
+    "note": "Unlisted private entity; parent Imagine Marketing Ltd. has filed DRHP for a planned IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 2931.4,
-    "currency": "INR Crore",
+    "value": 29310000000,
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "BuyUnlistedShares",
-      "url": "https://buyunlistedshares.com/unlisted-shares/boat",
-      "date": "2026-11-25"
+      "name": "UnlistedCart",
+      "url": "https://unlistedcart.com/boat-imagine-marketing-limited",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 117.6,
-    "currency": "INR Crore",
+    "value": 1175000000,
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "BuyUnlistedShares",
-      "url": "https://buyunlistedshares.com/unlisted-shares/boat",
-      "date": "2026-11-25"
+      "name": "UnlistedCart",
+      "url": "https://unlistedcart.com/boat-imagine-marketing-limited",
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertisement and promotion expenses",
-        "value": 389.72,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 389,
-    "value_high": 389.72,
-    "currency": "INR Crore",
-    "period": "FY2025",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed in DRHP filings: Imagine Marketing Ltd spent ₹389.72 crore on advertisement and promotion expenses in FY25, representing 12.68% of revenue from operations.",
+    "value_low": 2344800000,
+    "value_high": 2931000000,
+    "currency": "INR",
+    "period": "FY2026",
+    "tier": "3_modeled",
+    "derivation": "Calculated by applying a standard 8%-10% consumer electronics ad-spend-to-revenue ratio to boAt's FY2026 reported revenue of ₹2,931 crore.",
     "source": {
-      "name": "EquityNewsHub",
-      "url": "https://equitynewshub.com/boat-ipo-2026",
-      "date": "2025-10-01"
+      "name": "UnlistedCart",
+      "url": "https://unlistedcart.com/boat-imagine-marketing-limited",
+      "date": ""
     }
   },
   "trend_history": {
@@ -65,37 +59,37 @@
     "revenue": [
       {
         "period": "FY2022",
-        "value": 2873
+        "value": 28730000000
       },
       {
         "period": "FY2023",
-        "value": 3377
+        "value": 32580000000
       },
       {
         "period": "FY2024",
-        "value": 3104
+        "value": 31040000000
       },
       {
         "period": "FY2025",
-        "value": 3073
+        "value": 30978000000
       },
       {
         "period": "FY2026",
-        "value": 2931.4
+        "value": 29310000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Imagine Marketing files updated DRHP for ₹1,500 crore IPO",
+      "headline": "Imagine Marketing filed updated DRHP for ₹1,500 crore IPO with SEBI",
       "date": "2025-10-01",
       "source": {
-        "name": "BuyUnlistedShares",
-        "url": "https://buyunlistedshares.com/unlisted-shares/boat"
+        "name": "Rethink Wealth",
+        "url": "https://rethinkwealth.in/share/boat-unlisted-shares-imagine-marketing-share-price"
       }
     },
     {
-      "headline": "Imagine Marketing swings to ₹60 crore net profit in FY25 after two years of losses",
+      "headline": "boAt parent Imagine Marketing turned profitable with ₹60 Cr net profit in FY25",
       "date": "2025-10-07",
       "source": {
         "name": "HDFC Sky",

@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Food Delivery / Quick Commerce",
-  "description": "Swiggy Limited is an Indian hyperlocal commerce platform operating on-demand food delivery, quick commerce (Instamart), and out-of-home consumption services.",
-  "last_refreshed": "2026-11-29T12:35:37.753Z",
+  "description": "Swiggy is an Indian online food ordering, delivery, and quick commerce platform listed on the National Stock Exchange of India under Swiggy Limited.",
+  "last_refreshed": "2026-12-04T04:55:01.463Z",
   "stock": {
     "applicable": true,
-    "value": 186.74,
-    "currency": "INR",
+    "value": 2.08,
+    "currency": "USD",
     "ticker": "SWIGGY.NS",
-    "as_of": "2026-11-06",
-    "note": "Reflects Swiggy Limited stock price on the National Stock Exchange of India",
+    "as_of": "2026-12-01",
+    "note": "Reflects Swiggy Limited stock price as reported on PitchBook.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,34 +21,64 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/SWIGGY",
-      "date": ""
+      "name": "ScanX",
+      "url": "https://scanx.trade/stock-market-news/companies/swiggy-reports-fy26-consolidated-revenue-of-23-053-crore-net-loss-at-4-154-crore-as-quick-commerce-expansion-weighs-on-profitability/39789866",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": -32350000000,
+    "value": -32450000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Screener",
-      "url": "https://www.screener.in/company/SWIGGY/consolidated",
-      "date": ""
+      "name": "IndMoney",
+      "url": "https://www.indmoney.com/stocks/swiggy-ltd-share-price/technical-analysis",
+      "date": "2026"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Purchases of stock-in-trade",
+        "value": 100440000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Delivery and related charges",
+        "value": 58490000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Advertising and sales promotion expenses",
+        "value": 42070000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Depreciation and amortisation expenses",
+        "value": 12170000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Finance costs",
+        "value": 2000000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 23053000000,
-    "value_high": 34580000000,
+    "value_low": 42070000000,
+    "value_high": 42070000000,
     "currency": "INR",
     "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Estimated using a 10%-15% marketing-to-revenue ratio on FY2026 revenue of INR 230.53 billion, based on food delivery and quick commerce industry benchmarks.",
-    "source": null
+    "tier": "1_disclosed",
+    "derivation": "Disclosed as advertising and sales promotion expenses of ₹4,207 crore in FY26 consolidated financial results.",
+    "source": {
+      "name": "Indian Startup News",
+      "url": "https://indianstartupnews.com/news/swiggy-revenue-jumps-45-to-rs-6383-crore-in-q4-fy26-net-loss-falls-to-rs-800-crore-11816099",
+      "date": "2026"
+    }
   },
   "trend_history": {
     "stock": [
@@ -95,6 +125,10 @@
       {
         "date": "2026-11-20",
         "value": 178.2
+      },
+      {
+        "date": "2026-12-01",
+        "value": 2.08
       }
     ],
     "revenue": [
@@ -103,12 +137,20 @@
         "value": 6148
       },
       {
+        "period": "FY2022",
+        "value": 57049000000
+      },
+      {
+        "period": "FY2023",
+        "value": 82646000000
+      },
+      {
         "period": "FY2024",
-        "value": 82650000000
+        "value": 112473900000
       },
       {
         "period": "FY2025",
-        "value": 152267550000
+        "value": 152270000000
       },
       {
         "period": "FY2026",
@@ -178,19 +220,27 @@
   },
   "business_updates": [
     {
-      "headline": "Quick commerce posted over 100% GOV growth for the third straight quarter in Q2 25/26",
-      "date": "2025-11-01",
+      "headline": "Swiggy reports FY26 revenue of ₹23,053 crore, up 51.4% YoY",
+      "date": "2026",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/quote/nse/SWIGGY"
+        "name": "ScanX",
+        "url": "https://scanx.trade/stock-market-news/companies/swiggy-reports-fy26-consolidated-revenue-of-23-053-crore-net-loss-at-4-154-crore-as-quick-commerce-expansion-weighs-on-profitability/39789866"
       }
     },
     {
-      "headline": "Swiggy reported FY2026 revenue of INR 230.53 billion, up 51.40% YoY",
-      "date": "2026-03-31",
+      "headline": "Food Delivery annual operating profit crosses ₹1,000 crore in FY26",
+      "date": "2026",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/quote/nse/SWIGGY"
+        "name": "IndMoney",
+        "url": "https://www.indmoney.com/blog/stocks/swiggy-q4-fy26-results-stock-falling-explained"
+      }
+    },
+    {
+      "headline": "Q4 FY26 revenue jumps 45% to ₹6,383 crore as quarterly net loss narrows to ₹800 crore",
+      "date": "2026",
+      "source": {
+        "name": "Indian Startup News",
+        "url": "https://indianstartupnews.com/news/swiggy-revenue-jumps-45-to-rs-6383-crore-in-q4-fy26-net-loss-falls-to-rs-800-crore-11816099"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is an over-the-top subscription video-on-demand and streaming service owned and operated by Amazon.com, Inc.",
-  "last_refreshed": "2026-11-29T12:29:02.882Z",
+  "description": "Prime Video is an over-the-top streaming and digital entertainment service owned and operated by Amazon.com, Inc.",
+  "last_refreshed": "2026-12-04T04:46:21.743Z",
   "stock": {
     "applicable": false,
-    "value": 261,
+    "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
+    "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Amazon.com, Inc. Stock price as Prime Video is not individually listed.",
+    "note": "Prime Video is a business unit of Amazon.com, Inc. (NASDAQ: AMZN) and does not have a standalone stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -30,26 +30,20 @@
     "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Content Spending (2022)",
-        "value": 16600000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "press_estimate"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 2000000000,
-    "value_high": 3000000000,
+    "value_low": 3600000000,
+    "value_high": 5400000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled by taking a baseline annual revenue run rate of $20 billion (derived from CEO Andy Jassy's statement of 'tens of billions') and applying a typical streaming/OTT marketing-to-revenue ratio of 10% to 15%.",
+    "derivation": "Modeled using reported commentary indicating Prime Video spends roughly 18% of expenditure on marketing & promotions, applied against CEO Andy Jassy's disclosed revenue run rate range of tens of billions of dollars ($20B to $30B baseline).",
     "source": {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/analysis/amazon-says-prime-video-revenue-is-running-at-tens-of-billions-200690565",
-      "date": "2026-10-29"
+      "name": "Muvi",
+      "url": "https://www.muvi.com/blogs/how-does-prime-video-make-money",
+      "date": "unknown"
     }
   },
   "trend_history": {
@@ -140,7 +134,15 @@
   },
   "business_updates": [
     {
-      "headline": "Prime Video achieved profitability in its own right with revenue run rate in tens of billions of dollars",
+      "headline": "Amazon CEO Andy Jassy highlights Prime Video as profitable with a revenue run rate in the tens of billions of dollars",
+      "date": "2026-10-29",
+      "source": {
+        "name": "Tamtam",
+        "url": "https://www.tamtam.ai/c/prime-video-and-amazon-mgm-studios/account-plan"
+      }
+    },
+    {
+      "headline": "Prime Video advertising tier reaches over 315 million monthly active users globally",
       "date": "2026-10-29",
       "source": {
         "name": "Investing.com",
@@ -148,11 +150,11 @@
       }
     },
     {
-      "headline": "Amazon announces plan to invest over $2 billion to expand Prime Video in Latin America",
-      "date": "2026-10-01",
+      "headline": "Amazon announces over $2 billion investment push for Prime Video in Latin America between 2027 and 2030",
+      "date": "2026-10-29",
       "source": {
-        "name": "Markets Insider",
-        "url": "https://markets.businessinsider.com/news/stocks/amazon-stock-amzn-drops-despite-2b-prime-video-investment-push-1036480786"
+        "name": "TipRanks",
+        "url": "https://www.tipranks.com/news/amazon-stock-amzn-drops-despite-2b-prime-video-investment-push"
       }
     }
   ]

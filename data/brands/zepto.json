@@ -4,88 +4,108 @@
   "parent": "Kiranakart Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Quick Commerce",
-  "description": "Zepto is an Indian quick-commerce platform operated by Kiranakart Technologies Pvt Ltd that delivers groceries and everyday essentials through a network of dark stores.",
-  "last_refreshed": "2026-11-29T12:34:57.113Z",
+  "description": "Zepto is an Indian quick-commerce 10-minute grocery delivery platform owned and operated by Kiranakart Technologies Pvt Ltd.",
+  "last_refreshed": "2026-12-04T04:54:01.715Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Privately held company with an IPO filing pending approval.",
+    "note": "Unlisted private entity preparing for an IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 115500000000,
-    "currency": "INR",
+    "value": 22623.58,
+    "currency": "INR (in Cr)",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zepto-ipo-filing-reveals-fast-050717430.html",
-      "date": ""
+      "name": "Inc42",
+      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": -59100000000,
-    "currency": "INR",
+    "value": -5905.19,
+    "currency": "INR (in Cr)",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zepto-ipo-filing-reveals-fast-050717430.html",
-      "date": ""
+      "name": "Inc42",
+      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
+      "date": "2026"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Total Expenditure",
+        "value": 29026.75,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Advertising Self-Promotion Spend",
+        "value": 1389.12,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Warehousing, Packaging & Last-mile Services",
+        "value": 2779.84,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 11550000000,
-    "value_high": 17325000000,
-    "currency": "INR",
+    "value_low": 1389.12,
+    "value_high": 1389.12,
+    "currency": "INR (in Cr)",
     "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Calculated by applying a standard quick-commerce revenue ratio benchmark of 10% to 15% to Zepto's disclosed FY2026 operating revenue of ₹115.5 billion.",
-    "source": null
+    "tier": "1_disclosed",
+    "derivation": "Directly disclosed in Zepto's draft financial disclosures (UDRHP) for FY26 as ₹1,389.12 crore spent on advertising itself.",
+    "source": {
+      "name": "Inc42",
+      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
+      "date": "2026"
+    }
   },
   "trend_history": {
     "stock": [],
     "revenue": [
       {
         "period": "FY2023",
-        "value": 20776000000
+        "value": 2024
       },
       {
         "period": "FY2024",
-        "value": 44985700000
+        "value": 4454
       },
       {
         "period": "FY2025",
-        "value": 111099400000
+        "value": 11109.94
       },
       {
         "period": "FY2026",
-        "value": 115500000000
+        "value": 22623.58
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Zepto IPO filing reveals fast growth, bigger losses, and ₹115.5 billion operating revenue for fiscal 2026",
-      "date": "",
+      "headline": "Zepto receives observation letter from SEBI for its IPO filing",
+      "date": "May 2026",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zepto-ipo-filing-reveals-fast-050717430.html"
+        "name": "India Marketing JP",
+        "url": "https://india-marketing.jp/en/india-company/zepto"
       }
     },
     {
-      "headline": "Indian quick commerce startup Zepto files confidentially for $1.22 billion IPO",
-      "date": "",
+      "headline": "Zepto's ad revenue surges to ₹1,635.73 Cr, exceeding self-advertising spend",
+      "date": "2026",
       "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2025/12/29/zepto-confidential-ipo-filing-india-quick-commerce-instamart-swiggy-blinkit-zomato-eternal-flipkart-amazon.html?msockid=0a78734812516d9520186599135b6c8a"
+        "name": "Inc42",
+        "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs"
       }
     }
   ]

@@ -1,18 +1,18 @@
 {
-  "name": "TCS",
+  "name": "Tata Consultancy Services",
   "slug": "tcs",
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is a global IT services, consulting, and business solutions company operating as a publicly traded flagship subsidiary of the Tata Group.",
-  "last_refreshed": "2026-11-29T12:34:04.510Z",
+  "description": "Tata Consultancy Services (TCS) is an Indian multinational IT services, consulting, and business solutions provider, operating as a major subsidiary of the Tata Group.",
+  "last_refreshed": "2026-12-04T04:51:56.654Z",
   "stock": {
     "applicable": true,
-    "value": 2572.5,
+    "value": 2075.25,
     "currency": "INR",
     "ticker": "TCS.NS",
-    "as_of": "2026-11-27",
-    "note": "Reflects TCS standalone listing on the National Stock Exchange of India (NSE)",
+    "as_of": "2026-12-04",
+    "note": "Direct stock listing on NSE and BSE",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -22,19 +22,19 @@
     "confidence": "disclosed",
     "source": {
       "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/TCS.NS",
-      "date": "2026-11-27"
+      "url": "https://ca.finance.yahoo.com/quote/TCS.NS/research-reports",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": 7500000000,
-    "currency": "USD",
+    "value": 656110000000,
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TCS Investor Relations",
-      "url": "https://www.tcs.com/investor-relations",
-      "date": "2026-11-26"
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+      "date": "2026"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 13351050000,
-    "value_high": 40053150000,
+    "value_low": 13351000000,
+    "value_high": 26702100000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a category-typical B2B IT services marketing-to-revenue ratio of 0.5% to 1.5% against TCS's disclosed FY2026 annual revenue of 2,670,210,000,000 INR.",
+    "derivation": "Modeled using an enterprise B2B IT services benchmark of 0.5% to 1.0% of annual revenue applied to TCS's reported FY2026 revenue of ₹2,670,210 million.",
     "source": null
   },
   "trend_history": {
@@ -131,6 +131,10 @@
       {
         "date": "2026-11-27",
         "value": 2572.5
+      },
+      {
+        "date": "2026-12-04",
+        "value": 2075.25
       }
     ],
     "revenue": [
@@ -210,19 +214,11 @@
   },
   "business_updates": [
     {
-      "headline": "TCS partners with Zoho Corp’s ManageEngine to supercharge sovereign cloud adoption in India",
-      "date": "2026-10-13",
+      "headline": "TCS reports consolidated revenue of ₹73,188 crore in Q2 FY27, up 11.2% year-on-year, driven by enterprise AI adoption and solid deal wins.",
+      "date": "2026-10-01",
       "source": {
-        "name": "TCS Investor Relations",
-        "url": "https://www.tcs.com/investor-relations"
-      }
-    },
-    {
-      "headline": "TCS and IEM Kolkata partner to establish an AI-focused Centre of Excellence to advance industry-academia innovation",
-      "date": "2026-09-28",
-      "source": {
-        "name": "TCS Investor Relations",
-        "url": "https://www.tcs.com/investor-relations"
+        "name": "Bajaj Broking",
+        "url": "https://www.bajajbroking.in/share-market-news/tcs-share-price-target-2026-analysis-and-forecast"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": "JioStar",
   "entity_type": "india_private_registered",
   "category": "OTT",
-  "description": "JioHotstar is an Indian streaming platform operated by JioStar, a media joint venture majority-owned by listed parent Reliance Industries Limited.",
-  "last_refreshed": "2026-11-29T12:25:32.268Z",
+  "description": "JioHotstar is a major Indian OTT video streaming platform created from the merger of JioCinema and Disney+ Hotstar under JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
+  "last_refreshed": "2026-12-04T04:44:19.800Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Not independently listed; parent entity JioStar is a joint venture majority-owned by Reliance Industries Limited (RELIANCE.NS).",
+    "note": "JioHotstar is a brand operated by joint venture JioStar, consolidated under parent entity Reliance Industries (RELIANCE.NS); it does not have a separate listed ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -22,8 +22,8 @@
     "confidence": "disclosed",
     "source": {
       "name": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/articleshow/131296128.cms",
-      "date": "2026"
+      "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms",
+      "date": "2026-03-31"
     }
   },
   "operating_profit": {
@@ -33,8 +33,8 @@
     "confidence": "disclosed",
     "source": {
       "name": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/articleshow/131296128.cms",
-      "date": "2026"
+      "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms",
+      "date": "2026-03-31"
     }
   },
   "expenses": {
@@ -47,7 +47,7 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled at 10%–15% of reported operating revenue (₹31,048 crore), based on OTT industry benchmark ratios for user acquisition, brand integration, and sports rights promotion.",
+    "derivation": "Modeled using a category-typical OTT revenue ratio of 10% to 15% applied to JioStar's operating revenue of Rs 31,048 crore for FY26.",
     "source": null
   },
   "trend_history": {
@@ -89,19 +89,19 @@
   },
   "business_updates": [
     {
-      "headline": "JioStar posts ₹3,210 crore profit as Disney's India JV losses narrow",
-      "date": "2026",
+      "headline": "JioHotstar launches following merger of JioCinema and Disney+ Hotstar, crossing 100 million paid users within five weeks",
+      "date": "2025-02-14",
       "source": {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/articleshow/131296128.cms"
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/companies/news/jiostar-revenue-hits-rs-10-006-cr-jiohotstar-crosses-100-mn-paid-user-125042501547_1.html"
       }
     },
     {
-      "headline": "Disney trims India JV loss as JioStar reports ₹3,145 crore net profit post-merger",
-      "date": "2026",
+      "headline": "JioStar reports Rs 3,210 crore profit and Rs 31,048 crore revenue for FY26",
+      "date": "2026-03-31",
       "source": {
-        "name": "exchange4media",
-        "url": "https://www.exchange4media.com/media-tv-news/disney-trims-india-jv-loss-to-44-million-as-jiostar-posts-rs-3145-crore-profit-157689.html"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms"
       }
     }
   ]

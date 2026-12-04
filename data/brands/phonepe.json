@@ -1,40 +1,40 @@
 {
   "name": "PhonePe",
   "slug": "phonepe",
-  "parent": "PhonePe Pvt Ltd",
+  "parent": "Walmart Inc.",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "PhonePe is an Indian digital payments and financial services platform, operating as a private entity majority-owned by US retail giant Walmart Inc.",
-  "last_refreshed": "2026-12-01T21:50:21.928Z",
+  "description": "PhonePe is an Indian digital payments and financial services platform majority-owned by US retail giant Walmart.",
+  "last_refreshed": "2026-12-04T04:55:58.577Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "PhonePe is a private registered entity majority-owned (~72-73%) by Walmart Inc. and is not separately listed.",
+    "note": "Company is privately held and majority-owned by Walmart; it has confidentially filed for an IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 71148000000,
-    "currency": "INR",
+    "value": 7115,
+    "currency": "INR (in Crore)",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Inc42 Media",
-      "url": "https://www.linkedin.com/posts/inc42_news-inc42-ipo-activity-7375846418210676736-3VeM",
-      "date": "2025"
+      "name": "BW Marketing World",
+      "url": "https://www.bwmarketingworld.com/article/phonepe-confidentially-files-for-usd135-bn-ipo-backed-by-walmart-572910",
+      "date": "2026-01-01"
     }
   },
   "operating_profit": {
-    "value": -17274000000,
-    "currency": "INR",
+    "value": -1727,
+    "currency": "INR (in Crore)",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Inc42 Media",
-      "url": "https://www.linkedin.com/posts/inc42_news-inc42-ipo-activity-7375846418210676736-3VeM",
-      "date": "2025"
+      "name": "BW Marketing World",
+      "url": "https://www.bwmarketingworld.com/article/phonepe-confidentially-files-for-usd135-bn-ipo-backed-by-walmart-572910",
+      "date": "2026-01-01"
     }
   },
   "expenses": {
@@ -42,17 +42,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 7000000000,
-    "value_high": 10670000000,
-    "currency": "INR",
+    "value_low": 1000,
+    "value_high": 1400,
+    "currency": "INR (in Crore)",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using a category-typical fintech marketing-to-revenue ratio of 10% to 15% applied to PhonePe's FY25 operating revenue of ₹7,114.8 crore (INR 71,148,000,000), taking into account reported cost discipline and a 21.6% YoY reduction in advertising spend.",
-    "source": {
-      "name": "Fiscal Zenith",
-      "url": "https://fiscalzenith.com/phonepe-from-a-flipkart-side-project-to-indias-largest-payments-platform-and-a-14-5-billion-ipo",
-      "date": "2026"
-    }
+    "derivation": "Modeled using a category-typical marketing-to-revenue benchmark of 15% to 20% applied to PhonePe's reported FY2025 revenue of ₹7,115 crore.",
+    "source": null
   },
   "trend_history": {
     "stock": [],
@@ -74,16 +70,20 @@
         "value": 6900000000
       },
       {
+        "period": "FY2022",
+        "value": 1646
+      },
+      {
         "period": "FY2023",
-        "value": 29140000000
+        "value": 2914
       },
       {
         "period": "FY2024",
-        "value": 50641000000
+        "value": 5064
       },
       {
         "period": "FY2025",
-        "value": 71148000000
+        "value": 7115
       },
       {
         "period": "FY2026",
@@ -97,27 +97,19 @@
   },
   "business_updates": [
     {
-      "headline": "PhonePe pre-files draft red herring prospectus for ₹12,000 crore IPO; listing paused due to market conditions",
-      "date": "2026-03",
+      "headline": "PhonePe confidentially files for USD 1.35 billion IPO backed by Walmart",
+      "date": "2026-01-01",
       "source": {
-        "name": "Swadeshi Apps",
-        "url": "https://swadeshiapps.com/finance/phonepe"
+        "name": "BW Marketing World",
+        "url": "https://www.bwmarketingworld.com/article/phonepe-confidentially-files-for-usd135-bn-ipo-backed-by-walmart-572910"
       }
     },
     {
-      "headline": "Operating revenue surges 40.5% YoY to ₹7,114.8 crore in FY25, narrowing net loss to ₹1,727.4 crore",
-      "date": "2025",
+      "headline": "PhonePe targets up to $10.5 billion IPO valuation with FY25 revenue at ₹7,115 crore",
+      "date": "2026-01-01",
       "source": {
-        "name": "Inc42 Media",
-        "url": "https://www.linkedin.com/posts/inc42_news-inc42-ipo-activity-7375846418210676736-3VeM"
-      }
-    },
-    {
-      "headline": "Walmart holding in PhonePe stands at ~71.77% via WM Digital Commerce Holdings ahead of planned OFS",
-      "date": "2026-01",
-      "source": {
-        "name": "Fiscal Zenith",
-        "url": "https://fiscalzenith.com/phonepe-from-a-flipkart-side-project-to-indias-largest-payments-platform-and-a-14-5-billion-ipo"
+        "name": "mStock",
+        "url": "https://www.mstock.com/articles/phone-pe-ipo-price-date-expected-launch-date-details-everything-you-need-to-know"
       }
     }
   ]

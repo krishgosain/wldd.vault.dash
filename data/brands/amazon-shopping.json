@@ -1,83 +1,57 @@
 {
   "name": "Amazon Shopping",
   "slug": "amazon-shopping",
-  "parent": "Amazon.com, Inc.",
+  "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the flaghip online retail marketplace owned and operated by public parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-11-29T12:28:07.848Z",
+  "description": "Amazon Shopping is the core global online retail and marketplace service operated by parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-12-04T04:45:09.298Z",
   "stock": {
     "applicable": false,
-    "value": 254.12,
+    "value": 258.78,
     "currency": "USD",
-    "ticker": "NASDAQ:AMZN",
-    "as_of": "2026-11-27",
-    "note": "Reflects parent company Amazon.com, Inc. (AMZN), not the Amazon Shopping brand specifically.",
+    "ticker": "AMZN",
+    "as_of": "2026-12-04",
+    "note": "Reflects parent company Amazon.com, Inc., not this brand specifically",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 716920000000,
+    "value": 201900000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tavily Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
-      "date": "2025"
+      "name": "Syfe",
+      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
+      "date": "2026-11-30"
     }
   },
   "operating_profit": {
-    "value": 79970000000,
+    "value": 28100000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tavily Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
-      "date": "2025"
+      "name": "Syfe",
+      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
+      "date": "2026-11-30"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of sales (Q1 2026)",
-        "value": 87463000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Fulfillment (Q1 2026)",
-        "value": 27289000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Technology and infrastructure (Q1 2026)",
-        "value": 29567000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Sales and marketing (Q1 2026)",
-        "value": 10314000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "General and administrative (Q1 2026)",
-        "value": 2587000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 10314000000,
-    "value_high": 10314000000,
+    "value_low": 8076000000,
+    "value_high": 12114000000,
     "currency": "USD",
-    "period": "Q1 2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed as 'Sales and marketing' expense of $10,314 million in Amazon.com, Inc.'s Q1 2026 quarterly results statement.",
+    "period": "Q3 2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled using a standard e-commerce marketing-to-revenue ratio of 4% to 6% applied to Amazon's total reported Q3 2026 net sales of $201.9 billion.",
     "source": {
-      "name": "Amazon.com, Inc. Investor Relations",
-      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/default.aspx",
-      "date": "2026"
+      "name": "Syfe",
+      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
+      "date": "2026-11-30"
     }
   },
   "trend_history": {
@@ -125,6 +99,10 @@
       {
         "date": "2026-11-27",
         "value": 254.12
+      },
+      {
+        "date": "2026-12-04",
+        "value": 258.78
       }
     ],
     "revenue": [
@@ -178,7 +156,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 201944000000
+        "value": 201900000000
       },
       {
         "period": "Q4 2025",
@@ -188,19 +166,27 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon Autos Plans to Launch Services in U.K. in Early 2027",
-      "date": "2026-11-25",
+      "headline": "Amazon reported Q3 2026 total net sales of $201.9 billion, up 12% YoY, with record operating margin of 13.9%",
+      "date": "2026-11-30",
       "source": {
-        "name": "The Wall Street Journal",
-        "url": "https://robinhood.com/us/en/stocks/AMZN?source=sherwood"
+        "name": "Syfe",
+        "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
       }
     },
     {
-      "headline": "Bernstein Crowns Walmart as Clear Leader in E-Commerce Over Costco and Amazon",
-      "date": "2026-11-24",
+      "headline": "AWS net sales rose 39% YoY to $46.0 billion in Q3 2026, generating $17.8 billion in operating income",
+      "date": "2026-11-30",
       "source": {
-        "name": "TipRanks",
-        "url": "https://robinhood.com/us/en/stocks/AMZN?source=sherwood"
+        "name": "Syfe",
+        "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
+      }
+    },
+    {
+      "headline": "Amazon advertising segment generated $19.6 billion in Q3 2026 revenue, growing 11% year-over-year",
+      "date": "2026-11-30",
+      "source": {
+        "name": "Admiral Markets",
+        "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest"
       }
     }
   ]

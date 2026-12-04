@@ -4,24 +4,24 @@
   "parent": "Dreamplug Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "CRED is an Indian reward-based credit card payment and fintech platform operated by Dreamplug Technologies Pvt Ltd.",
-  "last_refreshed": "2026-12-01T21:56:20.703Z",
+  "description": "CRED is an Indian financial technology app operated by Dreamplug Technologies Private Limited that provides credit card payments, lending, and rewards-based financial services.",
+  "last_refreshed": "2026-12-04T04:59:16.721Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "CRED is a privately registered company and does not have a public stock ticker.",
+    "note": "CRED is a private unlisted entity and does not trade publicly.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 24730000000,
     "currency": "INR",
-    "period": "FY2024",
+    "period": "FY24",
     "confidence": "disclosed",
     "source": {
-      "name": "Cred (company) - Wikipedia",
+      "name": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Cred_(company)",
       "date": "2024-09-30"
     }
@@ -29,10 +29,10 @@
   "operating_profit": {
     "value": -16440000000,
     "currency": "INR",
-    "period": "FY2024",
+    "period": "FY24",
     "confidence": "disclosed",
     "source": {
-      "name": "Cred (company) - Wikipedia",
+      "name": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Cred_(company)",
       "date": "2024-09-30"
     }
@@ -56,12 +56,12 @@
     "value_low": 2220000000,
     "value_high": 2220000000,
     "currency": "INR",
-    "period": "FY2021",
+    "period": "FY21",
     "tier": "1_disclosed",
-    "derivation": "Disclosed marketing expenditure of ₹222 crore for FY21 as reported in company financial documents shared with press.",
+    "derivation": "Disclosed marketing expense of ₹222 crore for FY21 from official filings reported by financial media.",
     "source": {
-      "name": "Livemint",
-      "url": "https://www.livemint.com/companies/news/cred-fy21-losses-widen-as-marketing-spends-grow-manifold-11646404617147.html",
+      "name": "VCCircle",
+      "url": "https://www.vccircle.com/company/dreamplug-technologies-pvt-ltd",
       "date": "2022-03-04"
     }
   },
@@ -90,7 +90,7 @@
       },
       {
         "period": "FY21",
-        "value": 880000000
+        "value": 955300000
       },
       {
         "period": "FY24",
@@ -103,8 +103,16 @@
       "headline": "CRED nears Rs 2,500 Cr revenue in FY24; cuts operating losses by 41%",
       "date": "2024-09-30",
       "source": {
-        "name": "Cred (company) - Wikipedia",
+        "name": "EnTrackr via Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cred_(company)"
+      }
+    },
+    {
+      "headline": "Cred FY21 losses widen as marketing spends grow manifold",
+      "date": "2022-03-04",
+      "source": {
+        "name": "VCCircle",
+        "url": "https://www.vccircle.com/company/dreamplug-technologies-pvt-ltd"
       }
     }
   ]

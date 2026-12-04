@@ -4,28 +4,28 @@
   "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "Audio Streaming",
-  "description": "Audible is an audio streaming and digital audiobook service operating as a wholly owned subsidiary of Amazon.com, Inc.",
-  "last_refreshed": "2026-11-29T12:25:11.450Z",
+  "description": "Audible is a leading seller and producer of digital audiobooks, original spoken-word titles, and podcast content, operating as a wholly owned subsidiary of Amazon.com, Inc.",
+  "last_refreshed": "2026-12-04T04:43:35.397Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Audible is a wholly owned subsidiary of Amazon.com, Inc. (NASDAQ: AMZN) and does not trade as an independent equity.",
+    "note": "Audible was acquired by Amazon in March 2008 and is a wholly owned subsidiary; public market trading reflects parent company Amazon.com, Inc. (NASDAQ: AMZN).",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "FY2023",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2023",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -34,12 +34,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 50000000,
-    "value_high": 150000000,
+    "value_low": 150000000,
+    "value_high": 300000000,
     "currency": "USD",
-    "period": "FY2023",
-    "tier": "4_triangulated",
-    "derivation": "Brand-level marketing spend is not separately reported by Amazon; estimated based on general ad-spend and subscriber acquisition patterns for major digital audio streaming platforms.",
+    "period": "FY2025",
+    "tier": "3_modeled",
+    "derivation": "Modeled using standard digital content streaming marketing spend ratios (approx. 10-15% of estimated segment revenue) applied to Audible's scaled subscriber base within Amazon's digital media ecosystem.",
     "source": null
   },
   "trend_history": {
@@ -48,7 +48,15 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon acquired Audible for approximately $300 million",
+      "headline": "Audible launches first-ever bookless bookstore experiential pop-up 'Audible Story House' in NYC",
+      "date": "2026-04-30",
+      "source": {
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/news/AMZN/audible-opens-doors-to-first-ever-bookless-u3mhx1sixmfd.html"
+      }
+    },
+    {
+      "headline": "Amazon completes acquisition of digital audiobook seller Audible for $300 million",
       "date": "2008-03-19",
       "source": {
         "name": "FourWeekMBA",

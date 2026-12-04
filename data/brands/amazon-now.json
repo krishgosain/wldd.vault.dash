@@ -1,31 +1,31 @@
 {
   "name": "Amazon Now",
   "slug": "amazon-now",
-  "parent": "Amazon.com, Inc.",
+  "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Quick Commerce",
-  "description": "Amazon Now is the ultra-fast quick commerce delivery brand operated under global e-commerce and technology leader Amazon.com, Inc.",
-  "last_refreshed": "2026-11-29T12:28:38.281Z",
+  "description": "Amazon Now is the quick commerce express delivery service unit of publicly listed e-commerce parent Amazon.com, Inc.",
+  "last_refreshed": "2026-12-04T04:45:39.445Z",
   "stock": {
     "applicable": false,
-    "value": 244.43,
+    "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
-    "as_of": "2026-11-25",
-    "note": "Reflects parent company Amazon.com, Inc. (AMZN); Amazon Now does not trade separately.",
+    "ticker": null,
+    "as_of": null,
+    "note": "Amazon Now is a brand/product offering of Amazon.com, Inc. (NASDAQ: AMZN) and does not have its own stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "3Q2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "3Q2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -34,12 +34,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 15000000000,
-    "value_high": 25000000000,
+    "value_low": 50000000,
+    "value_high": 150000000,
     "currency": "USD",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using Amazon parent company annual revenue of ~$716.92B multiplied by an estimated category-typical marketing intensity ratio of 2% to 3.5% for global digital retail and services operations.",
+    "derivation": "Estimated using a 5-10% category-typical marketing-to-revenue ratio applied against estimated regional quick commerce operational scale under parent company Amazon.",
     "source": null
   },
   "trend_history": {
@@ -150,19 +150,11 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon Reports Q3 2026 Net Sales of $201.94 Billion",
-      "date": "2026-10-29",
+      "headline": "Amazon Launches Partnership with Uber Eats Featuring $0 Delivery Fee for Prime Members",
+      "date": "2026-11-06",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/AMZN"
-      }
-    },
-    {
-      "headline": "Amazon Advertising Services Expands into Key High-Margin Secondary Profit Driver",
-      "date": "2025-11-01",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/where-amazon-amzn-stock-3-135300605.html"
+        "name": "Stock Titan",
+        "url": "https://www.stocktitan.net/overview/AMZN"
       }
     }
   ]

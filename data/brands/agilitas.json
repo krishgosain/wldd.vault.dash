@@ -1,18 +1,18 @@
 {
   "name": "Agilitas",
   "slug": "agilitas",
-  "parent": "Agilitas Sports Pvt Ltd",
+  "parent": "Agilitas Sports Private Limited",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian sportswear and athletic footwear business operated by Agilitas Sports Private Limited, integrating manufacturing, retail, and brand distribution.",
-  "last_refreshed": "2026-11-29T12:32:53.058Z",
+  "description": "Agilitas is an Indian sports and footwear brand operated by its parent company Agilitas Sports Private Limited.",
+  "last_refreshed": "2026-12-04T04:49:41.447Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Unlisted private limited company",
+    "note": "Agilitas Sports Private Limited is a private unlisted company.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -38,17 +38,32 @@
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Advertising and promotional expenses (FY25)",
+        "value": 842000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Advertising and promotional expenses (FY26)",
+        "value": 2620000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 507550000,
-    "value_high": 812080000,
+    "value_low": 842000000,
+    "value_high": 2620000000,
     "currency": "INR",
-    "period": "FY2025",
-    "tier": "3_modeled",
-    "derivation": "Modeled based on a typical 5% to 8% marketing-to-revenue ratio for sportswear and athletic footwear brands applied to Agilitas' reported FY2025 revenue of ₹1,015.1 Cr.",
-    "source": null
+    "period": "FY2025-FY2026",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed advertising and promotional expenses reported as Rs 84.2 crore in FY25 and Rs 262 crore in FY26.",
+    "source": {
+      "name": "Indian Retailer",
+      "url": "https://www.indianretailer.com/news/retail-india-news-agilitas-sports-secures-strategic-investment-spring-marketing-capital",
+      "date": "2026-06-03"
+    }
   },
   "trend_history": {
     "stock": [],
@@ -69,19 +84,11 @@
   },
   "business_updates": [
     {
-      "headline": "Virat Kohli's stake in Agilitas Sports rises to 6.4% after one8 merger",
-      "date": "2026-06-01",
+      "headline": "Agilitas Sports Secures Strategic Investment from Spring Marketing Capital",
+      "date": "2026-06-03",
       "source": {
-        "name": "Storyboard18",
-        "url": "https://www.storyboard18.com/brand-marketing/virat-kohlis-stake-in-agilitas-sports-rises-to-6-4-after-one8-merger-113653.htm"
-      }
-    },
-    {
-      "headline": "Agilitas Sports raises Rs 225 crore from Nexus and Rainmatter for manufacturing expansion and brand building",
-      "date": "2026-06-01",
-      "source": {
-        "name": "Ascendants",
-        "url": "https://ascendants.in/business-stories/agilitas-sports-raises-rs-225-crore-sportswear-ecosystem"
+        "name": "Indian Retailer",
+        "url": "https://www.indianretailer.com/news/retail-india-news-agilitas-sports-secures-strategic-investment-spring-marketing-capital"
       }
     }
   ]

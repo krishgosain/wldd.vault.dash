@@ -4,51 +4,51 @@
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
   "category": "Auto / EV",
-  "description": "Bajaj EV is the electric vehicle division of publicly listed manufacturer Bajaj Auto Ltd., producing electric two- and three-wheelers including the Chetak scooter line.",
-  "last_refreshed": "2026-11-29T12:30:58.065Z",
+  "description": "Bajaj EV is the electric vehicle division of listed automotive manufacturer Bajaj Auto Ltd., manufacturing electric two-wheelers such as the Chetak and electric three-wheelers.",
+  "last_refreshed": "2026-12-04T04:48:35.792Z",
   "stock": {
     "applicable": false,
-    "value": 10485,
+    "value": null,
     "currency": "INR",
-    "ticker": "BAJAJ-AUTO.NS",
-    "as_of": "2026-11-29",
-    "note": "Reflects parent company Bajaj Auto Ltd., as Bajaj EV is not separately listed.",
+    "ticker": null,
+    "as_of": null,
+    "note": "Reflects parent Bajaj Auto Ltd (NSE: BAJAJ-AUTO), not Bajaj EV specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 650872200000,
+    "value": 47170000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Upstox",
-      "url": "https://upstox.com/stocks/bajaj-auto-limited-share-price/INE917I01010",
-      "date": "2026-11-29"
+      "name": "Bajaj Auto Ltd. Share Price Today: Live updates",
+      "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO",
+      "date": "2026-03-31"
     }
   },
   "operating_profit": {
-    "value": 139515400000,
+    "value": null,
     "currency": "INR",
     "period": "FY2026",
-    "confidence": "disclosed",
-    "source": {
-      "name": "Upstox",
-      "url": "https://upstox.com/stocks/bajaj-auto-limited-share-price/INE917I01010",
-      "date": "2026-11-29"
-    }
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 9763000000,
-    "value_high": 16270000000,
+    "value_low": 1415100000,
+    "value_high": 2358500000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard automotive industry ad-spend ratio of 1.5% to 2.5% against Bajaj Auto's reported FY2026 revenue of ₹65,087.22 crore.",
-    "source": null
+    "derivation": "Modeled by applying a standard auto industry marketing-to-revenue ratio of 3% to 5% to Bajaj EV's disclosed FY2026 unit revenue of ₹47.17 billion (₹4,717 crore).",
+    "source": {
+      "name": "Bajaj Auto Ltd. Share Price Today: Live updates",
+      "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO",
+      "date": "2026-03-31"
+    }
   },
   "trend_history": {
     "stock": [
@@ -152,7 +152,7 @@
       },
       {
         "period": "FY2026",
-        "value": 650872200000
+        "value": 47170000000
       },
       {
         "period": "Jun 2026",
@@ -170,19 +170,27 @@
   },
   "business_updates": [
     {
-      "headline": "India's Bajaj Auto deepens EV push with motorcycle plans, Chetak expansion",
-      "date": "2026-11-27",
+      "headline": "Bajaj Auto's EV unit posted ₹47.17 billion revenue for FY26",
+      "date": "2026-03-31",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/latest-news"
+        "name": "Zerodha Markets",
+        "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO"
       }
     },
     {
-      "headline": "Bajaj Auto reports record quarterly performance driven by strong growth in exports, premium motorcycles, and EVs",
-      "date": "2026-10-15",
+      "headline": "Bajaj Auto EV segment turns officially profitable with Chetak sales volume up 80% YoY",
+      "date": "2026-05-07",
       "source": {
-        "name": "StockAnalysis",
-        "url": "https://stockanalysis.com/quote/nse/BAJAJ_AUTO"
+        "name": "YouTube / Bajaj Auto Stock Analysis 2026",
+        "url": "https://www.youtube.com/watch?v=pCGXcJ5nOs8"
+      }
+    },
+    {
+      "headline": "EVs reach ~30% of Bajaj Auto's domestic business as Q1 FY27 revenue hits record high",
+      "date": "2026-07-21",
+      "source": {
+        "name": "Livemint",
+        "url": "https://www.livemint.com/market/stock-market-news/bajaj-auto-q1-results-2026-live-bajaj-auto-results-date-today-bajaj-auto-q1-preview-bajaj-auto-share-price-ev-nse-q1fy27-11784611427461.html"
       }
     }
   ]
