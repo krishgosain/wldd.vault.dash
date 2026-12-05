@@ -4,19 +4,19 @@
   "parent": "Wispr AI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered voice dictation application developed by private software company Wispr AI, Inc.",
-  "last_refreshed": "2026-12-04T04:50:34.599Z",
+  "description": "Wispr Flow is an AI-powered voice recognition and dictation application developed by foreign private software firm Wispr AI, Inc.",
+  "last_refreshed": "2026-12-05T12:35:19.024Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Privately held company; no public stock ticker exists.",
+    "note": "Privately held by Wispr AI, Inc.; private secondary platform pricing is indicative only.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 67000000,
+    "value": 37000000,
     "currency": "USD",
     "period": "FY2026",
     "confidence": "press_estimate",
@@ -29,7 +29,7 @@
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "",
     "confidence": "not_found",
     "source": null
   },
@@ -38,16 +38,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3700000,
-    "value_high": 9700000,
+    "value_low": 1500000,
+    "value_high": 7400000,
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard 10% marketing-to-revenue ratio applied to Specter's estimated annual revenue range of $37M–$97M, aligned with reporting that Wispr Flow maintains modest paid ad spending alongside organic growth.",
+    "derivation": "Modeled by applying a category-standard 15% to 20% marketing-to-revenue ratio to estimated annual revenue bounds ($10M to $37M), accounting for modest paid ad channels across Meta, Google, and LinkedIn alongside heavy organic social growth.",
     "source": {
-      "name": "Specter",
-      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
-      "date": "2026-10"
+      "name": "Postbeam",
+      "url": "https://www.postbeam.ai/blog/how-wisprflow-grows",
+      "date": "2026-05"
     }
   },
   "trend_history": {
@@ -75,11 +75,11 @@
       },
       {
         "period": "FY2025",
-        "value": 3800000
+        "value": 10000000
       },
       {
         "period": "FY2026",
-        "value": 37500000
+        "value": 37000000
       },
       {
         "period": "Oct 2025",
@@ -97,7 +97,7 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr Flow raised $280 million in Series B funding at a $2 billion post-money valuation led by Menlo Ventures",
+      "headline": "Wispr Flow raises $280 million Series B at a $2 billion valuation led by Menlo Ventures",
       "date": "2026-08-17",
       "source": {
         "name": "LeadWave",
@@ -105,11 +105,11 @@
       }
     },
     {
-      "headline": "Wispr Flow achieved estimated monthly web traffic of 4.6M to 5.5M visits",
-      "date": "2026-06-01",
+      "headline": "Specter estimates Wispr Flow annual revenue at $37M–$97M following rapid growth",
+      "date": "2026-10-01",
       "source": {
-        "name": "Postbeam",
-        "url": "https://www.postbeam.ai/blog/how-wisprflow-grows"
+        "name": "Specter",
+        "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow"
       }
     }
   ]

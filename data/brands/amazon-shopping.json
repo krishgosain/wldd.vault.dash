@@ -1,18 +1,18 @@
 {
   "name": "Amazon Shopping",
   "slug": "amazon-shopping",
-  "parent": "Amazon",
+  "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the core global online retail and marketplace service operated by parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-12-04T04:45:09.298Z",
+  "description": "Amazon Shopping is the primary e-commerce retail platform operated by publicly listed parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-12-05T12:33:01.542Z",
   "stock": {
     "applicable": false,
-    "value": 258.78,
+    "value": 254.12,
     "currency": "USD",
     "ticker": "AMZN",
-    "as_of": "2026-12-04",
-    "note": "Reflects parent company Amazon.com, Inc., not this brand specifically",
+    "as_of": "2026-11-30",
+    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), as Amazon Shopping is not independently listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,7 +21,7 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Syfe",
+      "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
       "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
       "date": "2026-11-30"
     }
@@ -32,24 +32,30 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Syfe",
+      "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
       "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
       "date": "2026-11-30"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Capital Expenditure",
+        "value": 77300000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 8076000000,
-    "value_high": 12114000000,
+    "value_low": 10095000000,
+    "value_high": 14133000000,
     "currency": "USD",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard e-commerce marketing-to-revenue ratio of 4% to 6% applied to Amazon's total reported Q3 2026 net sales of $201.9 billion.",
+    "derivation": "Estimated at 5% to 7% of Amazon's total quarterly revenue ($201.9 billion in Q3 2026), based on standard e-commerce marketing-to-revenue reinvestment ratios.",
     "source": {
-      "name": "Syfe",
+      "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
       "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
       "date": "2026-11-30"
     }
@@ -98,6 +104,10 @@
       },
       {
         "date": "2026-11-27",
+        "value": 254.12
+      },
+      {
+        "date": "2026-11-30",
         "value": 254.12
       },
       {
@@ -160,33 +170,25 @@
       },
       {
         "period": "Q4 2025",
-        "value": 213386000000
+        "value": 213380000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Amazon reported Q3 2026 total net sales of $201.9 billion, up 12% YoY, with record operating margin of 13.9%",
-      "date": "2026-11-30",
+      "headline": "Amazon Q3 2026 net sales rise 12% YoY to $201.9 billion, operating margin hits record 13.9%",
+      "date": "2026-10-29",
       "source": {
-        "name": "Syfe",
-        "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
+        "name": "Amazon Stock Price Today | NASDAQ: AMZN Live - Investing.com",
+        "url": "https://www.investing.com/equities/amazon-com-inc?Amazon="
       }
     },
     {
-      "headline": "AWS net sales rose 39% YoY to $46.0 billion in Q3 2026, generating $17.8 billion in operating income",
-      "date": "2026-11-30",
+      "headline": "AWS revenue accelerates 39% YoY to $46.0 billion in Q3 2026",
+      "date": "2026-10-29",
       "source": {
-        "name": "Syfe",
+        "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
         "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
-      }
-    },
-    {
-      "headline": "Amazon advertising segment generated $19.6 billion in Q3 2026 revenue, growing 11% year-over-year",
-      "date": "2026-11-30",
-      "source": {
-        "name": "Admiral Markets",
-        "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest"
       }
     }
   ]

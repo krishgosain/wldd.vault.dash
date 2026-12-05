@@ -4,75 +4,50 @@
   "parent": "OpenAI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "ChatGPT is an artificial intelligence platform developed by OpenAI offering consumer subscriptions, enterprise plans, API access, and ad-supported tiers.",
-  "last_refreshed": "2026-12-01T22:04:48.737Z",
+  "description": "ChatGPT is an artificial intelligence chatbot and platform developed by private AI research and deployment company OpenAI.",
+  "last_refreshed": "2026-12-05T12:29:34.426Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "OpenAI is a private company preparing for a potential IPO, no public stock ticker exists.",
+    "note": "ChatGPT is a product owned by OpenAI, which is a private company and not publicly traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 13070000000,
+    "value": 35000000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2026 (Annualized)",
     "confidence": "press_estimate",
     "source": {
-      "name": "Luminix",
-      "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
-      "date": "2026-06-01"
+      "name": "TechPulse",
+      "url": "https://techpulse.press/news/openai-revenue-50-billion-2026",
+      "date": "2026-10"
     }
   },
   "operating_profit": {
-    "value": -20920000000,
+    "value": null,
     "currency": "USD",
-    "period": "FY2025",
-    "confidence": "press_estimate",
-    "source": {
-      "name": "Luminix",
-      "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
-      "date": "2026-06-01"
-    }
+    "period": "2026",
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Research & Development",
-        "value": 19180000000,
-        "confidence": "press_estimate"
-      },
-      {
-        "label": "Cost of revenue",
-        "value": 7500000000,
-        "confidence": "press_estimate"
-      },
-      {
-        "label": "Sales & marketing",
-        "value": 5730000000,
-        "confidence": "press_estimate"
-      },
-      {
-        "label": "General & administrative",
-        "value": 1570000000,
-        "confidence": "press_estimate"
-      }
-    ],
-    "confidence": "press_estimate"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 5730000000,
-    "value_high": 5730000000,
+    "value_low": 3500000000,
+    "value_high": 5250000000,
     "currency": "USD",
-    "period": "FY2025",
-    "tier": "1_disclosed",
-    "derivation": "OpenAI's 2025 audited financial statement breakdown (leaked June 2026 via Ed Zitron and verified by Financial Times) discloses sales & marketing expenses of $5.73 billion.",
+    "period": "2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying a standard consumer tech SaaS marketing-to-revenue ratio of 10% to 15% against ChatGPT's reported annualized consumer subscription revenue of $35 billion in late 2026.",
     "source": {
-      "name": "Luminix",
-      "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
-      "date": "2026-06-01"
+      "name": "TechPulse",
+      "url": "https://techpulse.press/news/openai-revenue-50-billion-2026",
+      "date": "2026-10"
     }
   },
   "trend_history": {
@@ -88,7 +63,11 @@
       },
       {
         "period": "2025",
-        "value": 8000000000
+        "value": 13000000000
+      },
+      {
+        "period": "2026",
+        "value": 50000000000
       },
       {
         "period": "FY2023",
@@ -118,27 +97,19 @@
   },
   "business_updates": [
     {
-      "headline": "ChatGPT ad business hits $1 billion annualized revenue run-rate within 200 days of launch",
+      "headline": "ChatGPT Advertising Reaches $1 Billion Annualized Revenue Run Rate",
       "date": "2026-08-31",
       "source": {
-        "name": "Cryptopolitan",
-        "url": "https://www.cryptopolitan.com/ads-business-revenue-openai-record-ipo-push"
+        "name": "Thrad",
+        "url": "https://www.thrad.ai/content/openai-revenue-2026"
       }
     },
     {
-      "headline": "ChatGPT surpasses 1 billion weekly active users",
-      "date": "2026-07-01",
+      "headline": "ChatGPT Crosses 1 Billion Weekly Active Users",
+      "date": "2026-07-31",
       "source": {
         "name": "Luminix",
         "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026"
-      }
-    },
-    {
-      "headline": "OpenAI completes conversion to for-profit public benefit corporation",
-      "date": "2026-02-01",
-      "source": {
-        "name": "IntuitionLabs",
-        "url": "https://intuitionlabs.ai/articles/chatgpt-ads-economic-analysis"
       }
     }
   ]

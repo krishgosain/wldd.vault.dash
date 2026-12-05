@@ -4,43 +4,35 @@
   "parent": "Krafton Inc.",
   "entity_type": "public_parent",
   "category": "Gaming",
-  "description": "Battlegrounds Mobile India (BGMI) is a mobile battle royale video game published and operated by South Korean gaming company Krafton Inc.",
-  "last_refreshed": "2026-12-04T04:47:11.960Z",
+  "description": "Battlegrounds Mobile India (BGMI) is a mobile battle royale title owned and published in India by South Korean game developer Krafton Inc.",
+  "last_refreshed": "2026-12-05T12:33:58.296Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "KRW",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Krafton Inc. (259960.KS), not BGMI specifically.",
+    "note": "BGMI is a game brand of listed parent Krafton Inc. (259960.KS).",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 1371400000000,
+    "value": null,
     "currency": "KRW",
-    "period": "Q1 2026",
-    "confidence": "disclosed",
-    "source": {
-      "name": "ANI News",
-      "url": "https://aninews.in/news/business/krafton-hits-record-q1-2026-revenue-bgmi-drives-strong-engagement-in-india20260430144300",
-      "date": "2026-04-30"
-    }
+    "period": "Q3 2026",
+    "confidence": "not_found",
+    "source": null
   },
   "operating_profit": {
-    "value": 561600000000,
+    "value": null,
     "currency": "KRW",
-    "period": "Q1 2026",
-    "confidence": "disclosed",
-    "source": {
-      "name": "ANI News",
-      "url": "https://aninews.in/news/business/krafton-hits-record-q1-2026-revenue-bgmi-drives-strong-engagement-in-india20260430144300",
-      "date": "2026-04-30"
-    }
+    "period": "Q3 2026",
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Marketing expenses (Q3 2026)",
+        "label": "Marketing expenses (Krafton consolidated Q3 2026)",
         "value": 65000000000,
         "confidence": "disclosed"
       }
@@ -53,9 +45,9 @@
     "currency": "KRW",
     "period": "Q3 2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed directly in Krafton's Q3 2026 earnings call transcript as KRW 65 billion for quarterly marketing expenses.",
+    "derivation": "Krafton Inc. disclosed total consolidated marketing expenses of KRW 65 billion in its Q3 2026 earnings report.",
     "source": {
-      "name": "KRAFTON (259960.KS) Q3 FY2026 earnings call transcript",
+      "name": "Yahoo Finance / KRAFTON Q3 FY2026 Earnings Call Transcript",
       "url": "https://finance.yahoo.com/quote/259960.KS/earnings/259960.KS-Q3-2026-earnings_call-717813.html",
       "date": "2026-11-10"
     }
@@ -172,7 +164,7 @@
   },
   "business_updates": [
     {
-      "headline": "BGMI Air scheduled to launch on Dec 10 with 14 million pre-registrations in India",
+      "headline": "BGMI Air launches Dec 10 with 14M India pre-registrations",
       "date": "2026-11-10",
       "source": {
         "name": "Investing.com",
@@ -180,19 +172,19 @@
       }
     },
     {
-      "headline": "Krafton achieves record quarterly revenue driven by BGMI engagement in India",
-      "date": "2026-04-30",
+      "headline": "BGMI paying users jump 27% YoY driving Krafton's record earnings",
+      "date": "2026-11-10",
       "source": {
-        "name": "ANI News",
-        "url": "https://aninews.in/news/business/krafton-hits-record-q1-2026-revenue-bgmi-drives-strong-engagement-in-india20260430144300"
+        "name": "Outlook Respawn",
+        "url": "https://respawn.outlookindia.com/gaming/gaming-news/bgmi-paying-users-jump-27-yoy-as-krafton-hits-record-revenue"
       }
     },
     {
-      "headline": "BGMI paying users jump 27% YoY as Krafton records 9M 2026 revenue of KRW 3.633 trillion",
-      "date": "2026-11-10",
+      "headline": "BGMI paying users increase 17% YoY in Q1 2026 as BGIS 2026 records peak viewership",
+      "date": "2026-04-30",
       "source": {
-        "name": "TalkEsport",
-        "url": "https://www.talkesport.com/mobile-gaming/bgmi/krafton-q3-2026-results-inr-krafton-india-bgmi-air"
+        "name": "Inven Global",
+        "url": "https://labs.invenglobal.com/articles/21490/krafton-achieves-137-trillion-in-revenue-and-5616-billion-in-operating-profit-for-q1-2026"
       }
     }
   ]

@@ -4,32 +4,32 @@
   "parent": "Meta Platforms",
   "entity_type": "public_parent",
   "category": "Social",
-  "description": "Instagram is a photo and video sharing social media network owned by public parent company Meta Platforms.",
-  "last_refreshed": "2026-12-01T22:03:53.644Z",
+  "description": "Instagram is a photo and video sharing social networking service owned by parent company Meta Platforms.",
+  "last_refreshed": "2026-12-05T12:29:18.115Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Instagram is a division of Meta Platforms (NASDAQ: META) and does not have a standalone stock ticker.",
+    "note": "Instagram does not have an independent ticker; it operates as part of Meta Platforms (NASDAQ: META).",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 42520000000,
+    "value": 37130000000,
     "currency": "USD",
-    "period": "2026",
+    "period": "2025",
     "confidence": "press_estimate",
     "source": {
-      "name": "ResourceRa",
-      "url": "https://web.archive.org/web/20260420114519/https://resourcera.com/data/social/instagram-revenue",
-      "date": "2026"
+      "name": "Resourcera",
+      "url": "https://resourcera.com/data/social/instagram-revenue",
+      "date": ""
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "2026",
+    "period": "2025",
     "confidence": "not_found",
     "source": null
   },
@@ -38,17 +38,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3400000000,
-    "value_high": 5100000000,
+    "value_low": 1856500000,
+    "value_high": 3713000000,
     "currency": "USD",
-    "period": "2026",
+    "period": "2025",
     "tier": "3_modeled",
-    "derivation": "Calculated using a category-typical social media platform marketing-to-revenue ratio of 8% to 12% applied against Instagram's projected 2026 US advertising revenue of $42.52 billion.",
-    "source": {
-      "name": "ResourceRa",
-      "url": "https://web.archive.org/web/20260420114519/https://resourcera.com/data/social/instagram-revenue",
-      "date": "2026"
-    }
+    "derivation": "Modeled by applying a category-typical marketing-to-revenue ratio of 5% to 10% against Instagram's estimated 2025 US advertising revenue of $37.13 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -85,6 +81,14 @@
       {
         "period": "1Q2026",
         "value": 56311000000
+      },
+      {
+        "period": "2018",
+        "value": 11300000000
+      },
+      {
+        "period": "2021",
+        "value": 32400000000
       },
       {
         "period": "2022",
@@ -166,19 +170,19 @@
   },
   "business_updates": [
     {
-      "headline": "Instagram projected to earn $42.52 billion in US ad revenue in 2026, comprising over 53% of Meta's total income",
-      "date": "2026-01-01",
+      "headline": "Meta's Family of Apps segment, which includes Instagram, generated $55.9 billion in Q1 2026 revenue.",
+      "date": "2026",
       "source": {
-        "name": "ResourceRa",
-        "url": "https://web.archive.org/web/20260420114519/https://resourcera.com/data/social/instagram-revenue"
+        "name": "Storyboard18",
+        "url": "https://www.storyboard18.com/amp/how-it-works/facebook-and-instagram-parent-meta-reports-55-billion-in-ad-revenue-in-q1-2026-96698.htm"
       }
     },
     {
-      "headline": "Parent company Meta Platforms reports Q3 2026 revenue of $64.6 billion driven by ad growth across apps",
-      "date": "2026-10-21",
+      "headline": "Instagram generated an estimated $37.13 billion from U.S. advertising in 2025, accounting for ~50.3% of Meta's U.S. total.",
+      "date": "2025",
       "source": {
-        "name": "TheDesk.net",
-        "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report"
+        "name": "Resourcera",
+        "url": "https://resourcera.com/data/social/instagram-revenue"
       }
     }
   ]

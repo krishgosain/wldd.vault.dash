@@ -4,54 +4,50 @@
   "parent": "Eternal Ltd",
   "entity_type": "public_parent",
   "category": "Events / Ticketing",
-  "description": "District is the going-out and ticketing segment of Eternal Ltd (formerly Zomato), bundling dining-out, movie, and event ticketing into one app.",
-  "last_refreshed": "2026-12-01T22:11:05.131Z",
+  "description": "District is the going-out, dining, and ticketing business vertical operated by Eternal Ltd (formerly Zomato Ltd).",
+  "last_refreshed": "2026-12-05T12:31:54.937Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
-    "ticker": null,
+    "ticker": "ETERNAL.NS",
     "as_of": null,
-    "note": "District is an operating segment of Eternal Ltd (ETERNAL.NS) and does not have its own stock ticker.",
+    "note": "District is a business segment of listed entity Eternal Ltd; ticker applies to parent company.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 3040000000,
+    "value": 318,
     "currency": "INR",
-    "period": "Q2 FY2027",
+    "period": "Q1 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "Nicodigital",
-      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10"
+      "name": "Indian Startup News",
+      "url": "https://indianstartupnews.com/news/zomato-blinkit-owner-eternal-records-rs-20211-crore-revenue-in-q1-fy27-profit-jumps-268-to-rs-92-crore-12188331",
+      "date": "unknown"
     }
   },
   "operating_profit": {
-    "value": -550000000,
+    "value": null,
     "currency": "INR",
-    "period": "Q2 FY2027",
-    "confidence": "disclosed",
-    "source": {
-      "name": "Nicodigital",
-      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10"
-    }
+    "period": "Q1 FY27",
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 456000000,
-    "value_high": 608000000,
+    "value_low": 945,
+    "value_high": 945,
     "currency": "INR",
-    "period": "Q2 FY2027",
-    "tier": "3_modeled",
-    "derivation": "Modeled by applying a 15%-20% industry marketing-to-revenue benchmark for high-growth ticketing and going-out platforms to District's disclosed Q2 FY27 revenue of ₹304 crore.",
+    "period": "Q1 FY27",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed consolidated advertising and sales promotion spending by parent company Eternal Ltd for Q1 FY27 was Rs 945 crore.",
     "source": {
-      "name": "Nicodigital",
-      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10"
+      "name": "Indian Startup News",
+      "url": "https://indianstartupnews.com/news/zomato-blinkit-owner-eternal-records-rs-20211-crore-revenue-in-q1-fy27-profit-jumps-268-to-rs-92-crore-12188331",
+      "date": "unknown"
     }
   },
   "trend_history": {
@@ -123,6 +119,14 @@
         "value": 202110000000
       },
       {
+        "period": "Q1 FY26",
+        "value": 207
+      },
+      {
+        "period": "Q1 FY27",
+        "value": 318
+      },
+      {
         "period": "Q2 FY2027",
         "value": 3040000000
       },
@@ -138,19 +142,11 @@
   },
   "business_updates": [
     {
-      "headline": "District reports ₹304 crore revenue for September 2026 quarter, aims for break-even by June 2027",
-      "date": "2026-10",
+      "headline": "District, Eternal's going-out business, reported revenue of Rs 318 crore in Q1 FY27, up 54% YoY",
+      "date": "unknown",
       "source": {
-        "name": "Nicodigital",
-        "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
-      }
-    },
-    {
-      "headline": "Eternal expands headcount driven by quick-commerce and going-out segment bets",
-      "date": "2026-08",
-      "source": {
-        "name": "Medial",
-        "url": "https://medial.app/news/eternals-headcount-surges-on-quick-commerce-going-out-bets-d187a60baecd4"
+        "name": "Indian Startup News",
+        "url": "https://indianstartupnews.com/news/zomato-blinkit-owner-eternal-records-rs-20211-crore-revenue-in-q1-fy27-profit-jumps-268-to-rs-92-crore-12188331"
       }
     }
   ]

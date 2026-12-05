@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto / EV",
-  "description": "Ola Electric Mobility Limited is an Indian electric vehicle manufacturer specializing in electric two-wheelers and battery technology.",
-  "last_refreshed": "2026-12-01T22:00:11.832Z",
+  "description": "Ola Electric Mobility Limited is an Indian electric two-wheeler manufacturer and EV technology brand.",
+  "last_refreshed": "2026-12-05T12:28:14.628Z",
   "stock": {
     "applicable": true,
-    "value": 34.43,
+    "value": 34.28,
     "currency": "INR",
     "ticker": "OLAELEC.NS",
-    "as_of": "2026-11-16",
-    "note": "Listed on National Stock Exchange of India (NSE)",
+    "as_of": "2026-11-06",
+    "note": "Reflects live NSE stock price for Ola Electric Mobility Ltd.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -23,7 +23,7 @@
     "source": {
       "name": "Tickertape",
       "url": "https://www.tickertape.in/stocks/ola-electric-mobility-OLAE",
-      "date": "2026-11-16"
+      "date": ""
     }
   },
   "operating_profit": {
@@ -34,7 +34,7 @@
     "source": {
       "name": "Upstox",
       "url": "https://upstox.com/stocks/ola-electric-mobility-ltd-share-price",
-      "date": "2026-11-16"
+      "date": ""
     }
   },
   "expenses": {
@@ -48,12 +48,12 @@
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 900000000,
-    "value_high": 1350000000,
+    "value_low": 675900000,
+    "value_high": 1126500000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 4%-6% of FY2026 total revenue (₹2,253 crore) based on standard industry benchmark marketing-to-revenue ratios for EV and auto manufacturers.",
+    "derivation": "Estimated at 3% to 5% of FY2026 revenue of ₹2,253 crore based on standard automotive industry marketing-to-revenue benchmarks for EV OEMs.",
     "source": null
   },
   "trend_history": {
@@ -172,15 +172,15 @@
   },
   "business_updates": [
     {
-      "headline": "Ola Electric initiates strategic structural reset to focus on service execution and lower breakeven target",
+      "headline": "Ola Electric published its Q2 FY2027 shareholder letter highlighting dealer expansion and 6 GWh cell facility progress.",
       "date": "2026-11-12",
       "source": {
-        "name": "Trendlyne",
-        "url": "https://trendlyne.com/equity/2484734/OLAELEC/ola-electric-mobility-ltd"
+        "name": "Stock Analysis",
+        "url": "http://stockanalysis.com/quote/nse/OLAELEC"
       }
     },
     {
-      "headline": "Ola Electric Mobility reports positive operating cash flow in Q4 FY26 with halved operating expenses YoY",
+      "headline": "Ola Electric published its Q4 FY2026 quarterly earnings report featuring halved OpEx year-over-year.",
       "date": "2026-05-20",
       "source": {
         "name": "Stock Analysis",

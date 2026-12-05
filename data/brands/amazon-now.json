@@ -4,28 +4,28 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Quick Commerce",
-  "description": "Amazon Now is the quick commerce express delivery service unit of publicly listed e-commerce parent Amazon.com, Inc.",
-  "last_refreshed": "2026-12-04T04:45:39.445Z",
+  "description": "Amazon Now is the quick commerce delivery arm operating under parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-12-05T12:33:22.647Z",
   "stock": {
     "applicable": false,
-    "value": null,
+    "value": 250.69,
     "currency": "USD",
-    "ticker": null,
-    "as_of": null,
-    "note": "Amazon Now is a brand/product offering of Amazon.com, Inc. (NASDAQ: AMZN) and does not have its own stock ticker.",
+    "ticker": "AMZN",
+    "as_of": "2026-11-03",
+    "note": "Reflects parent company Amazon.com, Inc. (AMZN), as Amazon Now is not independently listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "not_found",
     "source": null
   },
@@ -34,13 +34,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 50000000,
-    "value_high": 150000000,
+    "value_low": 6057000000,
+    "value_high": 10095000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Estimated using a 5-10% category-typical marketing-to-revenue ratio applied against estimated regional quick commerce operational scale under parent company Amazon.",
-    "source": null
+    "derivation": "Estimated by applying an industry-standard 3% to 5% marketing-to-revenue ratio against parent company Amazon's Q3 2026 total revenue of $201.9 billion.",
+    "source": {
+      "name": "Syfe",
+      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
+      "date": "2026-11-03"
+    }
   },
   "trend_history": {
     "stock": [
@@ -73,6 +77,10 @@
         "value": 240.8
       },
       {
+        "date": "2026-11-03",
+        "value": 250.69
+      },
+      {
         "date": "2026-11-05",
         "value": 270.43
       },
@@ -98,6 +106,10 @@
       },
       {
         "date": "2026-11-27",
+        "value": 254.12
+      },
+      {
+        "date": "2026-11-30",
         "value": 254.12
       }
     ],
@@ -136,25 +148,33 @@
       },
       {
         "period": "Q1 2026",
-        "value": 181519000000
+        "value": 181500000000
       },
       {
         "period": "Q2 2026",
-        "value": 200606000000
+        "value": 200600000000
       },
       {
         "period": "Q3 2026",
-        "value": 201944000000
+        "value": 201900000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Amazon Launches Partnership with Uber Eats Featuring $0 Delivery Fee for Prime Members",
-      "date": "2026-11-06",
+      "headline": "Amazon reports record Q3 2026 operating income of $28.1 billion on $201.9 billion net sales",
+      "date": "2026-11-03",
       "source": {
-        "name": "Stock Titan",
-        "url": "https://www.stocktitan.net/overview/AMZN"
+        "name": "Bitget Academy",
+        "url": "https://www.bitget.com/academy/amazon-stock-outlook-2026-2027-how-to-trade-amzn-on-bitget"
+      }
+    },
+    {
+      "headline": "AWS re-accelerates to 39% year-on-year growth in Q3 2026 with $46.0 billion in sales",
+      "date": "2026-11-03",
+      "source": {
+        "name": "Syfe",
+        "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
       }
     }
   ]

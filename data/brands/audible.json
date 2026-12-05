@@ -1,18 +1,18 @@
 {
   "name": "Audible",
   "slug": "audible",
-  "parent": "Amazon.com, Inc.",
+  "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Audio Streaming",
-  "description": "Audible is a leading seller and producer of digital audiobooks, original spoken-word titles, and podcast content, operating as a wholly owned subsidiary of Amazon.com, Inc.",
-  "last_refreshed": "2026-12-04T04:43:35.397Z",
+  "description": "Audible is an online audiobook and spoken-word digital entertainment service operating as a wholly owned subsidiary of Amazon.",
+  "last_refreshed": "2026-12-05T12:32:12.034Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Audible was acquired by Amazon in March 2008 and is a wholly owned subsidiary; public market trading reflects parent company Amazon.com, Inc. (NASDAQ: AMZN).",
+    "note": "Audible is a subsidiary of Amazon (NASDAQ: AMZN) and is not independently traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -38,8 +38,8 @@
     "value_high": 300000000,
     "currency": "USD",
     "period": "FY2025",
-    "tier": "3_modeled",
-    "derivation": "Modeled using standard digital content streaming marketing spend ratios (approx. 10-15% of estimated segment revenue) applied to Audible's scaled subscriber base within Amazon's digital media ecosystem.",
+    "tier": "4_triangulated",
+    "derivation": "Triangulated estimate based on audio publishing ad-spend benchmarks and Audible's leading digital audiobook share, as Amazon does not disclose Audible's standalone marketing expenses.",
     "source": null
   },
   "trend_history": {
@@ -48,19 +48,11 @@
   },
   "business_updates": [
     {
-      "headline": "Audible launches first-ever bookless bookstore experiential pop-up 'Audible Story House' in NYC",
+      "headline": "Audible opens doors to first-ever bookless bookstore pop-up in New York City",
       "date": "2026-04-30",
       "source": {
         "name": "StockTitan",
         "url": "https://www.stocktitan.net/news/AMZN/audible-opens-doors-to-first-ever-bookless-u3mhx1sixmfd.html"
-      }
-    },
-    {
-      "headline": "Amazon completes acquisition of digital audiobook seller Audible for $300 million",
-      "date": "2008-03-19",
-      "source": {
-        "name": "FourWeekMBA",
-        "url": "https://fourweekmba.com/who-owns-audible"
       }
     }
   ]

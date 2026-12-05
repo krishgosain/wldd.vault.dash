@@ -1,40 +1,40 @@
 {
   "name": "Tata Motors",
   "slug": "tata-motors",
-  "parent": null,
+  "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "Auto",
-  "description": "Tata Motors Limited is a leading Indian automotive manufacturer producing commercial vehicles, passenger cars, trucks, and electric vehicles.",
-  "last_refreshed": "2026-12-01T22:05:48.030Z",
+  "description": "Tata Motors Limited is a leading Indian multinational automotive manufacturing company and a subsidiary of the Tata Group, producing commercial vehicles, passenger cars, and electric vehicles.",
+  "last_refreshed": "2026-12-05T12:29:57.886Z",
   "stock": {
     "applicable": true,
-    "value": 442,
+    "value": 635.28,
     "currency": "INR",
     "ticker": "TATAMOTORS.NS",
     "as_of": null,
-    "note": "Traded on NSE under TATAMOTORS.NS (and TMCV following corporate restructuring).",
+    "note": "Reflects Tata Motors Limited stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 341369,
-    "currency": "INR Crore",
+    "value": 3413690000000,
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
       "name": "Upstox",
       "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022",
-      "date": ""
+      "date": "2026-00-00"
     }
   },
   "operating_profit": {
-    "value": -1623,
-    "currency": "INR Crore",
+    "value": -16230000000,
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
       "name": "Upstox",
       "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022",
-      "date": ""
+      "date": "2026-00-00"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3413.69,
-    "value_high": 6827.38,
-    "currency": "INR Crore",
+    "value_low": 34136900000,
+    "value_high": 51205350000,
+    "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Calculated by applying a standard automotive industry ad spend benchmark of 1.0% to 2.0% of total revenue to Tata Motors' FY2026 revenue of ₹3,41,369.00 crore.",
+    "derivation": "Calculated by applying a standard automotive industry ad-spend benchmark of 1.0% to 1.5% against Tata Motors' reported FY2026 consolidated revenue of ₹3,41,369 crore.",
     "source": null
   },
   "trend_history": {
@@ -164,11 +164,11 @@
       },
       {
         "period": "FY2025",
-        "value": 371531
+        "value": 3715310000000
       },
       {
         "period": "FY2026",
-        "value": 341369
+        "value": 3413690000000
       },
       {
         "period": "Mar 2025",
@@ -198,19 +198,19 @@
   },
   "business_updates": [
     {
-      "headline": "Tata Motors reports FY26 revenue of ₹3,41,369 crore and net profit of ₹82,645 crore",
-      "date": "2026-06-22",
+      "headline": "Tata Motors Standalone delivered full-year FY26 revenue of ₹77.4K Cr with an EBITDA margin of 13.2%",
+      "date": "2026-05-01",
       "source": {
-        "name": "Upstox",
-        "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022"
+        "name": "Tata Motors CV",
+        "url": "https://cv.tatamotors.com/news/tata-motors-limited-formerly-tml-commercial-vehicles-ltd-q4-and-full-year-fy-26-results"
       }
     },
     {
-      "headline": "Tata Motors CV business posts 23% revenue growth in Q1 FY27 standalone results",
-      "date": "2026-09-01",
+      "headline": "Focus shifted to demand-pull, digital, and non-cyclical businesses alongside electrification and global expansion via Iveco",
+      "date": "2026-06-22",
       "source": {
-        "name": "World Review 1989",
-        "url": "https://www.worldreview1989.com/2026/09/tata-motors-Stock-Analysis.html"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/nse/TMCV"
       }
     }
   ]

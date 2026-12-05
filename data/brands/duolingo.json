@@ -4,65 +4,65 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "EdTech",
-  "description": "Duolingo, Inc. is a public EdTech company offering digital language learning applications, literacy software, and standardized language certification.",
-  "last_refreshed": "2026-12-01T22:03:17.760Z",
+  "description": "Duolingo, Inc. is a publicly traded EdTech company that operates a gamified language-learning platform.",
+  "last_refreshed": "2026-12-05T12:29:00.138Z",
   "stock": {
     "applicable": true,
-    "value": 151.73,
+    "value": 149.46,
     "currency": "USD",
     "ticker": "DUOL",
-    "as_of": "2026-11-30",
-    "note": "Reflects closing stock price of DUOL on NASDAQ",
+    "as_of": "2026-12-01",
+    "note": "Reflects Duolingo, Inc. (NASDAQ: DUOL) stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 1030000000,
+    "value": 298500000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q2 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Duolingo, Inc. (DUOL) Stock Analysis & Key Metrics (2026)",
-      "url": "https://koalagains.com/stocks/NASDAQ/DUOL",
-      "date": "2026-01-01"
+      "name": "Duolingo (DUOL) Stock Falls on Q2 2026 Earnings | Quiver Quantitative",
+      "url": "https://www.quiverquant.com/news/Duolingo+%28DUOL%29+Stock+Falls+on+Q2+2026+Earnings",
+      "date": "2026-08-05"
     }
   },
   "operating_profit": {
-    "value": 135600000,
+    "value": 33900000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q2 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "DUOL Stock Price, News & Analysis | Duolingo",
-      "url": "https://www.stocktitan.net/overview/DUOL",
-      "date": "2026-01-01"
+      "name": "Duolingo (DUOL) Stock Falls on Q2 2026 Earnings | Quiver Quantitative",
+      "url": "https://www.quiverquant.com/news/Duolingo+%28DUOL%29+Stock+Falls+on+Q2+2026+Earnings",
+      "date": "2026-08-05"
     }
   },
   "expenses": {
     "breakdown": [
       {
         "label": "Research & Development",
-        "value": 309000000,
+        "value": 89550000,
         "confidence": "modeled"
       },
       {
-        "label": "Marketing",
-        "value": 123600000,
-        "confidence": "modeled"
+        "label": "Sales & Marketing",
+        "value": 35820000,
+        "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 123600000,
-    "value_high": 123600000,
+    "value_low": 35820000,
+    "value_high": 35820000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q2 2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed operating expense breakdown indicates marketing represents approximately 12% of total revenue ($1.03 billion in FY2025).",
+    "derivation": "Disclosed financial metric stating marketing expenses represent 12% of total revenue ($298.5 million in Q2 2026).",
     "source": {
       "name": "Duolingo (DUOL): Can the Green Bird Fly High Again",
       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/251106621-duol-duolingo-tradingkey",
-      "date": "2025-01-01"
+      "date": "2025-11-06"
     }
   },
   "trend_history": {
@@ -126,6 +126,10 @@
       {
         "date": "2026-11-30",
         "value": 151.73
+      },
+      {
+        "date": "2026-12-01",
+        "value": 149.46
       }
     ],
     "revenue": [
@@ -167,7 +171,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 292000000
+        "value": 291970000
       },
       {
         "period": "Q2 2025",
@@ -175,7 +179,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 298450000
+        "value": 298500000
       },
       {
         "period": "Q3 2025",
@@ -183,7 +187,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 309010000
+        "value": 309000000
       },
       {
         "period": "Q4 2025",
@@ -193,19 +197,19 @@
   },
   "business_updates": [
     {
-      "headline": "Duolingo reports Q1 2026 revenue of $292 million, up 27% YoY with paid subscribers reaching 12.5 million",
-      "date": "2026-03-31",
+      "headline": "Duolingo Reports Q2 2026 Revenue of $298.5M, Up 18.3% Year-over-Year",
+      "date": "2026-08-05",
       "source": {
-        "name": "The Motley Fool",
-        "url": "https://fool.com/quote/nasdaq/duol"
+        "name": "StockStory",
+        "url": "https://stockstory.org/us/stocks/nasdaq/duol/news/earnings/duolingo-nasdaqduol-posts-better-than-expected-sales-in-q2-cy2026-but-stock-drops-12percent"
       }
     },
     {
-      "headline": "Shares surge 26% to $161.27 following Q3 earnings announcement",
-      "date": "2026-11-04",
+      "headline": "Duolingo Posts Q3 2026 Revenue Growth of 13.7% YoY to $309M",
+      "date": "2026-12-01",
       "source": {
-        "name": "Admiral Markets",
-        "url": "https://admiralmarkets.com/education/articles/shares/duolingo-stock"
+        "name": "INDmoney",
+        "url": "https://www.indmoney.com/us-stocks/duolingo-inc-share-price-duol"
       }
     }
   ]

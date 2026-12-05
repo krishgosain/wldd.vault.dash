@@ -4,15 +4,15 @@
   "parent": "JioStar",
   "entity_type": "india_private_registered",
   "category": "OTT",
-  "description": "JioHotstar is a major Indian OTT video streaming platform created from the merger of JioCinema and Disney+ Hotstar under JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
-  "last_refreshed": "2026-12-04T04:44:19.800Z",
+  "description": "JioHotstar is an Indian subscription video-on-demand OTT streaming platform operated by JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
+  "last_refreshed": "2026-12-05T12:32:40.364Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "JioHotstar is a brand operated by joint venture JioStar, consolidated under parent entity Reliance Industries (RELIANCE.NS); it does not have a separate listed ticker.",
+    "note": "Reflects joint venture ownership by listed entities Reliance Industries (RELIANCE.NS) and The Walt Disney Company (DIS); brand itself is unlisted.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -23,7 +23,7 @@
     "source": {
       "name": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms",
-      "date": "2026-03-31"
+      "date": ""
     }
   },
   "operating_profit": {
@@ -34,12 +34,18 @@
     "source": {
       "name": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms",
-      "date": "2026-03-31"
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Sports rights contract loss provisions (FY25)",
+        "value": 257600000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
     "value_low": 31048000000,
@@ -47,7 +53,7 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using a category-typical OTT revenue ratio of 10% to 15% applied to JioStar's operating revenue of Rs 31,048 crore for FY26.",
+    "derivation": "Estimated at 10% to 15% of FY26 operating revenue (₹31,048 crore), reflecting standard marketing-to-revenue benchmarks for major OTT and sports broadcaster platforms in India.",
     "source": null
   },
   "trend_history": {
@@ -59,7 +65,7 @@
       },
       {
         "period": "FY2025",
-        "value": 210440000000
+        "value": 100060000000
       },
       {
         "period": "FY2026",
@@ -89,15 +95,15 @@
   },
   "business_updates": [
     {
-      "headline": "JioHotstar launches following merger of JioCinema and Disney+ Hotstar, crossing 100 million paid users within five weeks",
-      "date": "2025-02-14",
+      "headline": "JioHotstar crosses 100 million paid subscribers within five weeks of launch",
+      "date": "2025-04-25",
       "source": {
         "name": "Business Standard",
         "url": "https://www.business-standard.com/companies/news/jiostar-revenue-hits-rs-10-006-cr-jiohotstar-crosses-100-mn-paid-user-125042501547_1.html"
       }
     },
     {
-      "headline": "JioStar reports Rs 3,210 crore profit and Rs 31,048 crore revenue for FY26",
+      "headline": "JioStar reports operating revenue of ₹31,048 crore and net profit of ₹3,210 crore in FY26",
       "date": "2026-03-31",
       "source": {
         "name": "The Economic Times",

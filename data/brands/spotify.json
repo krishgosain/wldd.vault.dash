@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a public audio streaming service provider operating a dual-revenue model of premium subscriptions and ad-supported streaming.",
-  "last_refreshed": "2026-12-01T22:07:32.549Z",
+  "description": "Spotify Technology S.A. is a public standalone audio streaming platform offering premium music and podcast subscriptions alongside ad-supported audio streaming globally.",
+  "last_refreshed": "2026-12-05T12:30:45.661Z",
   "stock": {
     "applicable": true,
-    "value": null,
+    "value": 625.1,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": "2024-07-31",
-    "note": "Market capitalization reported at 67.28 billion USD as of July 31, 2024.",
+    "as_of": "2026-12-02",
+    "note": "Reflects Spotify Technology S.A. stock price on NYSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 17190000000,
+    "value": 4969000000,
     "currency": "EUR",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Spotify",
-      "url": "https://tavily.com/knowledge/company/yNuOE3xSGPud",
-      "date": ""
+      "name": "akka.app",
+      "url": "https://www.akka.app/post/spotify-stock",
+      "date": "2026-10-22"
     }
   },
   "operating_profit": {
-    "value": 2200000000,
+    "value": 672000000,
     "currency": "EUR",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Spotify",
-      "url": "https://tavily.com/knowledge/company/yNuOE3xSGPud",
-      "date": ""
+      "name": "akka.app",
+      "url": "https://www.akka.app/post/spotify-stock",
+      "date": "2026-10-22"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1375200000,
-    "value_high": 2062800000,
+    "value_low": 397520000,
+    "value_high": 496900000,
     "currency": "EUR",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled assuming a standard audio streaming/B2C SaaS category spend ratio of 8% to 12% applied against Spotify's reported FY2025 revenue of €17.19 billion.",
+    "derivation": "Modeled using a category-typical sales and marketing spending ratio of 8-10% applied to Spotify's reported Q3 2026 revenue of €4.969 billion.",
     "source": null
   },
   "trend_history": {
@@ -83,6 +83,10 @@
       {
         "date": "2026-09-14",
         "value": 525.75
+      },
+      {
+        "date": "2026-09-29",
+        "value": 493.66
       },
       {
         "date": "2026-10-19",
@@ -131,6 +135,10 @@
       {
         "date": "2026-11-29",
         "value": 616.99
+      },
+      {
+        "date": "2026-12-02",
+        "value": 625.1
       }
     ],
     "revenue": [
@@ -212,7 +220,7 @@
       },
       {
         "period": "Q3 2025",
-        "value": 4270000000
+        "value": 4272000000
       },
       {
         "period": "Q3 2026",
@@ -226,19 +234,27 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify reports record operating profit and strong growth in monthly active users and subscribers",
-      "date": "2025-12-06",
+      "headline": "Spotify expands partner program to over 35 markets, introducing premium video and ad monetization for creators",
+      "date": "2026-09-17",
       "source": {
-        "name": "FinancialContent",
-        "url": "https://www.financialcontent.com/article/predictstreet-2025-12-6-spotify-streaming-towards-a-profitable-future-amidst-evolving-audio-landscape"
+        "name": "YouTube",
+        "url": "https://www.youtube.com/watch?v=vJ07RCDqyds"
       }
     },
     {
-      "headline": "Spotify stock surges following record quarterly operating income beating consensus estimates",
-      "date": "",
+      "headline": "Spotify reports Q3 2026 revenue of €4.969B and reaches 306 million premium subscribers",
+      "date": "2026-10-22",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/spotifys-stock-pops-streaming-audio-155428149.html"
+        "name": "akka.app",
+        "url": "https://www.akka.app/post/spotify-stock"
+      }
+    },
+    {
+      "headline": "Spotify Wrapped 2026 launch drives peak user engagement and lifts shares",
+      "date": "2026-12-02",
+      "source": {
+        "name": "Longbridge",
+        "url": "https://longbridge.com/en/quote/SPOT.US"
       }
     }
   ]

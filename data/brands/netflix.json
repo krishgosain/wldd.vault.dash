@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "OTT",
-  "description": "Netflix is a standalone public media streaming company providing subscription video-on-demand services globally.",
-  "last_refreshed": "2026-12-01T22:08:56.509Z",
+  "description": "Netflix is a standalone public entertainment company operating a global subscription video-on-demand streaming service.",
+  "last_refreshed": "2026-12-05T12:31:09.612Z",
   "stock": {
     "applicable": true,
     "value": 68.69,
     "currency": "USD",
     "ticker": "NFLX",
     "as_of": null,
-    "note": "Reflects closing stock price post-Q3 2026 earnings release.",
+    "note": "Reflects Netflix standalone stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 12874000000,
+    "value": 51100000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/business/business-news/netflix-q3-2026-earnings-ad-sales-stock-decline-continues-1236735383",
-      "date": "unknown"
+      "name": "TradingView News",
+      "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 4459000000,
+    "value": 16100000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "BingX",
-      "url": "https://bingx.com/en/learn/article/netflix-nflx-stock-forecast-and-price-prediction-is-netflix-a-good-investment",
-      "date": "unknown"
+      "name": "TradingNews",
+      "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin",
+      "date": ""
     }
   },
   "expenses": {
@@ -42,16 +42,20 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 4080000000,
-    "value_high": 5100000000,
+    "value_low": 4088000000,
+    "value_high": 5110000000,
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled assuming a standard subscription OTT marketing-to-revenue ratio of 8% to 10% applied to Netflix's FY2026 revenue guidance range of $51.0 billion.",
+    "derivation": "Estimated as 8% to 10% of projected $51.1 billion FY2026 revenue based on standard marketing-to-revenue ratios for mature subscription OTT services.",
     "source": null
   },
   "trend_history": {
     "stock": [
+      {
+        "date": "2026",
+        "value": 68.69
+      },
       {
         "date": "2026-09-02",
         "value": 82.34
@@ -139,6 +143,10 @@
         "value": 45180000000
       },
       {
+        "period": "FY2026 Forecast",
+        "value": 51100000000
+      },
+      {
         "period": "Q1 2025",
         "value": 10540000000
       },
@@ -156,7 +164,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 12560000000
+        "value": 12600000000
       },
       {
         "period": "Q2 FY2026",
@@ -183,6 +191,10 @@
         "value": 13442000000
       },
       {
+        "period": "Q4 2026 Guidance",
+        "value": 13442000000
+      },
+      {
         "period": "Q4 FY2025",
         "value": 12050000000
       },
@@ -194,19 +206,27 @@
   },
   "business_updates": [
     {
-      "headline": "Netflix Q3 2026 revenue reaches $12.874B, up 11.8% YoY with 34.6% operating margin",
-      "date": "2026",
+      "headline": "Netflix Lowers 2026 Ad Revenue Forecast to $2.7 Billion",
+      "date": "",
       "source": {
-        "name": "The Hollywood Reporter",
-        "url": "https://www.hollywoodreporter.com/business/business-news/netflix-q3-2026-earnings-ad-sales-stock-decline-continues-1236735383"
+        "name": "TradingView News",
+        "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock"
       }
     },
     {
-      "headline": "Netflix lowers full-year 2026 ad revenue expectations from $3B to $2.7B",
-      "date": "2026",
+      "headline": "Full-Year 2026 Operating Margin Target Maintained at 31.5%",
+      "date": "",
       "source": {
-        "name": "The Hollywood Reporter",
-        "url": "https://www.hollywoodreporter.com/business/business-news/netflix-q3-2026-earnings-ad-sales-stock-decline-continues-1236735383"
+        "name": "TradingNews",
+        "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin"
+      }
+    },
+    {
+      "headline": "Free Cash Flow Forecast Trimmed to $12 Billion Due to Q4 Property Transaction",
+      "date": "",
+      "source": {
+        "name": "BingX",
+        "url": "https://bingx.com/en/learn/article/netflix-nflx-stock-forecast-and-price-prediction-is-netflix-a-good-investment"
       }
     }
   ]

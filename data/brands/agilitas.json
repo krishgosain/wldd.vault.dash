@@ -1,80 +1,65 @@
 {
   "name": "Agilitas",
   "slug": "agilitas",
-  "parent": "Agilitas Sports Private Limited",
+  "parent": "Agilitas Sports Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian sports and footwear brand operated by its parent company Agilitas Sports Private Limited.",
-  "last_refreshed": "2026-12-04T04:49:41.447Z",
+  "description": "Agilitas is an Indian sports and casual footwear brand and sportswear company operated by Agilitas Sports Pvt Ltd.",
+  "last_refreshed": "2026-12-05T12:35:02.140Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Agilitas Sports Private Limited is a private unlisted company.",
+    "note": "Agilitas Sports Pvt Ltd is a privately registered company in India.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 10151000000,
-    "currency": "INR",
+    "value": 1015.1,
+    "currency": "INR Cr",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
       "name": "The Company Check",
       "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205",
-      "date": "2026-09-11"
+      "date": "2025-09-30"
     }
   },
   "operating_profit": {
-    "value": -861400000,
-    "currency": "INR",
+    "value": -36.5,
+    "currency": "INR Cr",
     "period": "FY2025",
-    "confidence": "disclosed",
+    "confidence": "press_estimate",
     "source": {
-      "name": "The Company Check",
-      "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205",
-      "date": "2026-09-11"
+      "name": "Indian Startup Times",
+      "url": "https://www.indianstartuptimes.com/startup-deep-dive/agilitas-sports-deep-dive",
+      "date": "2026-10-01"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertising and promotional expenses (FY25)",
-        "value": 842000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Advertising and promotional expenses (FY26)",
-        "value": 2620000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 842000000,
-    "value_high": 2620000000,
-    "currency": "INR",
-    "period": "FY2025-FY2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed advertising and promotional expenses reported as Rs 84.2 crore in FY25 and Rs 262 crore in FY26.",
-    "source": {
-      "name": "Indian Retailer",
-      "url": "https://www.indianretailer.com/news/retail-india-news-agilitas-sports-secures-strategic-investment-spring-marketing-capital",
-      "date": "2026-06-03"
-    }
+    "value_low": 50.75,
+    "value_high": 81.21,
+    "currency": "INR Cr",
+    "period": "FY2025",
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying an estimated standard 5% to 8% marketing-to-revenue ratio for sportswear and footwear brands against Agilitas' reported FY2025 revenue of ₹1,015.1 crore.",
+    "source": null
   },
   "trend_history": {
     "stock": [],
     "revenue": [
       {
         "period": "FY2024",
-        "value": 7280000000
+        "value": 728
       },
       {
         "period": "FY2025",
-        "value": 10151000000
+        "value": 1015.1
       },
       {
         "period": "FY2026",
@@ -84,11 +69,19 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas Sports Secures Strategic Investment from Spring Marketing Capital",
+      "headline": "Agilitas Sports raises ₹225 crore from Nexus Venture Partners and Rainmatter",
       "date": "2026-06-03",
       "source": {
-        "name": "Indian Retailer",
-        "url": "https://www.indianretailer.com/news/retail-india-news-agilitas-sports-secures-strategic-investment-spring-marketing-capital"
+        "name": "Mint",
+        "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205"
+      }
+    },
+    {
+      "headline": "Agilitas Sports expands sportswear ecosystem backed by Mochiko Shoes acquisition",
+      "date": "2026-07-05",
+      "source": {
+        "name": "NEWSx.io",
+        "url": "https://newsx.io/2026/07/05/agilitas-sports-raises-rs-225-crore-to-expand-sportswear-ecosystem"
       }
     }
   ]

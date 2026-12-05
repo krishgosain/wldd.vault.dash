@@ -1,18 +1,18 @@
 {
-  "name": "Tata Consultancy Services",
+  "name": "TCS",
   "slug": "tcs",
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is an Indian multinational IT services, consulting, and business solutions provider, operating as a major subsidiary of the Tata Group.",
-  "last_refreshed": "2026-12-04T04:51:56.654Z",
+  "description": "Tata Consultancy Services (TCS) is a global IT services, consulting, and business solutions organization and a subsidiary of the Tata Group.",
+  "last_refreshed": "2026-12-05T12:35:55.354Z",
   "stock": {
     "applicable": true,
     "value": 2075.25,
     "currency": "INR",
     "ticker": "TCS.NS",
-    "as_of": "2026-12-04",
-    "note": "Direct stock listing on NSE and BSE",
+    "as_of": null,
+    "note": "Reflects TCS stock price on NSE.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://ca.finance.yahoo.com/quote/TCS.NS/research-reports",
-      "date": "2026"
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+      "date": ""
     }
   },
   "operating_profit": {
@@ -34,24 +34,34 @@
     "source": {
       "name": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
-      "date": "2026"
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Operating Expenses",
+        "value": 418900000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "press_estimate"
   },
   "marketing_spend": {
-    "value_low": 13351000000,
-    "value_high": 26702100000,
+    "value_low": 26702100000,
+    "value_high": 53404200000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an enterprise B2B IT services benchmark of 0.5% to 1.0% of annual revenue applied to TCS's reported FY2026 revenue of ₹2,670,210 million.",
+    "derivation": "Modeled by applying a standard IT services industry marketing-to-revenue benchmark of 1% to 2% to TCS's FY2026 revenue of ₹2,67,021 crore.",
     "source": null
   },
   "trend_history": {
     "stock": [
+      {
+        "date": "2026",
+        "value": 2075.25
+      },
       {
         "date": "2026-07-09",
         "value": 2353.6
@@ -214,8 +224,16 @@
   },
   "business_updates": [
     {
-      "headline": "TCS reports consolidated revenue of ₹73,188 crore in Q2 FY27, up 11.2% year-on-year, driven by enterprise AI adoption and solid deal wins.",
-      "date": "2026-10-01",
+      "headline": "TCS AI revenue hits $3.1B, exceeding 10% of total revenue for the first time",
+      "date": "2026",
+      "source": {
+        "name": "Investing.com",
+        "url": "https://www.investing.com/equities/tata-consultancy-services"
+      }
+    },
+    {
+      "headline": "TCS reports consolidated revenue of ₹73,188 crore in Q2 FY27, up 11.2% YoY",
+      "date": "2026",
       "source": {
         "name": "Bajaj Broking",
         "url": "https://www.bajajbroking.in/share-market-news/tcs-share-price-target-2026-analysis-and-forecast"

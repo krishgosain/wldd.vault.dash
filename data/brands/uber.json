@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a public standalone technology platform that operates global ride-hailing, mobility, delivery, and logistics networks.",
-  "last_refreshed": "2026-12-01T22:01:22.207Z",
+  "description": "Uber Technologies, Inc. is a public standalone technology platform offering ride-hailing, mobility, and on-demand delivery services globally.",
+  "last_refreshed": "2026-12-05T12:28:36.847Z",
   "stock": {
     "applicable": true,
-    "value": 66.12,
+    "value": 69.28,
     "currency": "USD",
     "ticker": "UBER",
-    "as_of": "2026-12-01",
-    "note": "Reflects standalone public stock price of Uber Technologies, Inc. (NYSE: UBER).",
+    "as_of": "2026-11-13",
+    "note": "Reflects UBER stock price on NYSE as of November 13, 2026 after-hours trading.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Uber Financials",
-      "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
-      "date": "2025"
+      "name": "StockTitan",
+      "url": "https://www.stocktitan.net/overview/UBER",
+      "date": "2026-11-13"
     }
   },
   "operating_profit": {
@@ -32,47 +32,42 @@
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Uber Financials",
+      "name": "Tavily Knowledge Base",
       "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
-      "date": "2025"
+      "date": "2026"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Cost of revenue, exclusive of depreciation and amortization",
-        "value": 7258000000,
+        "label": "Cost of revenue",
+        "value": 7815000000,
         "confidence": "disclosed"
       },
       {
         "label": "Sales and marketing",
-        "value": 1326000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Research and development",
-        "value": 951000000,
+        "value": 1515000000,
         "confidence": "disclosed"
       },
       {
         "label": "Operations and support",
-        "value": 763000000,
+        "value": 805000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1326000000,
-    "value_high": 1326000000,
+    "value_low": 1515000000,
+    "value_high": 1515000000,
     "currency": "USD",
-    "period": "Q1 2026",
+    "period": "Q2 2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed directly as Sales and marketing expenses of $1,326 million in Uber's Q1 2026 condensed consolidated statements of operations.",
+    "derivation": "Disclosed directly in Uber's Q2 2026 financial earnings report line items under 'Sales and marketing' expense ($1,515 million).",
     "source": {
-      "name": "SEC Edgar - Uber Q1 2026 Earnings Press Release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000019/uberq126earningspressrelea.htm",
-      "date": "2026-03-31"
+      "name": "Uber Investor Relations",
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Second-Quarter-2026/default.aspx",
+      "date": "2026-08-05"
     }
   },
   "trend_history": {
@@ -104,6 +99,10 @@
       {
         "date": "2026-11-12",
         "value": 70.3
+      },
+      {
+        "date": "2026-11-13",
+        "value": 69.28
       },
       {
         "date": "2026-11-20",
@@ -165,7 +164,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 13203000000
+        "value": 13200000000
       },
       {
         "period": "Q2 2025",
@@ -191,27 +190,19 @@
   },
   "business_updates": [
     {
-      "headline": "Uber Announces First Quarter 2026 Results with 20% YoY Trip Growth and $1.9B GAAP Income from Operations",
-      "date": "2026-03-31",
+      "headline": "Tractor Supply Joins Uber Marketplace, Expanding On-Demand Shopping Across Rural and Suburban America",
+      "date": "2026-11-13",
       "source": {
-        "name": "Uber Investor Relations",
-        "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-First-Quarter-2026/default.aspx"
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/overview/UBER"
       }
     },
     {
-      "headline": "Sally Beauty Partners with Uber Advertising for Holiday Shopping",
-      "date": "2026-12-01",
+      "headline": "Zoox Robotaxis Planned to Deploy on Uber Platform in Los Angeles by Mid-2027",
+      "date": "2026",
       "source": {
-        "name": "Robinhood / TipRanks",
-        "url": "https://robinhood.com/us/en/stocks/UBER"
-      }
-    },
-    {
-      "headline": "Uber Advertising Revenue Surpasses $1.5 Billion Annual Run Rate",
-      "date": "2025-10-07",
-      "source": {
-        "name": "In-Depth Stock Analysis: Uber Technologies Inc.",
-        "url": "https://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/predictstreet-2025-10-7-in-depth-stock-analysis-uber-technologies-inc-uber"
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/overview/UBER"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is an over-the-top streaming and digital entertainment service owned and operated by Amazon.com, Inc.",
-  "last_refreshed": "2026-12-04T04:46:21.743Z",
+  "description": "Prime Video is an over-the-top subscription video-on-demand and streaming service owned and operated by Amazon.com, Inc.",
+  "last_refreshed": "2026-12-05T12:33:40.313Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Prime Video is a business unit of Amazon.com, Inc. (NASDAQ: AMZN) and does not have a standalone stock ticker.",
+    "note": "Reflects parent company Amazon.com, Inc. (AMZN), not Prime Video specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -39,7 +39,7 @@
     "currency": "USD",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using reported commentary indicating Prime Video spends roughly 18% of expenditure on marketing & promotions, applied against CEO Andy Jassy's disclosed revenue run rate range of tens of billions of dollars ($20B to $30B baseline).",
+    "derivation": "Modeled using industry reports stating Prime Video allocates approximately 18% of its overall expenditure to marketing and promotions, applied against CEO Andy Jassy's disclosed revenue run rate in the 'tens of billions' ($20B-$30B baseline).",
     "source": {
       "name": "Muvi",
       "url": "https://www.muvi.com/blogs/how-does-prime-video-make-money",
@@ -134,7 +134,7 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon CEO Andy Jassy highlights Prime Video as profitable with a revenue run rate in the tens of billions of dollars",
+      "headline": "CEO Andy Jassy reports Prime Video reached a revenue run rate in the tens of billions of dollars and is now profitable in its own right",
       "date": "2026-10-29",
       "source": {
         "name": "Tamtam",
@@ -142,16 +142,16 @@
       }
     },
     {
-      "headline": "Prime Video advertising tier reaches over 315 million monthly active users globally",
-      "date": "2026-10-29",
+      "headline": "Prime Video ad tier reaches over 315 million monthly active users worldwide as Amazon expands video advertising strategy",
+      "date": "unknown",
       "source": {
         "name": "Investing.com",
         "url": "https://www.investing.com/analysis/amazon-says-prime-video-revenue-is-running-at-tens-of-billions-200690565"
       }
     },
     {
-      "headline": "Amazon announces over $2 billion investment push for Prime Video in Latin America between 2027 and 2030",
-      "date": "2026-10-29",
+      "headline": "Amazon announces plans to invest over $2 billion to expand Prime Video streaming service in Latin America between 2027 and 2030",
+      "date": "unknown",
       "source": {
         "name": "TipRanks",
         "url": "https://www.tipranks.com/news/amazon-stock-amzn-drops-despite-2b-prime-video-investment-push"

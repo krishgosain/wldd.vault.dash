@@ -4,54 +4,60 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is an unlisted Indian subsidiary of Netherlands-headquartered health technology and consumer electronics multinational Koninklijke Philips N.V.",
-  "last_refreshed": "2026-12-01T22:06:28.069Z",
+  "description": "Philips India Limited is an unlisted Indian subsidiary of Koninklijke Philips N.V., manufacturing and marketing personal health, consumer technology, and healthcare tech products.",
+  "last_refreshed": "2026-12-05T12:30:22.774Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Philips India Limited was delisted from Indian stock exchanges in 2004; its parent Koninklijke Philips N.V. trades on Euronext Amsterdam under ticker PHIA.AS.",
+    "note": "Delisted from Indian stock exchanges in February 2004; traded solely in unlisted equity markets.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 65420000000,
+    "value": 7169,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "BuyUnlistedShares",
+      "name": "buyunlistedshares.com",
       "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited",
-      "date": "2026-11-14"
+      "date": "2026-12-01"
     }
   },
   "operating_profit": {
-    "value": 5870000000,
+    "value": 591,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "BuyUnlistedShares",
+      "name": "buyunlistedshares.com",
       "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited",
-      "date": "2026-11-14"
+      "date": "2026-12-01"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Cost of Material Consumed",
+        "value": 2998.5,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 3271000000,
-    "value_high": 4579000000,
+    "value_low": 350,
+    "value_high": 430,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 5% to 7% of total FY2025 revenue (₹6,542 crore), based on standard Indian consumer electronics and personal care health device marketing spend ratios.",
+    "derivation": "Estimated at 5-6% of total revenue (₹7,169 crore in FY26), reflecting consumer electronics and personal health industry benchmark ad-intensity for digitally native marketing, OTT/CTV campaigns, and celebrity endorsements.",
     "source": {
       "name": "UnlistedZone",
       "url": "https://unlistedzone.com/shares/buy-sell-share-price-philips-india-limited-unlisted-shares",
-      "date": "2026-11-14"
+      "date": "2026-08-01"
     }
   },
   "trend_history": {
@@ -112,11 +118,11 @@
       },
       {
         "period": "FY2022",
-        "value": 54814000000
+        "value": 5481.4
       },
       {
         "period": "FY2023",
-        "value": 57340000000
+        "value": 5734
       },
       {
         "period": "FY2023-24",
@@ -124,7 +130,7 @@
       },
       {
         "period": "FY2024",
-        "value": 60004000000
+        "value": 6000.4
       },
       {
         "period": "FY2024-25",
@@ -132,29 +138,29 @@
       },
       {
         "period": "FY2025",
-        "value": 65420000000
+        "value": 6542
       },
       {
         "period": "FY2026",
-        "value": 71690000000
+        "value": 7169
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Philips India reports revenue of ₹6,542 crore in FY25 with PAT rising over 20%",
-      "date": "2026-11-14",
-      "source": {
-        "name": "BuyUnlistedShares",
-        "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited"
-      }
-    },
-    {
-      "headline": "Philips India prioritizes profitability and digital-first campaigns across Personal Health categories",
-      "date": "2026-11-14",
+      "headline": "Personal Health segment targets ₹1,000 crore revenue by FY27",
+      "date": "2026-08-01",
       "source": {
         "name": "UnlistedZone",
         "url": "https://unlistedzone.com/shares/buy-sell-share-price-philips-india-limited-unlisted-shares"
+      }
+    },
+    {
+      "headline": "Philips India reports 9.6% revenue growth and 18.1% PAT growth for FY26",
+      "date": "2026-12-01",
+      "source": {
+        "name": "buyunlistedshares.com",
+        "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited"
       }
     }
   ]

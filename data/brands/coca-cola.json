@@ -4,55 +4,47 @@
   "parent": "The Coca-Cola Company",
   "entity_type": "public_parent",
   "category": "F&B",
-  "description": "Coca-Cola is a global non-alcoholic beverage brand owned and produced by parent entity The Coca-Cola Company (NYSE: KO).",
-  "last_refreshed": "2026-12-04T04:53:03.936Z",
+  "description": "Coca-Cola is a global non-alcoholic ready-to-drink beverage brand owned and operated by the publicly traded entity The Coca-Cola Company (NYSE: KO).",
+  "last_refreshed": "2026-12-05T12:36:21.165Z",
   "stock": {
     "applicable": true,
-    "value": 97.4,
+    "value": null,
     "currency": "USD",
     "ticker": "KO",
-    "as_of": "2026-11-30",
-    "note": "Reflects parent company The Coca-Cola Company (NYSE: KO)",
+    "as_of": null,
+    "note": "Reflects parent company The Coca-Cola Company (NYSE: KO), not this specific brand standard alone.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 13400000000,
+    "value": 13.38,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/equities/coca-cola-co",
-      "date": "2026-10-27"
+      "name": "Tickertape",
+      "url": "https://www.tickertape.in/us-stocks/the-coca-cola-company-KO-share-price",
+      "date": "2026-04-14"
     }
   },
   "operating_profit": {
-    "value": 4475600000,
+    "value": null,
     "currency": "USD",
     "period": "Q3 2026",
-    "confidence": "disclosed",
-    "source": {
-      "name": "Invest From India",
-      "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko",
-      "date": "2026-11-30"
-    }
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1072000000,
-    "value_high": 1340000000,
+    "value_low": 1.07,
+    "value_high": 1.34,
     "currency": "USD",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard global F&B industry ad spend benchmark of 8% to 10% against reported Q3 2026 revenue of $13.4 billion USD.",
-    "source": {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/equities/coca-cola-co",
-      "date": "2026-10-27"
-    }
+    "derivation": "Calculated using a typical global soft drink industry marketing-to-revenue ratio of 8-10% applied to Q3 2026 revenue of $13.38 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -120,37 +112,49 @@
       },
       {
         "period": "Q1 2025",
-        "value": 11120000000
+        "value": 11.12
       },
       {
         "period": "Q1 2026",
-        "value": 12470000000
+        "value": 12.47
+      },
+      {
+        "period": "Q2 2024",
+        "value": 12.36
       },
       {
         "period": "Q2 2025",
-        "value": 12530000000
+        "value": 12.53
       },
       {
         "period": "Q2 2026",
-        "value": 13380000000
+        "value": 13.38
+      },
+      {
+        "period": "Q3 2024",
+        "value": 11.85
       },
       {
         "period": "Q3 2025",
-        "value": 12450000000
+        "value": 12.45
       },
       {
         "period": "Q3 2026",
-        "value": 13400000000
+        "value": 13.38
+      },
+      {
+        "period": "Q4 2024",
+        "value": 11.54
       },
       {
         "period": "Q4 2025",
-        "value": 11820000000
+        "value": 11.82
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "The Coca-Cola Company exploring potential public listing in India for bottling parent entity Hindustan Coca-Cola Holdings in 2027",
+      "headline": "The Coca-Cola Company Exploring Potential Public Listing in India for Hindustan Coca-Cola Holdings Pvt. Ltd.",
       "date": "2026-06-01",
       "source": {
         "name": "Seeking Alpha",
@@ -158,11 +162,19 @@
       }
     },
     {
-      "headline": "Coca-Cola reported Q3 2026 revenue of $13.4B and adjusted EPS of $0.91, exceeding consensus estimates",
-      "date": "2026-10-27",
+      "headline": "Coca-Cola Reports First Quarter 2026 Results and Updates Full Year Guidance",
+      "date": "2026-04-14",
       "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/equities/coca-cola-co"
+        "name": "The Coca-Cola Company Investor Relations",
+        "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1158/coca-cola-reports-first-quarter-2026-results-and-updates-full-year-guidance"
+      }
+    },
+    {
+      "headline": "Jubilant Bhartia Group Acquired 40% Stake in Hindustan Coca-Cola Holdings",
+      "date": "2025-07-01",
+      "source": {
+        "name": "The Coca-Cola Company Investor Relations",
+        "url": "http://investors.coca-colacompany.com/news-events/press-releases/detail/1161/the-coca-cola-company-exploring-potential-public-listing-in-india-for-hindustan-coca-cola-holdings-pvt-ltd-parent-company-of-its-largest-bottler-in-india"
       }
     }
   ]
