@@ -4,25 +4,25 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto / EV",
-  "description": "Ola Electric Mobility Limited is an Indian electric two-wheeler manufacturer and EV technology brand.",
-  "last_refreshed": "2026-12-05T12:28:14.628Z",
+  "description": "Ola Electric Mobility Limited is an Indian manufacturer of electric two-wheelers, electric motorcycles, and lithium-ion cells listed on the NSE and BSE.",
+  "last_refreshed": "2026-12-08T14:52:34.219Z",
   "stock": {
     "applicable": true,
-    "value": 34.28,
-    "currency": "INR",
+    "value": 0.37,
+    "currency": "USD",
     "ticker": "OLAELEC.NS",
-    "as_of": "2026-11-06",
-    "note": "Reflects live NSE stock price for Ola Electric Mobility Ltd.",
+    "as_of": "2026-12-04",
+    "note": "Reflects standalone public company stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 22530000000,
+    "value": 24600000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tickertape",
-      "url": "https://www.tickertape.in/stocks/ola-electric-mobility-OLAE",
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/ola-electric-mobility-ltd-share-price",
       "date": ""
     }
   },
@@ -40,21 +40,35 @@
   "expenses": {
     "breakdown": [
       {
-        "label": "Employee benefits expense",
-        "value": 670000000,
+        "label": "Raw Materials",
+        "value": 13520000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Employee Cost",
+        "value": 2940000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Power & Fuel Cost",
+        "value": 420000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 675900000,
-    "value_high": 1126500000,
+    "value_low": 984000000,
+    "value_high": 1476000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 3% to 5% of FY2026 revenue of ₹2,253 crore based on standard automotive industry marketing-to-revenue benchmarks for EV OEMs.",
-    "source": null
+    "derivation": "Modeled as 4-6% of FY2026 total revenue (₹2,460 crore), based on standard marketing-to-revenue intensity benchmarks for Indian automotive and electric vehicle OEMs.",
+    "source": {
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/ola-electric-mobility-ltd-share-price",
+      "date": ""
+    }
   },
   "trend_history": {
     "stock": [
@@ -117,6 +131,10 @@
       {
         "date": "2026-11-16",
         "value": 34.43
+      },
+      {
+        "date": "2026-12-04",
+        "value": 0.37
       }
     ],
     "revenue": [
@@ -134,15 +152,15 @@
       },
       {
         "period": "FY2024",
-        "value": 50100000000
+        "value": 52432700000
       },
       {
         "period": "FY2025",
-        "value": 45140000000
+        "value": 49320000000
       },
       {
         "period": "FY2026",
-        "value": 22530000000
+        "value": 24600000000
       },
       {
         "period": "Mar 2026",
@@ -172,19 +190,19 @@
   },
   "business_updates": [
     {
-      "headline": "Ola Electric published its Q2 FY2027 shareholder letter highlighting dealer expansion and 6 GWh cell facility progress.",
-      "date": "2026-11-12",
+      "headline": "Ola Electric raised ₹780 crore via QIP and approved a ₹1,000 crore rights issue",
+      "date": "2026-09-30",
       "source": {
-        "name": "Stock Analysis",
-        "url": "http://stockanalysis.com/quote/nse/OLAELEC"
+        "name": "CorpDigest",
+        "url": "https://corpdigest.com/company/ola-electric"
       }
     },
     {
-      "headline": "Ola Electric published its Q4 FY2026 quarterly earnings report featuring halved OpEx year-over-year.",
-      "date": "2026-05-20",
+      "headline": "Ola Electric held ~6.5% market share of India's electric two-wheeler registrations in September 2026",
+      "date": "2026-09-30",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/quote/nse/OLAELEC"
+        "name": "CorpDigest",
+        "url": "https://corpdigest.com/company/ola-electric"
       }
     }
   ]

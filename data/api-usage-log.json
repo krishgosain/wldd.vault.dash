@@ -2,34 +2,6 @@
   "entries": [
     {
       "source": "daily_refresh",
-      "brand": "Netflix",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-07T19:49:52.978Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "TCS",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-07T19:50:50.253Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "ChatGPT",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-07T19:52:05.653Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Rapido",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-07T19:52:27.131Z"
-    },
-    {
-      "source": "daily_refresh",
       "brand": "ChatGPT",
       "tavily_credits": 1,
       "gemini_requests": 1,
@@ -2701,6 +2673,90 @@
       "tavily_credits": 1,
       "gemini_requests": 1,
       "timestamp": "2026-12-05T12:36:21.165Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Zepto",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:47:55.624Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Swiggy",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:48:27.707Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "PhonePe",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:48:49.863Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Nykaa",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:49:20.369Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "boAt",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:49:43.985Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Zerodha",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:50:13.305Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "CRED",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:50:44.222Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Meesho",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:51:31.306Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Ola Electric",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:52:34.220Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Uber",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:53:10.502Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Duolingo",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:54:04.598Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Instagram",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-08T14:54:50.253Z"
     }
   ]
 }

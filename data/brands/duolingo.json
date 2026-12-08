@@ -4,66 +4,51 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "EdTech",
-  "description": "Duolingo, Inc. is a publicly traded EdTech company that operates a gamified language-learning platform.",
-  "last_refreshed": "2026-12-05T12:29:00.138Z",
+  "description": "Duolingo is a public EdTech company that provides a digital language-learning platform monetized through premium subscriptions, third-party advertising, proficiency testing, and in-app purchases.",
+  "last_refreshed": "2026-12-08T14:54:04.597Z",
   "stock": {
     "applicable": true,
-    "value": 149.46,
+    "value": 161.3,
     "currency": "USD",
     "ticker": "DUOL",
-    "as_of": "2026-12-01",
-    "note": "Reflects Duolingo, Inc. (NASDAQ: DUOL) stock price.",
+    "as_of": "2026-12-04",
+    "note": "Reflects trading price of standalone listed entity DUOL on NASDAQ.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 298500000,
+    "value": 1100000000,
     "currency": "USD",
-    "period": "Q2 2026",
+    "period": "TTM",
     "confidence": "disclosed",
     "source": {
-      "name": "Duolingo (DUOL) Stock Falls on Q2 2026 Earnings | Quiver Quantitative",
-      "url": "https://www.quiverquant.com/news/Duolingo+%28DUOL%29+Stock+Falls+on+Q2+2026+Earnings",
-      "date": "2026-08-05"
+      "name": "StockScan",
+      "url": "https://stockscan.io/stocks/DUOL/news",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 33900000,
+    "value": 135600000,
     "currency": "USD",
-    "period": "Q2 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Duolingo (DUOL) Stock Falls on Q2 2026 Earnings | Quiver Quantitative",
-      "url": "https://www.quiverquant.com/news/Duolingo+%28DUOL%29+Stock+Falls+on+Q2+2026+Earnings",
-      "date": "2026-08-05"
+      "name": "StockTitan",
+      "url": "https://stocktitan.net/overview/DUOL",
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Research & Development",
-        "value": 89550000,
-        "confidence": "modeled"
-      },
-      {
-        "label": "Sales & Marketing",
-        "value": 35820000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 35820000,
-    "value_high": 35820000,
+    "value_low": 165000000,
+    "value_high": 275000000,
     "currency": "USD",
-    "period": "Q2 2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed financial metric stating marketing expenses represent 12% of total revenue ($298.5 million in Q2 2026).",
-    "source": {
-      "name": "Duolingo (DUOL): Can the Green Bird Fly High Again",
-      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/251106621-duol-duolingo-tradingkey",
-      "date": "2025-11-06"
-    }
+    "period": "TTM",
+    "tier": "3_modeled",
+    "derivation": "Modeled using an industry standard 15%-25% marketing-to-revenue benchmark for B2C mobile SaaS EdTech platforms applied against Duolingo's reported TTM revenue of $1.10 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -130,6 +115,10 @@
       {
         "date": "2026-12-01",
         "value": 149.46
+      },
+      {
+        "date": "2026-12-04",
+        "value": 161.3
       }
     ],
     "revenue": [
@@ -183,7 +172,7 @@
       },
       {
         "period": "Q3 2025",
-        "value": 271710000
+        "value": 271700000
       },
       {
         "period": "Q3 2026",
@@ -197,19 +186,19 @@
   },
   "business_updates": [
     {
-      "headline": "Duolingo Reports Q2 2026 Revenue of $298.5M, Up 18.3% Year-over-Year",
-      "date": "2026-08-05",
+      "headline": "Duolingo reports Q3 2026 revenue of $309.0M, up 13.7% YoY, with daily active users hitting 64.9M",
+      "date": "2026-11-03",
       "source": {
-        "name": "StockStory",
-        "url": "https://stockstory.org/us/stocks/nasdaq/duol/news/earnings/duolingo-nasdaqduol-posts-better-than-expected-sales-in-q2-cy2026-but-stock-drops-12percent"
+        "name": "Admiral Markets",
+        "url": "https://admiralmarkets.com/education/articles/shares/duolingo-stock"
       }
     },
     {
-      "headline": "Duolingo Posts Q3 2026 Revenue Growth of 13.7% YoY to $309M",
-      "date": "2026-12-01",
+      "headline": "Bronstein, Gewirtz & Grossman LLC files investor class action legal suit against Duolingo, Inc.",
+      "date": "2026-12-04",
       "source": {
-        "name": "INDmoney",
-        "url": "https://www.indmoney.com/us-stocks/duolingo-inc-share-price-duol"
+        "name": "WallStreetZen",
+        "url": "https://www.wallstreetzen.com/stocks/us/nasdaq/duol"
       }
     }
   ]

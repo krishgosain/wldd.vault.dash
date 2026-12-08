@@ -1,18 +1,18 @@
 {
   "name": "Meesho",
   "slug": "meesho",
-  "parent": null,
+  "parent": "Meesho Inc",
   "entity_type": "public_standalone",
   "category": "E-commerce",
-  "description": "Meesho is an Indian value-focused e-commerce marketplace connecting small sellers with consumers on an asset-light, zero-commission model.",
-  "last_refreshed": "2026-12-05T12:27:53.796Z",
+  "description": "Meesho is an Indian e-commerce marketplace platform connecting small businesses and entrepreneurs with consumers, listed on the NSE and BSE.",
+  "last_refreshed": "2026-12-08T14:51:31.304Z",
   "stock": {
     "applicable": true,
-    "value": 1.85,
-    "currency": "USD",
-    "ticker": "MEESHO.NS",
-    "as_of": "2026-01-21",
-    "note": "Listed on NSE and BSE in December 2025 under ticker MEESHO.NS.",
+    "value": 258.7,
+    "currency": "INR",
+    "ticker": "MEESHO",
+    "as_of": "2026-12-02",
+    "note": "Reflects listing price and trading on NSE and BSE following its December 2025 IPO.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,50 +21,59 @@
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Groww",
-      "url": "https://groww.in/blog/meesho-ipo-allotment-status",
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/ipo/meesho-ipo",
       "date": "2025-12-05"
     }
   },
   "operating_profit": {
-    "value": -578,
+    "value": -220,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Recur Club",
-      "url": "https://www.recurclub.com/company/meesho-limited",
-      "date": "2026-01-01"
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/ipo/meesho-ipo",
+      "date": "2025-12-05"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Advertising and sales promotion expenses",
-        "value": 641,
+        "label": "Operating Expenses (Sep 2026 Quarter)",
+        "value": 4380.89,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Operating Expenses (Jun 2026 Quarter)",
+        "value": 3957.11,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 641,
-    "value_high": 641,
+    "value_low": 480,
+    "value_high": 540,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2027-FY2028",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in IPO RHP filings that advertising and sales promotion expenses accounted for 6.43% of total expenses in FY25, which amounts to approximately ₹641 crore based on total operating expenses.",
+    "derivation": "Disclosed in IPO prospectus: Meesho allocated ₹1,020 crore of IPO proceeds towards marketing and brand initiatives, planning ₹480 crore in FY27 and ₹540 crore in FY28 for brand campaigns, performance marketing, and user acquisition.",
     "source": {
-      "name": "Upstox",
-      "url": "https://upstox.com/ipo/meesho-limited-ipo",
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/ipo/meesho-ipo",
       "date": "2025-12-05"
     }
   },
   "trend_history": {
     "stock": [
       {
+        "date": "2025-12-09",
+        "value": 111
+      },
+      {
         "date": "2025-12-10",
-        "value": 1.81
+        "value": 170.09
       },
       {
         "date": "2025-12-16",
@@ -81,6 +90,10 @@
       {
         "date": "2026-03-16",
         "value": 125.56
+      },
+      {
+        "date": "2026-06-10",
+        "value": 166.06
       },
       {
         "date": "2026-09-07",
@@ -125,6 +138,10 @@
       {
         "date": "2026-11-27",
         "value": 258.44
+      },
+      {
+        "date": "2026-12-02",
+        "value": 258.7
       }
     ],
     "revenue": [
@@ -165,7 +182,15 @@
         "value": 37130000000
       },
       {
+        "period": "Q1 FY27 (Jun 2026)",
+        "value": 3712.81
+      },
+      {
         "period": "Q2 FY2027",
+        "value": 4131.58
+      },
+      {
+        "period": "Q2 FY27 (Sep 2026)",
         "value": 4131.58
       },
       {
@@ -173,26 +198,34 @@
         "value": 3517.6
       },
       {
+        "period": "Q3 FY26 (Dec 2025)",
+        "value": 3517.6
+      },
+      {
         "period": "Q4 FY2026",
+        "value": 3531.21
+      },
+      {
+        "period": "Q4 FY26 (Mar 2026)",
         "value": 3531.21
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Meesho lists on Indian stock exchanges following a ₹5,421 crore IPO",
+      "headline": "Meesho completes ₹5,421 crore IPO and lists on NSE and BSE",
       "date": "2025-12-10",
       "source": {
-        "name": "Mergersight",
-        "url": "https://www.mergersight.com/post/meesho-s-ipo"
+        "name": "Groww",
+        "url": "https://groww.in/blog/meesho-ipo-allotment-status"
       }
     },
     {
-      "headline": "Meesho reports H1 FY26 revenue of ₹5,858 crore, up 28.9% year-on-year",
-      "date": "2026-01-01",
+      "headline": "Valmo Transportation Private Limited incorporated as wholly owned logistics subsidiary",
+      "date": "2026-01-12",
       "source": {
-        "name": "Recur Club",
-        "url": "https://www.recurclub.com/company/meesho-limited"
+        "name": "Angel One",
+        "url": "https://www.angelone.in/stocks/meesho-ltd"
       }
     }
   ]

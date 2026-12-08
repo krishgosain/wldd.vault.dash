@@ -4,60 +4,70 @@
   "parent": "FSN E-Commerce Ventures Ltd.",
   "entity_type": "public_standalone",
   "category": "E-commerce / Beauty",
-  "description": "Nykaa is an Indian online and omnichannel retailer focused on beauty, personal care, and fashion, operated by its listed parent entity FSN E-Commerce Ventures Ltd.",
-  "last_refreshed": "2026-12-04T04:57:02.984Z",
+  "description": "Nykaa is an Indian e-commerce retailer specializing in beauty, personal care, and fashion products, operated by its publicly listed parent entity FSN E-Commerce Ventures Ltd.",
+  "last_refreshed": "2026-12-08T14:49:20.326Z",
   "stock": {
     "applicable": true,
-    "value": 265.2,
+    "value": 354,
     "currency": "INR",
     "ticker": "NYKAA.NS",
     "as_of": "2026-11-04",
-    "note": "Reflects parent company FSN E-Commerce Ventures Ltd listed on NSE/BSE.",
+    "note": "Reflects parent company FSN E-Commerce Ventures Ltd on the NSE/BSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 100220000000,
-    "currency": "INR",
+    "value": 10022.35,
+    "currency": "INR Cr",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/NYKAA",
-      "date": "2026-05-21"
+      "name": "Tickertape / FSN E-Commerce Ventures",
+      "url": "https://www.tickertape.in/stocks/fsn-e-commerce-ventures-NYK",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": 7520000000,
-    "currency": "INR",
+    "value": 203.94,
+    "currency": "INR Cr",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
       "name": "Tickertape",
       "url": "https://www.tickertape.in/stocks/fsn-e-commerce-ventures-NYK",
-      "date": "2026-05-21"
+      "date": "2026"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Marketing expenses",
-        "value": 3680000000,
+        "label": "Marketing and S&D expense",
+        "value": 1537,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Fulfilment expense",
+        "value": 959,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Employee and Other expenses",
+        "value": 1318,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 3680000000,
-    "value_high": 3680000000,
-    "currency": "INR",
-    "period": "Q2 FY2026",
+    "value_low": 1537,
+    "value_high": 1537,
+    "currency": "INR Cr",
+    "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Parent company FSN E-Commerce Ventures Ltd disclosed a 29% YoY rise in marketing expenses to ₹368 crore in Q2 FY26 earnings reporting.",
+    "derivation": "Disclosed as Marketing and S&D expense of ₹1,537 crore in FSN E-Commerce Ventures Limited's FY26 Profit and Loss Statement included in the Q4FY26 Investor Presentation.",
     "source": {
-      "name": "Indian Startup News / LinkedIn",
-      "url": "https://www.linkedin.com/posts/indianstartupnews_nykaa-business-beauty-activity-7392898306613538816-Wn-B",
-      "date": "2026-11-04"
+      "name": "FSN E-Commerce Ventures Limited Investor Presentation Q4 2026",
+      "url": "https://www.nykaa.com/media/wysiwyg/uiTools/2026-5/Investor-Presentation-Q4-2026.pdf",
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -75,8 +85,16 @@
         "value": 268.52
       },
       {
+        "date": "2026-04-07",
+        "value": 247.45
+      },
+      {
         "date": "2026-09-09",
         "value": 339
+      },
+      {
+        "date": "2026-10-05",
+        "value": 344.55
       },
       {
         "date": "2026-10-09",
@@ -92,7 +110,7 @@
       },
       {
         "date": "2026-11-04",
-        "value": 265.2
+        "value": 354
       },
       {
         "date": "2026-11-06",
@@ -134,11 +152,11 @@
       },
       {
         "period": "FY2025",
-        "value": 79770800000
+        "value": 7950
       },
       {
         "period": "FY2026",
-        "value": 100220000000
+        "value": 10022.35
       },
       {
         "period": "Jun 2026",
@@ -158,15 +176,15 @@
       },
       {
         "period": "Q2 FY2026",
-        "value": 23460000000
+        "value": 2346
       },
       {
         "period": "Q3 FY2026",
-        "value": 30060400000
+        "value": 3006.04
       },
       {
         "period": "Q4 FY2026",
-        "value": 26480000000
+        "value": 2648
       },
       {
         "period": "Sep 2025",
@@ -180,27 +198,27 @@
   },
   "business_updates": [
     {
-      "headline": "Nykaa parent FSN E-Commerce Ventures reports 25% revenue jump in Q2 FY26",
+      "headline": "Nykaa Q2 net profit nearly triples to ₹101 crore, revenue rises 28%",
       "date": "2026-11-04",
       "source": {
-        "name": "Indian Startup News",
-        "url": "https://www.linkedin.com/posts/indianstartupnews_nykaa-business-beauty-activity-7392898306613538816-Wn-B"
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/markets/fsn-e-commerce-ventures-ltd-share-price-75803/news"
       }
     },
     {
-      "headline": "Nykaa Tops $1 Billion in FY2026 Revenue as Profit Surges on Strong Beauty and Fashion Growth",
-      "date": "2026-05-21",
+      "headline": "Nykaa parent FSN E-Commerce projects strong quarterly net revenue growth near 30%",
+      "date": "2026-10-05",
       "source": {
-        "name": "TipRanks",
-        "url": "https://www.tipranks.com/news/company-announcements/nykaa-tops-1-billion-in-fy2026-revenue-as-profit-surges-on-strong-beauty-and-fashion-growth"
-      }
-    },
-    {
-      "headline": "India's Nykaa sees fastest quarterly revenue growth in 3 years",
-      "date": "2026-04-06",
-      "source": {
-        "name": "Reuters / Zerodha",
+        "name": "Zerodha Markets",
         "url": "https://zerodha.com/markets/stocks/NSE/NYKAA"
+      }
+    },
+    {
+      "headline": "FSN E-Commerce Ventures reports FY26 revenue of 100.22 billion INR, up 26%",
+      "date": "2026",
+      "source": {
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/quote/nse/NYKAA"
       }
     }
   ]

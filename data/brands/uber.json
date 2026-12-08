@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a public standalone technology platform offering ride-hailing, mobility, and on-demand delivery services globally.",
-  "last_refreshed": "2026-12-05T12:28:36.847Z",
+  "description": "Uber Technologies, Inc. is a public standalone mobility and delivery platform providing ride-hailing, food delivery, and freight logistics services globally.",
+  "last_refreshed": "2026-12-08T14:53:10.501Z",
   "stock": {
     "applicable": true,
-    "value": 69.28,
+    "value": 76.12,
     "currency": "USD",
-    "ticker": "UBER",
-    "as_of": "2026-11-13",
-    "note": "Reflects UBER stock price on NYSE as of November 13, 2026 after-hours trading.",
+    "ticker": "NYSE:UBER",
+    "as_of": "2026-12-08",
+    "note": "Reflects Uber Technologies, Inc. stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -27,47 +27,31 @@
     }
   },
   "operating_profit": {
-    "value": 5570000000,
+    "value": 5600000000,
     "currency": "USD",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Tavily Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
-      "date": "2026"
+      "name": "StockTitan",
+      "url": "https://www.stocktitan.net/overview/UBER",
+      "date": "2026-11-13"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of revenue",
-        "value": 7815000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Sales and marketing",
-        "value": 1515000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Operations and support",
-        "value": 805000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1515000000,
-    "value_high": 1515000000,
+    "value_low": 6760000000,
+    "value_high": 7200000000,
     "currency": "USD",
-    "period": "Q2 2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed directly in Uber's Q2 2026 financial earnings report line items under 'Sales and marketing' expense ($1,515 million).",
+    "period": "TTM 2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled using reported user acquisition efficiency metrics: Uber spent 32.7% of its gross profit on sales and marketing over the last year, applied against FY2025 gross profit ($20.68B) and TTM gross profit ($22.03B).",
     "source": {
-      "name": "Uber Investor Relations",
-      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Second-Quarter-2026/default.aspx",
-      "date": "2026-08-05"
+      "name": "StockStory",
+      "url": "https://stockstory.org/us/stocks/nyse/uber?partner=yahoo",
+      "date": "2026-12-08"
     }
   },
   "trend_history": {
@@ -115,6 +99,10 @@
       {
         "date": "2026-12-01",
         "value": 66.12
+      },
+      {
+        "date": "2026-12-08",
+        "value": 76.12
       }
     ],
     "revenue": [
@@ -180,7 +168,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 14800000000
+        "value": 14770000000
       },
       {
         "period": "Q4 2025",
@@ -190,16 +178,16 @@
   },
   "business_updates": [
     {
-      "headline": "Tractor Supply Joins Uber Marketplace, Expanding On-Demand Shopping Across Rural and Suburban America",
-      "date": "2026-11-13",
+      "headline": "Uber Q3 2026 revenue grows 9.6% YoY to $14.77 billion",
+      "date": "2026-12-08",
       "source": {
-        "name": "StockTitan",
-        "url": "https://www.stocktitan.net/overview/UBER"
+        "name": "StockStory",
+        "url": "https://stockstory.org/us/stocks/nyse/uber?partner=yahoo"
       }
     },
     {
-      "headline": "Zoox Robotaxis Planned to Deploy on Uber Platform in Los Angeles by Mid-2027",
-      "date": "2026",
+      "headline": "Zoox robotaxis planned for deployment on Uber platform in Los Angeles by mid-2027",
+      "date": "2026-11-13",
       "source": {
         "name": "StockTitan",
         "url": "https://www.stocktitan.net/overview/UBER"

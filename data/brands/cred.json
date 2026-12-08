@@ -4,36 +4,36 @@
   "parent": "Dreamplug Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "CRED is an Indian financial technology app operated by Dreamplug Technologies Private Limited that provides credit card payments, lending, and rewards-based financial services.",
-  "last_refreshed": "2026-12-04T04:59:16.721Z",
+  "description": "CRED is an Indian fintech company and credit card bill payment platform owned by Dreamplug Technologies Private Limited.",
+  "last_refreshed": "2026-12-08T14:50:44.222Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "CRED is a private unlisted entity and does not trade publicly.",
+    "note": "CRED is a privately held brand under Dreamplug Technologies Pvt Ltd and is not publicly listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 24730000000,
     "currency": "INR",
-    "period": "FY24",
+    "period": "FY2024",
     "confidence": "disclosed",
     "source": {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Cred_(company)",
+      "name": "EnTrackr via Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cred_(company)#Funding",
       "date": "2024-09-30"
     }
   },
   "operating_profit": {
     "value": -16440000000,
     "currency": "INR",
-    "period": "FY24",
+    "period": "FY2024",
     "confidence": "disclosed",
     "source": {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Cred_(company)",
+      "name": "EnTrackr via Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cred_(company)#Funding",
       "date": "2024-09-30"
     }
   },
@@ -45,8 +45,8 @@
         "confidence": "disclosed"
       },
       {
-        "label": "Marketing expenses (FY20)",
-        "value": 570000000,
+        "label": "Employee benefits (FY21)",
+        "value": 830000000,
         "confidence": "disclosed"
       }
     ],
@@ -56,12 +56,12 @@
     "value_low": 2220000000,
     "value_high": 2220000000,
     "currency": "INR",
-    "period": "FY21",
+    "period": "FY2021",
     "tier": "1_disclosed",
-    "derivation": "Disclosed marketing expense of ₹222 crore for FY21 from official filings reported by financial media.",
+    "derivation": "Disclosed in official financial documents shared by the company for FY21, where marketing spends reached ₹222 crore, up from ₹57 crore in FY20.",
     "source": {
-      "name": "VCCircle",
-      "url": "https://www.vccircle.com/company/dreamplug-technologies-pvt-ltd",
+      "name": "Livemint",
+      "url": "https://www.livemint.com/companies/news/cred-fy21-losses-widen-as-marketing-spends-grow-manifold-11646404617147.html",
       "date": "2022-03-04"
     }
   },
@@ -74,11 +74,11 @@
       },
       {
         "period": "FY2020",
-        "value": 181600000
+        "value": 5200000
       },
       {
         "period": "FY2021",
-        "value": 955300000
+        "value": 880000000
       },
       {
         "period": "FY2024",
@@ -104,15 +104,23 @@
       "date": "2024-09-30",
       "source": {
         "name": "EnTrackr via Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Cred_(company)"
+        "url": "https://en.wikipedia.org/wiki/Cred_(company)#Funding"
       }
     },
     {
-      "headline": "Cred FY21 losses widen as marketing spends grow manifold",
+      "headline": "CRED raising Series F capital at $6.4 billion valuation",
+      "date": "2022-06-10",
+      "source": {
+        "name": "M&A Critique",
+        "url": "https://mnacritique.mergersindia.com/news/cred-raising-series-f-capital-at-6-4-billion"
+      }
+    },
+    {
+      "headline": "CRED FY21 net loss widens to ₹524 crore as marketing expenses grow manifold",
       "date": "2022-03-04",
       "source": {
-        "name": "VCCircle",
-        "url": "https://www.vccircle.com/company/dreamplug-technologies-pvt-ltd"
+        "name": "Livemint",
+        "url": "https://www.livemint.com/companies/news/cred-fy21-losses-widen-as-marketing-spends-grow-manifold-11646404617147.html"
       }
     }
   ]

@@ -4,47 +4,66 @@
   "parent": "Meta Platforms",
   "entity_type": "public_parent",
   "category": "Social",
-  "description": "Instagram is a photo and video sharing social networking service owned by parent company Meta Platforms.",
-  "last_refreshed": "2026-12-05T12:29:18.115Z",
+  "description": "Instagram is a photo and video sharing social media platform owned by publicly traded Meta Platforms, Inc.",
+  "last_refreshed": "2026-12-08T14:54:50.252Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
-    "ticker": null,
+    "ticker": "META",
     "as_of": null,
-    "note": "Instagram does not have an independent ticker; it operates as part of Meta Platforms (NASDAQ: META).",
+    "note": "Reflects parent company Meta Platforms, Inc. (NASDAQ: META); Instagram is a subsidiary app and does not trade independently.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 37130000000,
+    "value": 64160000000,
     "currency": "USD",
-    "period": "2025",
-    "confidence": "press_estimate",
+    "period": "Q3 2026",
+    "confidence": "disclosed",
     "source": {
-      "name": "Resourcera",
-      "url": "https://resourcera.com/data/social/instagram-revenue",
-      "date": ""
+      "name": "TheDesk.net",
+      "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report",
+      "date": "2026-10-21"
     }
   },
   "operating_profit": {
-    "value": null,
+    "value": 26900000000,
     "currency": "USD",
-    "period": "2025",
-    "confidence": "not_found",
-    "source": null
+    "period": "Q1 2026",
+    "confidence": "disclosed",
+    "source": {
+      "name": "Storyboard18",
+      "url": "https://www.storyboard18.com/how-it-works/facebook-and-instagram-parent-meta-reports-55-billion-in-ad-revenue-in-q1-2026-96698.htm",
+      "date": "2026-04-30"
+    }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Total Costs and Expenses",
+        "value": 51610000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Reality Labs Operating Loss",
+        "value": 4130000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1856500000,
-    "value_high": 3713000000,
+    "value_low": 3230000000,
+    "value_high": 5168000000,
     "currency": "USD",
-    "period": "2025",
+    "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a category-typical marketing-to-revenue ratio of 5% to 10% against Instagram's estimated 2025 US advertising revenue of $37.13 billion.",
-    "source": null
+    "derivation": "Calculated using an estimated category-typical sales and marketing expenditure benchmark of 5% to 8% applied against Meta's Q3 2026 revenue of $64.60 billion.",
+    "source": {
+      "name": "TheDesk.net",
+      "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report",
+      "date": "2026-10-21"
+    }
   },
   "trend_history": {
     "stock": [
@@ -148,7 +167,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 56310000000
+        "value": 55900000000
       },
       {
         "period": "Q2 2025",
@@ -159,30 +178,42 @@
         "value": 60800000000
       },
       {
+        "period": "Q3 2024",
+        "value": 40590000000
+      },
+      {
         "period": "Q3 2025",
         "value": 51242000000
       },
       {
         "period": "Q3 2026",
-        "value": 64601000000
+        "value": 64600000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Meta's Family of Apps segment, which includes Instagram, generated $55.9 billion in Q1 2026 revenue.",
-      "date": "2026",
+      "headline": "Meta Family of Apps segment generated $64.16 billion in Q3 2026 revenue",
+      "date": "2026-10-21",
       "source": {
-        "name": "Storyboard18",
-        "url": "https://www.storyboard18.com/amp/how-it-works/facebook-and-instagram-parent-meta-reports-55-billion-in-ad-revenue-in-q1-2026-96698.htm"
+        "name": "TheDesk.net",
+        "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report"
       }
     },
     {
-      "headline": "Instagram generated an estimated $37.13 billion from U.S. advertising in 2025, accounting for ~50.3% of Meta's U.S. total.",
-      "date": "2025",
+      "headline": "Meta Family of Apps segment generated $55.9 billion in Q1 2026 revenue and $26.9 billion in operating income",
+      "date": "2026-04-30",
       "source": {
-        "name": "Resourcera",
-        "url": "https://resourcera.com/data/social/instagram-revenue"
+        "name": "Storyboard18",
+        "url": "https://www.storyboard18.com/how-it-works/facebook-and-instagram-parent-meta-reports-55-billion-in-ad-revenue-in-q1-2026-96698.htm"
+      }
+    },
+    {
+      "headline": "Instagram projected to generate over half of Meta's US digital advertising revenue by 2025",
+      "date": "2026-01-30",
+      "source": {
+        "name": "FMP",
+        "url": "https://site.financialmodelingprep.com/market-news/meta-platforms-nasdaq-meta-financial-overview-instagram-impact"
       }
     }
   ]
