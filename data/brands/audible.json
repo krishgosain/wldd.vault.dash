@@ -4,15 +4,15 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Audio Streaming",
-  "description": "Audible is an online audiobook and spoken-word digital entertainment service operating as a wholly owned subsidiary of Amazon.",
-  "last_refreshed": "2026-12-05T12:32:12.034Z",
+  "description": "Audible is a digital audio content and audiobook subscription service owned as a subsidiary of Amazon.",
+  "last_refreshed": "2026-12-09T17:15:58.738Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Audible is a subsidiary of Amazon (NASDAQ: AMZN) and is not independently traded.",
+    "note": "Audible is a wholly owned subsidiary of Amazon (NASDAQ: AMZN) and does not have its own stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -34,13 +34,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 150000000,
-    "value_high": 300000000,
+    "value_low": 100000000,
+    "value_high": 1500000000,
     "currency": "USD",
     "period": "FY2025",
-    "tier": "4_triangulated",
-    "derivation": "Triangulated estimate based on audio publishing ad-spend benchmarks and Audible's leading digital audiobook share, as Amazon does not disclose Audible's standalone marketing expenses.",
-    "source": null
+    "tier": "3_modeled",
+    "derivation": "Modeled using a standard 10-15% marketing-to-revenue ratio applied to Audible's estimated annual revenue range of $1 billion to $10 billion.",
+    "source": {
+      "name": "LeadIQ",
+      "url": "https://leadiq.com/c/audible/5a1d89dd2400002400633a31",
+      "date": "2026-08"
+    }
   },
   "trend_history": {
     "stock": [],
@@ -48,11 +52,19 @@
   },
   "business_updates": [
     {
-      "headline": "Audible opens doors to first-ever bookless bookstore pop-up in New York City",
-      "date": "2026-04-30",
+      "headline": "Audible announced global listening time grew at double digits year over year, with 73 percent growth in Brazil over the past year.",
+      "date": "2026-10",
       "source": {
-        "name": "StockTitan",
-        "url": "https://www.stocktitan.net/news/AMZN/audible-opens-doors-to-first-ever-bookless-u3mhx1sixmfd.html"
+        "name": "Tamtam",
+        "url": "https://www.tamtam.ai/c/audible/account-plan"
+      }
+    },
+    {
+      "headline": "Amazon opened the Audible Story House concept to showcase audio subscriptions and deepen listener engagement.",
+      "date": "2026-09",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-opens-audible-story-house-091556398.html"
       }
     }
   ]

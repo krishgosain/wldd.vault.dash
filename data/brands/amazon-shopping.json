@@ -4,15 +4,15 @@
   "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the primary e-commerce retail platform operated by publicly listed parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-12-05T12:33:01.542Z",
+  "description": "Amazon Shopping is the flagship e-commerce and retail marketplace brand of publicly traded parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-12-09T17:17:28.810Z",
   "stock": {
     "applicable": false,
-    "value": 254.12,
+    "value": 254.52,
     "currency": "USD",
     "ticker": "AMZN",
-    "as_of": "2026-11-30",
-    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), as Amazon Shopping is not independently listed.",
+    "as_of": "2026-12-04",
+    "note": "Reflects parent company Amazon.com, Inc., not Amazon Shopping specifically",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,44 +21,34 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
-      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
-      "date": "2026-11-30"
+      "name": "AapWire",
+      "url": "https://aapwire.com/stocks/AMZN",
+      "date": "2026-10-30"
     }
   },
   "operating_profit": {
-    "value": 28100000000,
+    "value": 28080000000,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
-      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
-      "date": "2026-11-30"
+      "name": "AapWire",
+      "url": "https://aapwire.com/stocks/AMZN",
+      "date": "2026-10-30"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Capital Expenditure",
-        "value": 77300000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
     "value_low": 10095000000,
-    "value_high": 14133000000,
+    "value_high": 16152000000,
     "currency": "USD",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 5% to 7% of Amazon's total quarterly revenue ($201.9 billion in Q3 2026), based on standard e-commerce marketing-to-revenue reinvestment ratios.",
-    "source": {
-      "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
-      "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap",
-      "date": "2026-11-30"
-    }
+    "derivation": "Modeled using a standard e-commerce marketing spend ratio of 5% to 8% applied to Amazon's Q3 2026 consolidated revenue of $201.9 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -77,6 +67,10 @@
       {
         "date": "2026-08-14",
         "value": 265.13
+      },
+      {
+        "date": "2026-09-04",
+        "value": 258.51
       },
       {
         "date": "2026-10-28",
@@ -112,7 +106,7 @@
       },
       {
         "date": "2026-12-04",
-        "value": 258.78
+        "value": 254.52
       }
     ],
     "revenue": [
@@ -150,7 +144,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 181519000000
+        "value": 181520000000
       },
       {
         "period": "Q1 FY2026",
@@ -158,7 +152,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 200606000000
+        "value": 200600000000
       },
       {
         "period": "Q3 2025",
@@ -176,19 +170,19 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon Q3 2026 net sales rise 12% YoY to $201.9 billion, operating margin hits record 13.9%",
-      "date": "2026-10-29",
+      "headline": "Amazon posts Q3 2026 sales of $201.9 billion in line with estimates",
+      "date": "2026-10-30",
       "source": {
-        "name": "Amazon Stock Price Today | NASDAQ: AMZN Live - Investing.com",
-        "url": "https://www.investing.com/equities/amazon-com-inc?Amazon="
+        "name": "StockStory",
+        "url": "https://stockstory.org/us/stocks/nasdaq/amzn/news/earnings/amazon-nasdaqamzn-posts-q3-2026-sales-in-line-with-estimates-but-stock-drops"
       }
     },
     {
-      "headline": "AWS revenue accelerates 39% YoY to $46.0 billion in Q3 2026",
-      "date": "2026-10-29",
+      "headline": "Amazon Q2 2026 net sales reach $200.6 billion with 20% YoY growth",
+      "date": "2026-07-30",
       "source": {
-        "name": "Amazon Stock & Market Cap 2026: Price, Earnings, Forecast",
-        "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
+        "name": "Mudrex Learn",
+        "url": "https://mudrex.com/learn/what-is-amazon-amzn-stock-a-complete-beginner-friendly-2026-guide-for-indian-investors"
       }
     }
   ]

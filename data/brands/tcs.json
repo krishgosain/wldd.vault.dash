@@ -4,15 +4,15 @@
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is a global IT services, consulting, and business solutions organization and a subsidiary of the Tata Group.",
-  "last_refreshed": "2026-12-05T12:35:55.354Z",
+  "description": "Tata Consultancy Services (TCS) is an IT services, consulting, and business solutions organization and a public standalone subsidiary of the Tata Group.",
+  "last_refreshed": "2026-12-09T17:25:55.237Z",
   "stock": {
     "applicable": true,
-    "value": 2075.25,
+    "value": 2376.2,
     "currency": "INR",
     "ticker": "TCS.NS",
-    "as_of": null,
-    "note": "Reflects TCS stock price on NSE.",
+    "as_of": "2026-11-20",
+    "note": "Latest analyzed closing price on NSE",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,39 +21,33 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
-      "date": ""
+      "name": "Fin Tech",
+      "url": "https://finbankingtech.com/stock/tcs-share-analysis",
+      "date": "2026-11-20"
     }
   },
   "operating_profit": {
-    "value": 656110000000,
+    "value": 668380000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
-      "date": ""
+      "name": "stockexact.com",
+      "url": "https://stockexact.com/stocks/TCS",
+      "date": "2026-10-08"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Operating Expenses",
-        "value": 418900000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "press_estimate"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 26702100000,
-    "value_high": 53404200000,
+    "value_low": 13350000000,
+    "value_high": 26702100000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard IT services industry marketing-to-revenue benchmark of 1% to 2% to TCS's FY2026 revenue of ₹2,67,021 crore.",
+    "derivation": "Modeled using a category-typical IT services marketing-to-revenue benchmark ratio of 0.5% to 1.0% applied to TCS's reported FY2026 revenue of ₹2,67,021 crore.",
     "source": null
   },
   "trend_history": {
@@ -135,6 +129,10 @@
         "value": 2394.5
       },
       {
+        "date": "2026-11-20",
+        "value": 2376.2
+      },
+      {
         "date": "2026-11-25",
         "value": 2460
       },
@@ -197,12 +195,24 @@
         "value": 738430000000
       },
       {
+        "period": "Q1 FY27",
+        "value": 722750000000
+      },
+      {
         "period": "Q2 FY2026",
         "value": 657990000000
       },
       {
         "period": "Q2 FY2027",
         "value": 745250000000
+      },
+      {
+        "period": "Q2 FY26",
+        "value": 657990000000
+      },
+      {
+        "period": "Q2 FY27",
+        "value": 731880000000
       },
       {
         "period": "Q3 FY2026",
@@ -224,19 +234,11 @@
   },
   "business_updates": [
     {
-      "headline": "TCS AI revenue hits $3.1B, exceeding 10% of total revenue for the first time",
-      "date": "2026",
+      "headline": "TCS reports Q2 FY27 revenue of ₹73,188 crore with annualized AI revenue reaching $3.1 billion",
+      "date": "2026-10-08",
       "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/equities/tata-consultancy-services"
-      }
-    },
-    {
-      "headline": "TCS reports consolidated revenue of ₹73,188 crore in Q2 FY27, up 11.2% YoY",
-      "date": "2026",
-      "source": {
-        "name": "Bajaj Broking",
-        "url": "https://www.bajajbroking.in/share-market-news/tcs-share-price-target-2026-analysis-and-forecast"
+        "name": "Flash Finance",
+        "url": "https://flashfinance.news/stocks/TCS"
       }
     }
   ]

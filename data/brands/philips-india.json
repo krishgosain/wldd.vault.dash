@@ -4,60 +4,70 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is an unlisted Indian subsidiary of Koninklijke Philips N.V., manufacturing and marketing personal health, consumer technology, and healthcare tech products.",
-  "last_refreshed": "2026-12-05T12:30:22.774Z",
+  "description": "Philips India Limited is an unlisted Indian subsidiary of Netherlands-based health technology and consumer electronics multinational Koninklijke Philips N.V.",
+  "last_refreshed": "2026-12-09T17:13:17.946Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Delisted from Indian stock exchanges in February 2004; traded solely in unlisted equity markets.",
+    "note": "Philips India Limited is unlisted; parent company Koninklijke Philips N.V. trades globally (PHIA.AS / PHG).",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 7169,
+    "value": 65420000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2024-25",
     "confidence": "disclosed",
     "source": {
-      "name": "buyunlistedshares.com",
-      "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited",
-      "date": "2026-12-01"
+      "name": "delistedstocks.in",
+      "url": "https://www.delistedstocks.in/shares/philips-india-unlisted-share-price",
+      "date": "2026-01-01"
     }
   },
   "operating_profit": {
-    "value": 591,
+    "value": 4160000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2024-25",
     "confidence": "disclosed",
     "source": {
-      "name": "buyunlistedshares.com",
-      "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited",
-      "date": "2026-12-01"
+      "name": "delistedstocks.in",
+      "url": "https://www.delistedstocks.in/shares/philips-india-unlisted-share-price",
+      "date": "2026-01-01"
     }
   },
   "expenses": {
     "breakdown": [
       {
+        "label": "Marketing Expenses",
+        "value": 55870000000,
+        "confidence": "disclosed"
+      },
+      {
         "label": "Cost of Material Consumed",
-        "value": 2998.5,
+        "value": 27560000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Information Technology Expenses",
+        "value": 59160000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 350,
-    "value_high": 430,
+    "value_low": 55870000000,
+    "value_high": 55870000000,
     "currency": "INR",
-    "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Estimated at 5-6% of total revenue (₹7,169 crore in FY26), reflecting consumer electronics and personal health industry benchmark ad-intensity for digitally native marketing, OTT/CTV campaigns, and celebrity endorsements.",
+    "period": "FY2024-25",
+    "tier": "1_disclosed",
+    "derivation": "Directly disclosed marketing expenses of ₹5,587 crore for FY 2024-25 in company financial summary.",
     "source": {
-      "name": "UnlistedZone",
-      "url": "https://unlistedzone.com/shares/buy-sell-share-price-philips-india-limited-unlisted-shares",
-      "date": "2026-08-01"
+      "name": "Tracxn",
+      "url": "https://tracxn.com/d/legal-entities/india/philips-india-limited/__nv4GKWcarbqkQHR5Qn5ClSIfdLOef2vWZsmGJEYgC3A",
+      "date": "2026-02-01"
     }
   },
   "trend_history": {
@@ -121,12 +131,16 @@
         "value": 5481.4
       },
       {
+        "period": "FY2022-23",
+        "value": 57340000000
+      },
+      {
         "period": "FY2023",
         "value": 5734
       },
       {
         "period": "FY2023-24",
-        "value": 60613000000
+        "value": 60000000000
       },
       {
         "period": "FY2024",
@@ -134,11 +148,15 @@
       },
       {
         "period": "FY2024-25",
-        "value": 66306000000
+        "value": 65420000000
       },
       {
         "period": "FY2025",
         "value": 6542
+      },
+      {
+        "period": "FY2025-26",
+        "value": 71690000000
       },
       {
         "period": "FY2026",
@@ -148,19 +166,11 @@
   },
   "business_updates": [
     {
-      "headline": "Personal Health segment targets ₹1,000 crore revenue by FY27",
-      "date": "2026-08-01",
+      "headline": "Philips Unveils New Innovation Campus in Bengaluru, India, to Accommodate 5,000 Engineers",
+      "date": "2025-05-24",
       "source": {
-        "name": "UnlistedZone",
-        "url": "https://unlistedzone.com/shares/buy-sell-share-price-philips-india-limited-unlisted-shares"
-      }
-    },
-    {
-      "headline": "Philips India reports 9.6% revenue growth and 18.1% PAT growth for FY26",
-      "date": "2026-12-01",
-      "source": {
-        "name": "buyunlistedshares.com",
-        "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited"
+        "name": "Altius Investech",
+        "url": "https://altiusinvestech.com/company/company/company/philips-india-buy-sell-unlisted-shares"
       }
     }
   ]

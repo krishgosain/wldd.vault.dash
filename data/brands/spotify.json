@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a public standalone audio streaming platform offering premium music and podcast subscriptions alongside ad-supported audio streaming globally.",
-  "last_refreshed": "2026-12-05T12:30:45.661Z",
+  "description": "Spotify Technology S.A. is a Luxembourg-based global audio streaming provider offering premium music subscriptions and ad-supported audio services.",
+  "last_refreshed": "2026-12-09T17:13:49.145Z",
   "stock": {
     "applicable": true,
-    "value": 625.1,
+    "value": null,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": "2026-12-02",
-    "note": "Reflects Spotify Technology S.A. stock price on NYSE",
+    "as_of": null,
+    "note": "Traded on NYSE under ticker SPOT.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,8 +21,8 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "akka.app",
-      "url": "https://www.akka.app/post/spotify-stock",
+      "name": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SPOT-N/pressreleases/8382481/",
       "date": "2026-10-22"
     }
   },
@@ -32,8 +32,8 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "akka.app",
-      "url": "https://www.akka.app/post/spotify-stock",
+      "name": "Simply Wall St",
+      "url": "https://www.simplywall.st/stocks/us/media/nyse-spot/spotify-technology",
       "date": "2026-10-22"
     }
   },
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 397520000,
-    "value_high": 496900000,
+    "value_low": 398000000,
+    "value_high": 497000000,
     "currency": "EUR",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using a category-typical sales and marketing spending ratio of 8-10% applied to Spotify's reported Q3 2026 revenue of €4.969 billion.",
+    "derivation": "Modeled using Q3 2026 revenue of €4.969 billion and an estimated industry-typical marketing-to-revenue ratio of 8% to 10% for subscription audio platforms.",
     "source": null
   },
   "trend_history": {
@@ -212,7 +212,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 4530000000
+        "value": 4500000000
       },
       {
         "period": "Q2 2026",
@@ -234,27 +234,27 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify expands partner program to over 35 markets, introducing premium video and ad monetization for creators",
-      "date": "2026-09-17",
-      "source": {
-        "name": "YouTube",
-        "url": "https://www.youtube.com/watch?v=vJ07RCDqyds"
-      }
-    },
-    {
-      "headline": "Spotify reports Q3 2026 revenue of €4.969B and reaches 306 million premium subscribers",
+      "headline": "Spotify reports Q3 2026 revenue of €4.97 billion and operating profit of €672 million",
       "date": "2026-10-22",
       "source": {
-        "name": "akka.app",
+        "name": "Akka",
         "url": "https://www.akka.app/post/spotify-stock"
       }
     },
     {
-      "headline": "Spotify Wrapped 2026 launch drives peak user engagement and lifts shares",
-      "date": "2026-12-02",
+      "headline": "Spotify expands partner program to eligible creators across more than 35 additional markets",
+      "date": "2026-09-17",
       "source": {
-        "name": "Longbridge",
-        "url": "https://longbridge.com/en/quote/SPOT.US"
+        "name": "YouTube SPOT Analysis",
+        "url": "https://www.youtube.com/watch?v=vJ07RCDqyds"
+      }
+    },
+    {
+      "headline": "Spotify reports 306 million premium subscribers and 788 million monthly active users in Q3 2026",
+      "date": "2026-10-22",
+      "source": {
+        "name": "Simply Wall St",
+        "url": "https://www.simplywall.st/stocks/us/media/nyse-spot/spotify-technology"
       }
     }
   ]

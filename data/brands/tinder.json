@@ -4,72 +4,47 @@
   "parent": "Match Group",
   "entity_type": "public_parent",
   "category": "Social / Dating",
-  "description": "Tinder is a location-based dating and social networking application owned by publicly traded parent company Match Group (NASDAQ: MTCH).",
-  "last_refreshed": "2026-12-05T12:31:34.813Z",
+  "description": "Tinder is a social dating platform operated as a major subsidiary brand of publicly traded Match Group (NASDAQ: MTCH).",
+  "last_refreshed": "2026-12-09T17:14:50.407Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
-    "ticker": "MTCH",
+    "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Match Group (NASDAQ: MTCH), not Tinder directly.",
+    "note": "Reflects parent company Match Group (NASDAQ: MTCH); Tinder does not trade as an independent ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 463800000,
+    "value": 480000000,
     "currency": "USD",
-    "period": "Q4 2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stocktwits / Match Group Investor Presentation",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tinder-parent-match-groups-stock-rises-7-premarket-whats-making-traders-swipe-right/cZbSHprR4ZJ",
-      "date": "2026-03-05"
+      "name": "Match Group (MTCH) at $39: 10.5× Only If Tinder Stabilizes",
+      "url": "https://www.youtube.com/watch?v=T4j4yaLzHIA",
+      "date": "2026-11-02"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Q4 2025",
+    "period": "Q3 2026",
     "confidence": "not_found",
     "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of Revenue (% of Total Revenue)",
-        "value": 24,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Selling & Marketing (% of Total Revenue)",
-        "value": 19,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Product Development (% of Total Revenue)",
-        "value": 14,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "G&A (% of Total Revenue)",
-        "value": 10,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 88120000,
-    "value_high": 95000000,
+    "value_low": 72000000,
+    "value_high": 96000000,
     "currency": "USD",
-    "period": "Q4 2025",
+    "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying Match Group's reported 19% selling and marketing expense ratio to Tinder's Q4 2025 direct revenue of $463.8 million.",
-    "source": {
-      "name": "Match Group Q1 2026 Earnings / BigGo Finance",
-      "url": "https://finance.biggo.com/quote/MTCH/earnings-call/US_MTCH_2026-05-05",
-      "date": "2026-05-05"
-    }
+    "derivation": "Calculated using an industry-benchmark marketing-to-revenue ratio of 15% to 20% for dating platforms applied to Tinder's Q3 2026 direct revenue of $480 million.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -165,7 +140,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 853000000
+        "value": 457000000
       },
       {
         "period": "Q3 2025",
@@ -173,7 +148,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 468600000
+        "value": 480000000
       },
       {
         "period": "Q4 2023",
@@ -187,15 +162,7 @@
   },
   "business_updates": [
     {
-      "headline": "Tinder Daily Active Users Returned to Year-over-Year Growth in September",
-      "date": "2026-11-02",
-      "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/mtch"
-      }
-    },
-    {
-      "headline": "Match Group Reports Q1 2026 Revenue Growth Supported by Tinder User and Payer Growth",
+      "headline": "Match Group stock trades steady as Tinder growth supports Q1 2026 earnings",
       "date": "2026-05-07",
       "source": {
         "name": "Ad-Hoc News",
@@ -203,11 +170,11 @@
       }
     },
     {
-      "headline": "Tinder Direct Revenue Rose 3% to $463.8 Million in Q4 2025 as Paying Users Fell to 8.8 Million",
-      "date": "2026-03-05",
+      "headline": "Tinder daily active users return to growth in September 2026 following product overhaul",
+      "date": "2026-11-02",
       "source": {
-        "name": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tinder-parent-match-groups-stock-rises-7-premarket-whats-making-traders-swipe-right/cZbSHprR4ZJ"
+        "name": "Finsee",
+        "url": "https://finsee.ai/earnings/mtch/2026/q3/en"
       }
     }
   ]

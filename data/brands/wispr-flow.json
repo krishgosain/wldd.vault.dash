@@ -1,29 +1,29 @@
 {
   "name": "Wispr Flow",
   "slug": "wispr-flow",
-  "parent": "Wispr AI",
+  "parent": "Wispr AI, Inc.",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered voice recognition and dictation application developed by foreign private software firm Wispr AI, Inc.",
-  "last_refreshed": "2026-12-05T12:35:19.024Z",
+  "description": "Wispr Flow is an AI-powered voice dictation application developed by parent company Wispr AI, Inc.",
+  "last_refreshed": "2026-12-09T17:22:49.079Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Privately held by Wispr AI, Inc.; private secondary platform pricing is indicative only.",
+    "note": "Wispr Flow is owned by privately held Wispr AI, Inc. and does not have a publicly listed stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 37000000,
+    "value": 10000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "press_estimate",
     "source": {
-      "name": "Specter",
-      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
-      "date": "2026-10"
+      "name": "GetLatka",
+      "url": "https://getlatka.com/companies/wisprflow.ai",
+      "date": "2025-10-07"
     }
   },
   "operating_profit": {
@@ -38,16 +38,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1500000,
-    "value_high": 7400000,
+    "value_low": 3000000,
+    "value_high": 5000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a category-standard 15% to 20% marketing-to-revenue ratio to estimated annual revenue bounds ($10M to $37M), accounting for modest paid ad channels across Meta, Google, and LinkedIn alongside heavy organic social growth.",
+    "derivation": "Modeled by applying a standard 30% to 50% sales and marketing expense ratio typical for VC-backed growth-stage consumer AI SaaS startups to GetLatka's estimated $10M annual revenue figure.",
     "source": {
-      "name": "Postbeam",
-      "url": "https://www.postbeam.ai/blog/how-wisprflow-grows",
-      "date": "2026-05"
+      "name": "GetLatka",
+      "url": "https://getlatka.com/companies/wisprflow.ai",
+      "date": "2025-10-07"
     }
   },
   "trend_history": {
@@ -97,19 +97,19 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr Flow raises $280 million Series B at a $2 billion valuation led by Menlo Ventures",
+      "headline": "Wispr Flow announced a $280 million Series B funding round at a $2 billion post-money valuation led by Menlo Ventures",
       "date": "2026-08-17",
       "source": {
-        "name": "LeadWave",
-        "url": "https://getleadwave.io/dossier/wispr-flow"
+        "name": "MetaWhisp",
+        "url": "https://metawhisp.com/blog/wispr-flow-valuation-funding"
       }
     },
     {
-      "headline": "Specter estimates Wispr Flow annual revenue at $37M–$97M following rapid growth",
-      "date": "2026-10-01",
+      "headline": "Wispr Flow estimated annual revenue reached $10 million with 50 employees",
+      "date": "2025-10-07",
       "source": {
-        "name": "Specter",
-        "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow"
+        "name": "GetLatka",
+        "url": "https://getlatka.com/companies/wisprflow.ai"
       }
     }
   ]

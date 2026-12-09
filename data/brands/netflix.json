@@ -4,36 +4,36 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "OTT",
-  "description": "Netflix is a standalone public entertainment company operating a global subscription video-on-demand streaming service.",
-  "last_refreshed": "2026-12-05T12:31:09.612Z",
+  "description": "Netflix is a global subscription video-on-demand and OTT streaming platform operating as a standalone public company listed on the Nasdaq.",
+  "last_refreshed": "2026-12-09T17:14:19.849Z",
   "stock": {
     "applicable": true,
-    "value": 68.69,
+    "value": 60.93,
     "currency": "USD",
     "ticker": "NFLX",
-    "as_of": null,
-    "note": "Reflects Netflix standalone stock price.",
+    "as_of": "2026-11-24",
+    "note": "Traded on NASDAQ under ticker NFLX.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 51100000000,
+    "value": 12874000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TradingView News",
-      "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock",
+      "name": "EveryTicker",
+      "url": "https://everyticker.com/quote/NFLX/news/netflix-reports-q3-2026-earnings-revenue-12874-b-eps-087-operating-margin-346",
       "date": ""
     }
   },
   "operating_profit": {
-    "value": 16100000000,
+    "value": 4459000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TradingNews",
-      "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin",
+      "name": "EveryTicker",
+      "url": "https://everyticker.com/quote/NFLX/news/netflix-reports-q3-2026-earnings-revenue-12874-b-eps-087-operating-margin-346",
       "date": ""
     }
   },
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 4088000000,
-    "value_high": 5110000000,
+    "value_low": 1150000000,
+    "value_high": 1287000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Estimated as 8% to 10% of projected $51.1 billion FY2026 revenue based on standard marketing-to-revenue ratios for mature subscription OTT services.",
+    "derivation": "Modeled assuming standard OTT industry marketing-to-revenue ratio of 9-10% applied against Netflix's reported Q3 2026 revenue of $12.874 billion.",
     "source": null
   },
   "trend_history": {
@@ -99,6 +99,10 @@
       {
         "date": "2026-11-15",
         "value": 61.98
+      },
+      {
+        "date": "2026-11-24",
+        "value": 60.93
       },
       {
         "date": "2026-11-27",
@@ -164,7 +168,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 12600000000
+        "value": 12560000000
       },
       {
         "period": "Q2 FY2026",
@@ -183,8 +187,12 @@
         "value": 11510000000
       },
       {
-        "period": "Q4 2025",
+        "period": "Q4 2024",
         "value": 10250000000
+      },
+      {
+        "period": "Q4 2025",
+        "value": 12050000000
       },
       {
         "period": "Q4 2026",
@@ -206,27 +214,27 @@
   },
   "business_updates": [
     {
-      "headline": "Netflix Lowers 2026 Ad Revenue Forecast to $2.7 Billion",
+      "headline": "Netflix lowers full-year 2026 advertising revenue forecast to $2.7 billion from $3 billion due to ad-product rollout delays",
       "date": "",
       "source": {
-        "name": "TradingView News",
-        "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-lowers-2026-ad-revenue-135900499.html"
       }
     },
     {
-      "headline": "Full-Year 2026 Operating Margin Target Maintained at 31.5%",
+      "headline": "Netflix reports Q3 2026 revenue of $12.874B up 11.8% YoY, with operating margin expanding to 34.6%",
       "date": "",
       "source": {
-        "name": "TradingNews",
-        "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin"
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/news/NFLX/netflix-q3-2026-earnings-revenue-12-billion-35pct-margin.html"
       }
     },
     {
-      "headline": "Free Cash Flow Forecast Trimmed to $12 Billion Due to Q4 Property Transaction",
+      "headline": "Netflix repurchases $4.8 billion of stock in third-quarter 2026",
       "date": "",
       "source": {
-        "name": "BingX",
-        "url": "https://bingx.com/en/learn/article/netflix-nflx-stock-forecast-and-price-prediction-is-netflix-a-good-investment"
+        "name": "Tickeron",
+        "url": "https://tickeron.com/ticker/NFLX/signals"
       }
     }
   ]

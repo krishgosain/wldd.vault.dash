@@ -4,50 +4,46 @@
   "parent": "Agilitas Sports Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian sports and casual footwear brand and sportswear company operated by Agilitas Sports Pvt Ltd.",
-  "last_refreshed": "2026-12-05T12:35:02.140Z",
+  "description": "Agilitas is an Indian sportswear and footwear brand and manufacturing platform owned by Agilitas Sports Private Limited.",
+  "last_refreshed": "2026-12-09T17:21:57.291Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Agilitas Sports Pvt Ltd is a privately registered company in India.",
+    "note": "Agilitas Sports Private Limited is an unlisted private company.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 1015.1,
-    "currency": "INR Cr",
+    "value": 10151000000,
+    "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "The Company Check",
-      "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205",
-      "date": "2025-09-30"
+      "name": "Inc42",
+      "url": "https://inc42.com/company/agilitas-sports",
+      "date": "2025"
     }
   },
   "operating_profit": {
-    "value": -36.5,
-    "currency": "INR Cr",
+    "value": null,
+    "currency": "INR",
     "period": "FY2025",
-    "confidence": "press_estimate",
-    "source": {
-      "name": "Indian Startup Times",
-      "url": "https://www.indianstartuptimes.com/startup-deep-dive/agilitas-sports-deep-dive",
-      "date": "2026-10-01"
-    }
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 50.75,
-    "value_high": 81.21,
-    "currency": "INR Cr",
+    "value_low": 507550000,
+    "value_high": 1015100000,
+    "currency": "INR",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying an estimated standard 5% to 8% marketing-to-revenue ratio for sportswear and footwear brands against Agilitas' reported FY2025 revenue of ₹1,015.1 crore.",
+    "derivation": "Calculated using a typical benchmark of 5% to 10% marketing-to-revenue ratio for Indian footwear and sportswear retail brands applied to reported FY2025 revenue of ₹1,015.1 crore.",
     "source": null
   },
   "trend_history": {
@@ -55,11 +51,11 @@
     "revenue": [
       {
         "period": "FY2024",
-        "value": 728
+        "value": 7280000000
       },
       {
         "period": "FY2025",
-        "value": 1015.1
+        "value": 10151000000
       },
       {
         "period": "FY2026",
@@ -69,19 +65,19 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas Sports raises ₹225 crore from Nexus Venture Partners and Rainmatter",
-      "date": "2026-06-03",
+      "headline": "Virat Kohli's stake in Agilitas Sports rises to 6.4% after one8 merger",
+      "date": "2026-10-29",
       "source": {
-        "name": "Mint",
-        "url": "https://www.thecompanycheck.com/company/agilitas-sports-private-limited/U32300MH2023PTC448205"
+        "name": "Storyboard18",
+        "url": "https://www.storyboard18.com/amp/brand-marketing/virat-kohlis-stake-in-agilitas-sports-rises-to-6-4-after-one8-merger-113653.htm"
       }
     },
     {
-      "headline": "Agilitas Sports expands sportswear ecosystem backed by Mochiko Shoes acquisition",
-      "date": "2026-07-05",
+      "headline": "Agilitas Sports raises Rs 225 crore funding from Nexus Venture Partners and Rainmatter to expand manufacturing and retail ecosystem",
+      "date": "2026-06-03",
       "source": {
-        "name": "NEWSx.io",
-        "url": "https://newsx.io/2026/07/05/agilitas-sports-raises-rs-225-crore-to-expand-sportswear-ecosystem"
+        "name": "Inc42",
+        "url": "https://inc42.com/company/agilitas-sports"
       }
     }
   ]

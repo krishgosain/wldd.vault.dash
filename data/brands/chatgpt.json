@@ -4,51 +4,51 @@
   "parent": "OpenAI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "ChatGPT is an artificial intelligence chatbot and platform developed by private AI research and deployment company OpenAI.",
-  "last_refreshed": "2026-12-05T12:29:34.426Z",
+  "description": "ChatGPT is a conversational artificial intelligence application developed and owned by OpenAI.",
+  "last_refreshed": "2026-12-09T17:12:30.331Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "ChatGPT is a product owned by OpenAI, which is a private company and not publicly traded.",
+    "note": "ChatGPT is a product of OpenAI, which is a private company and not publicly traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 35000000000,
+    "value": 50000000000,
     "currency": "USD",
-    "period": "2026 (Annualized)",
+    "period": "Q3 2026 (Annualized)",
     "confidence": "press_estimate",
     "source": {
       "name": "TechPulse",
       "url": "https://techpulse.press/news/openai-revenue-50-billion-2026",
-      "date": "2026-10"
+      "date": "2026-10-01"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "2026",
-    "confidence": "not_found",
-    "source": null
+    "period": "Q3 2026",
+    "confidence": "press_estimate",
+    "source": {
+      "name": "RailsFast",
+      "url": "https://railsfast.com/how-does-chatgpt-make-money",
+      "date": "2026-11-11"
+    }
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3500000000,
-    "value_high": 5250000000,
+    "value_low": 5000000000,
+    "value_high": 7500000000,
     "currency": "USD",
-    "period": "2026",
+    "period": "2026 (Annualized)",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard consumer tech SaaS marketing-to-revenue ratio of 10% to 15% against ChatGPT's reported annualized consumer subscription revenue of $35 billion in late 2026.",
-    "source": {
-      "name": "TechPulse",
-      "url": "https://techpulse.press/news/openai-revenue-50-billion-2026",
-      "date": "2026-10"
-    }
+    "derivation": "Modeled at 10%–15% of OpenAI's $50 billion annualized revenue in 2026, consistent with industry benchmarks for hyper-growth consumer tech and enterprise AI platforms expansion.",
+    "source": null
   },
   "trend_history": {
     "stock": [],
@@ -92,24 +92,40 @@
       {
         "period": "Q2 2026",
         "value": 6700000000
+      },
+      {
+        "period": "Q3 2026",
+        "value": 10000000000
+      },
+      {
+        "period": "Q3 2026 (Annualized)",
+        "value": 50000000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "ChatGPT Advertising Reaches $1 Billion Annualized Revenue Run Rate",
-      "date": "2026-08-31",
+      "headline": "OpenAI annualized revenue reaches $50 billion driven by ChatGPT consumer subscriptions and enterprise products",
+      "date": "2026-10-01",
       "source": {
-        "name": "Thrad",
-        "url": "https://www.thrad.ai/content/openai-revenue-2026"
+        "name": "TechPulse",
+        "url": "https://techpulse.press/news/openai-revenue-50-billion-2026"
       }
     },
     {
-      "headline": "ChatGPT Crosses 1 Billion Weekly Active Users",
-      "date": "2026-07-31",
+      "headline": "ChatGPT ad revenue tops $1 billion annualized run-rate",
+      "date": "2026-08-31",
       "source": {
-        "name": "Luminix",
-        "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026"
+        "name": "TechResearchOnline",
+        "url": "https://techresearchonline.com/news/openai-chatgpt-ads-revenue-billion"
+      }
+    },
+    {
+      "headline": "OpenAI third-quarter revenue crosses $10 billion for the first time",
+      "date": "2026-11-11",
+      "source": {
+        "name": "RailsFast",
+        "url": "https://railsfast.com/how-does-chatgpt-make-money"
       }
     }
   ]
