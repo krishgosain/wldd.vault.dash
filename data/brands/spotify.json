@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a Luxembourg-based global audio streaming provider offering premium music subscriptions and ad-supported audio services.",
-  "last_refreshed": "2026-12-09T17:13:49.145Z",
+  "description": "Spotify Technology S.A. is a Luxembourg-based global audio streaming provider offering premium subscriptions and ad-supported digital music and podcast streaming services.",
+  "last_refreshed": "2026-12-11T20:05:01.606Z",
   "stock": {
     "applicable": true,
-    "value": null,
+    "value": 609.12,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": null,
-    "note": "Traded on NYSE under ticker SPOT.",
+    "as_of": "2026-11-11",
+    "note": "Closing share price on NYSE",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,8 +21,8 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/SPOT-N/pressreleases/8382481/",
+      "name": "AKKA",
+      "url": "https://www.akka.app/post/spotify-stock",
       "date": "2026-10-22"
     }
   },
@@ -32,8 +32,8 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Simply Wall St",
-      "url": "https://www.simplywall.st/stocks/us/media/nyse-spot/spotify-technology",
+      "name": "AKKA",
+      "url": "https://www.akka.app/post/spotify-stock",
       "date": "2026-10-22"
     }
   },
@@ -42,13 +42,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 398000000,
-    "value_high": 497000000,
+    "value_low": 200000000,
+    "value_high": 250000000,
     "currency": "EUR",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using Q3 2026 revenue of €4.969 billion and an estimated industry-typical marketing-to-revenue ratio of 8% to 10% for subscription audio platforms.",
-    "source": null
+    "derivation": "Modeled using management commentary stating that incremental marketing and AI investments added approximately €200 million to full-year 2026 operating expenses.",
+    "source": {
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/blog/us-stocks/spotify-wrapped-spot-stock-analysis",
+      "date": "2026-10-22"
+    }
   },
   "trend_history": {
     "stock": [
@@ -115,6 +119,10 @@
       {
         "date": "2026-11-10",
         "value": 606.22
+      },
+      {
+        "date": "2026-11-11",
+        "value": 609.12
       },
       {
         "date": "2026-11-12",
@@ -234,27 +242,19 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify reports Q3 2026 revenue of €4.97 billion and operating profit of €672 million",
+      "headline": "Spotify Reports Q3 2026 Revenue of €4.969 Billion and Operating Profit of €672 Million",
       "date": "2026-10-22",
       "source": {
-        "name": "Akka",
+        "name": "AKKA",
         "url": "https://www.akka.app/post/spotify-stock"
       }
     },
     {
-      "headline": "Spotify expands partner program to eligible creators across more than 35 additional markets",
+      "headline": "Spotify Announces Partner Program Expansion to Over 35 Additional Markets",
       "date": "2026-09-17",
       "source": {
-        "name": "YouTube SPOT Analysis",
+        "name": "SPOT Spotify: Subscription Growth and the Next Audio Opportunity",
         "url": "https://www.youtube.com/watch?v=vJ07RCDqyds"
-      }
-    },
-    {
-      "headline": "Spotify reports 306 million premium subscribers and 788 million monthly active users in Q3 2026",
-      "date": "2026-10-22",
-      "source": {
-        "name": "Simply Wall St",
-        "url": "https://www.simplywall.st/stocks/us/media/nyse-spot/spotify-technology"
       }
     }
   ]

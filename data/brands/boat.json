@@ -4,60 +4,54 @@
   "parent": "Imagine Marketing Ltd.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "boAt is an Indian audio and wearables consumer electronics brand owned by Imagine Marketing Ltd.",
-  "last_refreshed": "2026-12-08T14:49:43.984Z",
+  "description": "boAt is an Indian consumer electronics brand specializing in audio products, smartwatches, and accessories, operated by parent company Imagine Marketing Ltd.",
+  "last_refreshed": "2026-12-11T20:01:28.590Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Imagine Marketing Ltd is an unlisted private company preparing for an IPO; pre-IPO unlisted shares trade privately.",
+    "note": "Imagine Marketing Ltd. is a private unlisted company that has filed an updated DRHP for an IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 29310000000,
+    "value": 30703800000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Business Standard",
-      "url": "https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html",
-      "date": "2026-08-26"
+      "name": "exchange4media",
+      "url": "https://www.exchange4media.com/announcements-news/boat-parent-imagine-marketing-files-ipo-papers-to-raise-rs-1500-crore-148853.html",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 84500000,
+    "value": 1425190000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Business Standard",
-      "url": "https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html",
-      "date": "2026-08-26"
+      "name": "exchange4media",
+      "url": "https://www.exchange4media.com/announcements-news/boat-parent-imagine-marketing-files-ipo-papers-to-raise-rs-1500-crore-148853.html",
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertising Expenditure",
-        "value": 9020000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 9020000000,
-    "value_high": 9020000000,
+    "value_low": 1500000000,
+    "value_high": 2500000000,
     "currency": "INR",
-    "period": "FY2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed advertising expenditure of ₹902 crore in FY26 (reduced 3% year-on-year from ₹930 crore in FY25) as reported in parent company disclosures.",
+    "period": "FY2025",
+    "tier": "3_modeled",
+    "derivation": "Modeled based on boAt's historical marketing spend rationalization down from ₹428 Cr in FY23 and its planned ₹150 Cr allocation for brand and marketing expenses from fresh IPO proceeds, representing approximately 5% to 8% of FY25 revenue of ₹3,070 Cr.",
     "source": {
-      "name": "Indian Retailer",
-      "url": "https://www.indianretailer.com/news/boat-parent-company-imagine-marketing-files-rs-1500-cr-ipo-sebi",
-      "date": "2026-11-14"
+      "name": "ShareSaathi",
+      "url": "https://sharesaathi.com/blogs/boat-ipo-2026-27-status-is-imagine-marketing-listed-when-will-boat-list",
+      "date": "2026-12-04"
     }
   },
   "trend_history": {
@@ -82,24 +76,28 @@
       {
         "period": "FY2026",
         "value": 29310000000
+      },
+      {
+        "period": "Q1 FY2026",
+        "value": 6280000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "boAt reports 38% growth in FY26 net profit to ₹84.5 crore, wearables turn profitable and brand goes bank debt-free",
-      "date": "2026-08-26",
+      "headline": "Imagine Marketing files updated DRHP with SEBI for proposed ₹1,500 crore IPO",
+      "date": "2025-10",
       "source": {
-        "name": "Business Standard",
-        "url": "https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html"
+        "name": "exchange4media",
+        "url": "https://www.exchange4media.com/announcements-news/boat-parent-imagine-marketing-files-ipo-papers-to-raise-rs-1500-crore-148853.html"
       }
     },
     {
-      "headline": "boAt parent Imagine Marketing files for ₹1,500 crore IPO with SEBI targeting ~$1.5 billion valuation",
-      "date": "2026-11-14",
+      "headline": "boAt parent Imagine Marketing turns profitable in FY25 with ₹61.1 crore net profit",
+      "date": "2025-10-07",
       "source": {
-        "name": "Indian Retailer",
-        "url": "https://www.indianretailer.com/news/boat-parent-company-imagine-marketing-files-rs-1500-cr-ipo-sebi"
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/boat-parent-imagine-marketing-swings-to-rs-60-crore-profit-in-fy25-after-two-years-of-losses"
       }
     }
   ]

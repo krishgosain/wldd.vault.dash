@@ -4,25 +4,25 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Food Delivery / Quick Commerce",
-  "description": "Swiggy Limited is an Indian publicly listed consumer tech platform operating food delivery, Instamart quick commerce, and dining services.",
-  "last_refreshed": "2026-12-08T14:48:27.706Z",
+  "description": "Swiggy Limited is an Indian public standalone on-demand convenience platform offering food delivery, quick commerce via Instamart, and B2B supply chain services.",
+  "last_refreshed": "2026-12-11T20:00:32.305Z",
   "stock": {
     "applicable": true,
-    "value": null,
-    "currency": "INR",
+    "value": 2,
+    "currency": "USD",
     "ticker": "SWIGGY.NS",
-    "as_of": null,
-    "note": "Listed on the National Stock Exchange of India (NSE: SWIGGY.NS)",
+    "as_of": "2026-11-09",
+    "note": "Reflects Swiggy Limited stock price on NSE/PitchBook data.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 230530000000,
+    "value": 235610000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "ScanX",
-      "url": "https://scanx.trade/stock-market-news/companies/swiggy-reports-fy26-consolidated-revenue-of-23-053-crore-net-loss-at-4-154-crore-as-quick-commerce-expansion-weighs-on-profitability/39789866",
+      "name": "Indian Startup News",
+      "url": "https://indianstartupnews.com/news/swiggy-revenue-jumps-45-to-rs-6383-crore-in-q4-fy26-net-loss-falls-to-rs-800-crore-11816099",
       "date": "2026"
     }
   },
@@ -32,26 +32,26 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "ScanX",
-      "url": "https://scanx.trade/stock-market-news/companies/swiggy-reports-fy26-consolidated-revenue-of-23-053-crore-net-loss-at-4-154-crore-as-quick-commerce-expansion-weighs-on-profitability/39789866",
+      "name": "Indian Startup News",
+      "url": "https://indianstartupnews.com/news/swiggy-revenue-jumps-45-to-rs-6383-crore-in-q4-fy26-net-loss-falls-to-rs-800-crore-11816099",
       "date": "2026"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Purchases of stock-in-trade",
-        "value": 100440000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Delivery and related charges",
-        "value": 58490000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Advertising expenses",
+        "label": "Advertising and sales promotion expenses",
         "value": 42070000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Finance costs",
+        "value": 2000000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Depreciation and amortisation expenses",
+        "value": 12170000000,
         "confidence": "disclosed"
       }
     ],
@@ -63,10 +63,10 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed advertising expenses in Swiggy's consolidated financial results for FY26 totaled ₹4,207 crore, representing a 55% YoY increase.",
+    "derivation": "Disclosed advertising and sales promotion expenses of ₹4,207 crore for FY26 in financial report summaries.",
     "source": {
-      "name": "LinkedIn / Storyboard18",
-      "url": "https://www.linkedin.com/posts/brandstoryboard_swiggys-fy26-advertising-spend-jumps-55-activity-7458471989368840192-1URI",
+      "name": "Indian Startup News",
+      "url": "https://indianstartupnews.com/news/swiggy-revenue-jumps-45-to-rs-6383-crore-in-q4-fy26-net-loss-falls-to-rs-800-crore-11816099",
       "date": "2026"
     }
   },
@@ -109,6 +109,10 @@
         "value": 186.74
       },
       {
+        "date": "2026-11-09",
+        "value": 2
+      },
+      {
         "date": "2026-11-13",
         "value": 189.05
       },
@@ -136,15 +140,15 @@
       },
       {
         "period": "FY2024",
-        "value": 112473900000
+        "value": 112470000000
       },
       {
         "period": "FY2025",
-        "value": 152267550000
+        "value": 152270000000
       },
       {
         "period": "FY2026",
-        "value": 230530000000
+        "value": 235610000000
       },
       {
         "period": "FY24",
@@ -210,19 +214,19 @@
   },
   "business_updates": [
     {
-      "headline": "Instamart business classified as discontinued operations effective April 1, 2026 following transfer to subsidiary Swiggy Instamart Private Limited",
-      "date": "2026-04-01",
+      "headline": "Swiggy spends ₹1,298 cr on advertising in Q2 FY27 as quick-commerce loss hits ₹764 cr",
+      "date": "2026-10-22",
       "source": {
-        "name": "ScanX",
-        "url": "https://scanx.trade/stock-market-news/companies/swiggy-reports-fy26-consolidated-revenue-of-23-053-crore-net-loss-at-4-154-crore-as-quick-commerce-expansion-weighs-on-profitability/39789866"
+        "name": "Storyboard18",
+        "url": "https://www.storyboard18.com/brand-marketing/swiggy-spends-%E2%82%B91298-cr-on-advertising-in-q2-fy27-ws-l-113172.htm"
       }
     },
     {
-      "headline": "Swiggy Q2 FY26 ad and sales promotion spending nearly doubles year-on-year to ₹1,039 crore",
-      "date": "2025-11-01",
+      "headline": "Swiggy confirms routine exit from select small Tier-II/III Instamart markets",
+      "date": "2026-12-09",
       "source": {
-        "name": "BW Marketing World",
-        "url": "https://www.bwmarketingworld.com/article/swiggy-s-q2-revenue-rises-to-5-911-cr-instamart-gov-doubles-year-on-year-577716"
+        "name": "MCapital",
+        "url": "https://mcapital.in/company/swiggy"
       }
     }
   ]

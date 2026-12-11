@@ -4,50 +4,61 @@
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "Auto",
-  "description": "Tata Motors Limited is an Indian multinational automotive manufacturing company and a major brand within the Tata Group.",
-  "last_refreshed": "2026-12-09T17:12:49.511Z",
+  "description": "Tata Motors Ltd. is a major Indian automotive manufacturing enterprise owned by the Tata Group, specializing in commercial vehicles, passenger cars, and electric vehicles.",
+  "last_refreshed": "2026-12-11T20:04:27.391Z",
   "stock": {
     "applicable": true,
-    "value": 419.55,
+    "value": null,
     "currency": "INR",
     "ticker": "TATAMOTORS.NS",
-    "as_of": "2026-12-09",
-    "note": "Trading on NSE under symbol TATAMOTORS.NS / TMCV",
+    "as_of": "2024-10-29",
+    "note": "Market capitalization reported at ₹3.64 trillion INR as of October 29, 2024.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 838550000000,
+    "value": 3500000000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Welomoney",
-      "url": "https://welomoney.com/articles/stock/tata-motors-reports-record-fy26-performance-with-83855-crore-revenue-3030-crore-pat-and-4-dividend",
-      "date": "2026-05-13"
+      "name": "Tata Motors",
+      "url": "https://tavily.com/knowledge/company/aZ23s7vRWCxI",
+      "date": "unknown"
     }
   },
   "operating_profit": {
-    "value": 76170000000,
+    "value": 253300000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Screener",
-      "url": "https://www.screener.in/company/TMCV/consolidated",
-      "date": "2026"
+      "name": "Tata Motors",
+      "url": "https://tavily.com/knowledge/company/aZ23s7vRWCxI",
+      "date": "unknown"
     }
   },
   "expenses": {
-    "breakdown": [],
+    "breakdown": [
+      {
+        "label": "Employee Expenses (Q4 FY26 Standalone % of Revenue)",
+        "value": 11003400000,
+        "confidence": "modeled"
+      },
+      {
+        "label": "Other Expenses (Q4 FY26 Standalone % of Revenue)",
+        "value": 29342400000,
+        "confidence": "modeled"
+      }
+    ],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 8385500000,
-    "value_high": 16771000000,
+    "value_low": 52500000000,
+    "value_high": 87500000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 1.0% to 2.0% of reported FY26 revenue (₹83,855 Crore), reflecting industry-standard marketing and sales promotion expenditure ratios for automotive OEMs.",
+    "derivation": "Calculated by applying a standard automotive industry marketing-to-revenue ratio of 1.5% to 2.5% against Tata Motors' reported FY2026 consolidated revenue of ₹3.50 trillion INR.",
     "source": null
   },
   "trend_history": {
@@ -168,11 +179,11 @@
       },
       {
         "period": "FY2025",
-        "value": 763590000000
+        "value": 4370000000000
       },
       {
         "period": "FY2026",
-        "value": 838550000000
+        "value": 3500000000000
       },
       {
         "period": "Mar 2025",
@@ -181,6 +192,10 @@
       {
         "period": "Mar 2026",
         "value": 833900000000
+      },
+      {
+        "period": "Q1 2026",
+        "value": 1040000000000
       },
       {
         "period": "Q1 FY2026",
@@ -197,24 +212,40 @@
       {
         "period": "Q1 FY27",
         "value": 207000000000
+      },
+      {
+        "period": "Q2 2026",
+        "value": 550630000000
+      },
+      {
+        "period": "Q3 2026",
+        "value": 696050000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Tata Motors Reports Record FY26 Performance With ₹83,855 Crore Revenue and ₹3,030 Crore PAT",
+      "headline": "Tata Motors Q4 2026 operating profit jumped to ₹2,972 crore, beating net profit estimates",
       "date": "2026-05-13",
       "source": {
-        "name": "Welomoney",
-        "url": "https://welomoney.com/articles/stock/tata-motors-reports-record-fy26-performance-with-83855-crore-revenue-3030-crore-pat-and-4-dividend"
+        "name": "Telangana NavaNirmana Sena",
+        "url": "https://www.tgnns.com/news/tata-motors-q4-results-2026-revenue-profit-and-dividend/2026/05/13"
       }
     },
     {
-      "headline": "Tata Motors Q2 FY27 Net Income Rises 78% YoY to ₹12.6 Billion",
+      "headline": "Standalone revenue surged 42% YoY to INR 23,900 crores in Q2 FY2027",
       "date": "2026-10-23",
       "source": {
-        "name": "Simply Wall St",
-        "url": "https://simplywall.st/stocks/in/capital-goods/nse-tmcv/tata-motors-shares"
+        "name": "Investing.com",
+        "url": "https://www.investing.com/equities/tata-motors-nb"
+      }
+    },
+    {
+      "headline": "Tata Motors reports Q3 FY26 net profit of ₹705 crore with operational revenue up 16% YoY",
+      "date": "2026-01-01",
+      "source": {
+        "name": "Livemint",
+        "url": "https://www.livemint.com/market/stock-market-news/tata-motors-q3-results-2026-live-tata-motors-commercial-vehicles-q3-earnings-tata-motors-share-price-jlr-sales-profits-11769665054375.html"
       }
     }
   ]

@@ -4,54 +4,70 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a public standalone mobility and delivery platform providing ride-hailing, food delivery, and freight logistics services globally.",
-  "last_refreshed": "2026-12-08T14:53:10.501Z",
+  "description": "Uber Technologies, Inc. is a public standalone technology platform providing ride-hailing, food delivery, and logistics services globally.",
+  "last_refreshed": "2026-12-11T20:03:18.700Z",
   "stock": {
     "applicable": true,
-    "value": 76.12,
+    "value": 62.38,
     "currency": "USD",
-    "ticker": "NYSE:UBER",
+    "ticker": "UBER",
     "as_of": "2026-12-08",
-    "note": "Reflects Uber Technologies, Inc. stock price.",
+    "note": "Closed at $62.38 on December 8, 2026 on the NYSE.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 52020000000,
+    "value": 14770000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "StockTitan",
-      "url": "https://www.stocktitan.net/overview/UBER",
-      "date": "2026-11-13"
+      "name": "StockStory",
+      "url": "https://stockstory.org/us/stocks/nyse/uber/news/earnings/uber-nyseuber-posts-q3-2026-sales-in-line-with-estimates",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": 5600000000,
+    "value": 7030000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "TTM Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "StockTitan",
-      "url": "https://www.stocktitan.net/overview/UBER",
-      "date": "2026-11-13"
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-now-touts-10-billion-122838174.html",
+      "date": "2026"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Cost of Revenue",
+        "value": 8700000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "SG&A",
+        "value": 2100000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "R&D",
+        "value": 900000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 6760000000,
-    "value_high": 7200000000,
+    "value_low": 1050000000,
+    "value_high": 1470000000,
     "currency": "USD",
-    "period": "TTM 2026",
+    "period": "Q2 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using reported user acquisition efficiency metrics: Uber spent 32.7% of its gross profit on sales and marketing over the last year, applied against FY2025 gross profit ($20.68B) and TTM gross profit ($22.03B).",
+    "derivation": "Calculated based on disclosed SG&A expenses of $2.1 billion (14.5% of Q2 2026 revenue), assuming sales and advertising costs represent approximately 50% to 70% of total SG&A expenditure.",
     "source": {
-      "name": "StockStory",
-      "url": "https://stockstory.org/us/stocks/nyse/uber?partner=yahoo",
-      "date": "2026-12-08"
+      "name": "ValueSense",
+      "url": "https://blog.valuesense.io/uber-technologies-uber-how-it-makes-money",
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -90,7 +106,7 @@
       },
       {
         "date": "2026-11-20",
-        "value": 63.29
+        "value": 65.45
       },
       {
         "date": "2026-11-26",
@@ -102,7 +118,7 @@
       },
       {
         "date": "2026-12-08",
-        "value": 76.12
+        "value": 62.38
       }
     ],
     "revenue": [
@@ -178,19 +194,27 @@
   },
   "business_updates": [
     {
-      "headline": "Uber Q3 2026 revenue grows 9.6% YoY to $14.77 billion",
-      "date": "2026-12-08",
+      "headline": "Uber monthly active platform consumers reach record 215 million in Q3 2026",
+      "date": "2026-11-20",
       "source": {
-        "name": "StockStory",
-        "url": "https://stockstory.org/us/stocks/nyse/uber?partner=yahoo"
+        "name": "Investing.com PH",
+        "url": "https://m.ph.investing.com/equities/uber-technologies-inc"
       }
     },
     {
-      "headline": "Zoox robotaxis planned for deployment on Uber platform in Los Angeles by mid-2027",
-      "date": "2026-11-13",
+      "headline": "Gross bookings surge 20% to $59.8 billion led by Mobility and Delivery expansion",
+      "date": "2026-11-20",
       "source": {
-        "name": "StockTitan",
-        "url": "https://www.stocktitan.net/overview/UBER"
+        "name": "Walnut AI Investing",
+        "url": "https://walnutinvest.com/stocks/uber"
+      }
+    },
+    {
+      "headline": "Trailing 12-month operating income climbs to $7.03 billion",
+      "date": "2026-11-20",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-now-touts-10-billion-122838174.html"
       }
     }
   ]

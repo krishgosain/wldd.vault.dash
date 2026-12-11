@@ -4,65 +4,50 @@
   "parent": "Meta Platforms",
   "entity_type": "public_parent",
   "category": "Social",
-  "description": "Instagram is a photo and video sharing social media platform owned by publicly traded Meta Platforms, Inc.",
-  "last_refreshed": "2026-12-08T14:54:50.252Z",
+  "description": "Instagram is a global social media photo and video sharing service owned by parent company Meta Platforms, Inc.",
+  "last_refreshed": "2026-12-11T20:03:51.101Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
-    "ticker": "META",
+    "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Meta Platforms, Inc. (NASDAQ: META); Instagram is a subsidiary app and does not trade independently.",
+    "note": "Instagram is a subsidiary brand inside Meta's Family of Apps and is not publicly traded; parent company Meta Platforms trades on NASDAQ under ticker META.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 64160000000,
+    "value": 60000000000,
     "currency": "USD",
-    "period": "Q3 2026",
-    "confidence": "disclosed",
+    "period": "FY2025",
+    "confidence": "press_estimate",
     "source": {
-      "name": "TheDesk.net",
-      "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report",
-      "date": "2026-10-21"
+      "name": "Revenue Memo",
+      "url": "https://www.revenuememo.com/p/who-owns-instagram",
+      "date": "2026-01-01"
     }
   },
   "operating_profit": {
-    "value": 26900000000,
+    "value": null,
     "currency": "USD",
-    "period": "Q1 2026",
-    "confidence": "disclosed",
-    "source": {
-      "name": "Storyboard18",
-      "url": "https://www.storyboard18.com/how-it-works/facebook-and-instagram-parent-meta-reports-55-billion-in-ad-revenue-in-q1-2026-96698.htm",
-      "date": "2026-04-30"
-    }
+    "period": "FY2025",
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Total Costs and Expenses",
-        "value": 51610000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Reality Labs Operating Loss",
-        "value": 4130000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3230000000,
-    "value_high": 5168000000,
+    "value_low": 3000000000,
+    "value_high": 6000000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Calculated using an estimated category-typical sales and marketing expenditure benchmark of 5% to 8% applied against Meta's Q3 2026 revenue of $64.60 billion.",
+    "derivation": "Modeled by applying a standard tech/social platform sales and marketing ratio of 5% to 10% to Instagram's estimated annual global revenue of $60 billion.",
     "source": {
-      "name": "TheDesk.net",
-      "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report",
-      "date": "2026-10-21"
+      "name": "Revenue Memo",
+      "url": "https://www.revenuememo.com/p/who-owns-instagram",
+      "date": "2026-01-01"
     }
   },
   "trend_history": {
@@ -163,7 +148,7 @@
       },
       {
         "period": "FY2025",
-        "value": 200970000000
+        "value": 60000000000
       },
       {
         "period": "Q1 2026",
@@ -193,27 +178,27 @@
   },
   "business_updates": [
     {
-      "headline": "Meta Family of Apps segment generated $64.16 billion in Q3 2026 revenue",
+      "headline": "Meta reports Q3 2026 revenue of $64.60 billion",
       "date": "2026-10-21",
       "source": {
-        "name": "TheDesk.net",
-        "url": "https://thedesk.net/2026/10/meta-platforms-facebook-instagram-q3-2026-earnings-report"
+        "name": "Instagram / Stock Score",
+        "url": "https://www.instagram.com/p/DexQ4FVFK2x"
       }
     },
     {
-      "headline": "Meta Family of Apps segment generated $55.9 billion in Q1 2026 revenue and $26.9 billion in operating income",
-      "date": "2026-04-30",
+      "headline": "Instagram advertising reach reported at 1.99 billion as Meta Q2 2026 ad revenue expands",
+      "date": "2026-07-29",
       "source": {
-        "name": "Storyboard18",
-        "url": "https://www.storyboard18.com/how-it-works/facebook-and-instagram-parent-meta-reports-55-billion-in-ad-revenue-in-q1-2026-96698.htm"
+        "name": "SQ Magazine",
+        "url": "https://sqmagazine.co.uk/instagram-ads-statistics"
       }
     },
     {
-      "headline": "Instagram projected to generate over half of Meta's US digital advertising revenue by 2025",
+      "headline": "Meta video generation tools reach $10 billion annual run-rate driven by Reels ad growth",
       "date": "2026-01-30",
       "source": {
-        "name": "FMP",
-        "url": "https://site.financialmodelingprep.com/market-news/meta-platforms-nasdaq-meta-financial-overview-instagram-impact"
+        "name": "SQ Magazine",
+        "url": "https://sqmagazine.co.uk/instagram-ads-statistics"
       }
     }
   ]

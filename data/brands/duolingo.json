@@ -4,54 +4,68 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "EdTech",
-  "description": "Duolingo is a public EdTech company that provides a digital language-learning platform monetized through premium subscriptions, third-party advertising, proficiency testing, and in-app purchases.",
-  "last_refreshed": "2026-12-08T14:54:04.597Z",
+  "description": "Duolingo, Inc. is a standalone public EdTech company that provides a gamified digital language-learning platform and educational assessments.",
+  "last_refreshed": "2026-12-11T20:03:38.642Z",
   "stock": {
     "applicable": true,
-    "value": 161.3,
+    "value": 155.09,
     "currency": "USD",
     "ticker": "DUOL",
-    "as_of": "2026-12-04",
-    "note": "Reflects trading price of standalone listed entity DUOL on NASDAQ.",
+    "as_of": "2026-12-11",
+    "note": "Traded on NASDAQ under ticker DUOL",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 1100000000,
+    "value": 298450000,
     "currency": "USD",
-    "period": "TTM",
+    "period": "Q2 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "StockScan",
-      "url": "https://stockscan.io/stocks/DUOL/news",
-      "date": ""
+      "name": "Duolingo",
+      "url": "https://tavily.com/knowledge/company/MtWu3VAOtbgT",
+      "date": "2026-08-05"
     }
   },
   "operating_profit": {
-    "value": 135600000,
+    "value": 33950000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q2 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "StockTitan",
-      "url": "https://stocktitan.net/overview/DUOL",
-      "date": ""
+      "name": "Duolingo",
+      "url": "https://tavily.com/knowledge/company/MtWu3VAOtbgT",
+      "date": "2026-08-05"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Cost of Revenue",
+        "value": 81710000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 165000000,
-    "value_high": 275000000,
+    "value_low": 44767500,
+    "value_high": 59690000,
     "currency": "USD",
-    "period": "TTM",
+    "period": "Q2 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an industry standard 15%-25% marketing-to-revenue benchmark for B2C mobile SaaS EdTech platforms applied against Duolingo's reported TTM revenue of $1.10 billion.",
+    "derivation": "Calculated based on Q2 2026 revenue of $298.45 million using an estimated B2C EdTech marketing spend ratio of 15% to 20% of total revenue.",
     "source": null
   },
   "trend_history": {
     "stock": [
+      {
+        "date": "2025-05-01",
+        "value": 541
+      },
+      {
+        "date": "2026-05-15",
+        "value": 105
+      },
       {
         "date": "2026-09-07",
         "value": 154.46
@@ -102,7 +116,7 @@
       },
       {
         "date": "2026-11-20",
-        "value": 145.02
+        "value": 147
       },
       {
         "date": "2026-11-23",
@@ -119,6 +133,10 @@
       {
         "date": "2026-12-04",
         "value": 161.3
+      },
+      {
+        "date": "2026-12-11",
+        "value": 155.09
       }
     ],
     "revenue": [
@@ -168,7 +186,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 298500000
+        "value": 298450000
       },
       {
         "period": "Q3 2025",
@@ -186,19 +204,19 @@
   },
   "business_updates": [
     {
-      "headline": "Duolingo reports Q3 2026 revenue of $309.0M, up 13.7% YoY, with daily active users hitting 64.9M",
-      "date": "2026-11-03",
+      "headline": "Duolingo Posts Better-Than-Expected Sales In Q2 CY2026 But Stock Drops 12%",
+      "date": "2026-08-05",
       "source": {
-        "name": "Admiral Markets",
-        "url": "https://admiralmarkets.com/education/articles/shares/duolingo-stock"
+        "name": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com/investing/markets/stocks/DUOL/pressreleases/3675520/duolingo-nasdaqduol-posts-better-than-expected-sales-in-q2-cy2026-but-stock-drops-12"
       }
     },
     {
-      "headline": "Bronstein, Gewirtz & Grossman LLC files investor class action legal suit against Duolingo, Inc.",
-      "date": "2026-12-04",
+      "headline": "Securities class action filed concerning company's statements on daily active users and monetization",
+      "date": "2026-10-01",
       "source": {
-        "name": "WallStreetZen",
-        "url": "https://www.wallstreetzen.com/stocks/us/nasdaq/duol"
+        "name": "Walnut AI Investing App",
+        "url": "https://walnutinvest.com/stocks/duol"
       }
     }
   ]

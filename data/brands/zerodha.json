@@ -4,63 +4,42 @@
   "parent": "Zerodha Broking Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech / Broking",
-  "description": "Zerodha is an Indian online retail stockbroker offering discount brokerage and wealth management services, operated by Zerodha Broking Ltd.",
-  "last_refreshed": "2026-12-08T14:50:13.304Z",
+  "description": "Zerodha is an Indian financial services company and online retail stock brokerage platform owned by Zerodha Broking Ltd.",
+  "last_refreshed": "2026-12-11T20:01:42.845Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Zerodha Broking Ltd. is a privately held company and is not publicly listed on any stock exchange.",
+    "note": "Zerodha is a private company and is not publicly listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 88470000000,
+    "value": 85000000000,
     "currency": "INR",
     "period": "FY2026",
-    "confidence": "disclosed",
+    "confidence": "press_estimate",
     "source": {
-      "name": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/topic/zerodha-revenue-drop",
+      "name": "Moneycontrol",
+      "url": "https://moneycontrol.com/technology/zerodha-revenue-and-profit-remain-flat-in-fy-26-reports-net-profit-of-rs-4-300-crore-article-14016247.html",
       "date": "2026-08-27"
     }
   },
   "operating_profit": {
-    "value": 42830000000,
+    "value": 43000000000,
     "currency": "INR",
     "period": "FY2026",
-    "confidence": "disclosed",
+    "confidence": "press_estimate",
     "source": {
-      "name": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/topic/zerodha-revenue-drop",
+      "name": "Moneycontrol",
+      "url": "https://moneycontrol.com/technology/zerodha-revenue-and-profit-remain-flat-in-fy-26-reports-net-profit-of-rs-4-300-crore-article-14016247.html",
       "date": "2026-08-27"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Brokerage Revenue",
-        "value": 27380000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Interest Income",
-        "value": 22690000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Annual Maintenance Charges",
-        "value": 1800000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Advertising Expenses (FY25)",
-        "value": 470000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
     "value_low": 470000000,
@@ -68,9 +47,9 @@
     "currency": "INR",
     "period": "FY2025",
     "tier": "1_disclosed",
-    "derivation": "Zerodha's FY2025 filings show ₹47 crore in advertising spend against ₹8,847 crore of operating revenue, representing approximately 0.5% of top-line revenue as the firm relies primarily on product performance, education platforms (Varsity), and word-of-mouth referrals.",
+    "derivation": "Directly disclosed advertising expense line item in FY25 filings reported as Rs 47 crore against Rs 8,847 crore operating revenue.",
     "source": {
-      "name": "Entrackr / upgrowth.in",
+      "name": "upgrowth",
       "url": "https://upgrowth.in/how-zerodha-disrupted-indian-broking-gtm-strategy-teardown",
       "date": "2025-11-01"
     }
@@ -96,25 +75,17 @@
       },
       {
         "period": "FY2026",
-        "value": 88470000000
+        "value": 85000000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Zerodha's FY26 net profit rises 1.2% to ₹4,283 crore amid revenue slowdown",
+      "headline": "Zerodha revenue and profit remain flat in FY 26 at Rs 8,500 crore and Rs 4,300 crore amid F&O regulatory headwinds",
       "date": "2026-08-27",
       "source": {
-        "name": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/topic/zerodha-revenue-drop"
-      }
-    },
-    {
-      "headline": "SEBI 2024 regulatory changes drop Zerodha brokerage income to ₹2,738 crore",
-      "date": "2026-08-26",
-      "source": {
-        "name": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/topic/zerodha-revenue-drop"
+        "name": "Moneycontrol",
+        "url": "https://moneycontrol.com/technology/zerodha-revenue-and-profit-remain-flat-in-fy-26-reports-net-profit-of-rs-4-300-crore-article-14016247.html"
       }
     }
   ]

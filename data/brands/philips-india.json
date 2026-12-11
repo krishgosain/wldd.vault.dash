@@ -4,71 +4,72 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is an unlisted Indian subsidiary of Netherlands-based health technology and consumer electronics multinational Koninklijke Philips N.V.",
-  "last_refreshed": "2026-12-09T17:13:17.946Z",
+  "description": "Philips India Limited is an unlisted Indian subsidiary of Koninklijke Philips N.V., providing healthcare devices, diagnostic imaging, patient monitoring, and personal health technology.",
+  "last_refreshed": "2026-12-11T20:04:44.332Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Philips India Limited is unlisted; parent company Koninklijke Philips N.V. trades globally (PHIA.AS / PHG).",
+    "note": "Delisted from Indian stock exchanges in 2004; 96% owned by parent Koninklijke Philips N.V. (AMS: PHIA). Trades solely in unlisted/OTC markets.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 65420000000,
+    "value": 7169.1,
     "currency": "INR",
-    "period": "FY2024-25",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "delistedstocks.in",
-      "url": "https://www.delistedstocks.in/shares/philips-india-unlisted-share-price",
-      "date": "2026-01-01"
+      "name": "Philips India Annual Reports | Balance Sheet | Financials | Revenue",
+      "url": "https://wwipl.com/unlisted-shares/philips-india-unlisted-share-price/financial",
+      "date": "2026-03-31"
     }
   },
   "operating_profit": {
-    "value": 4160000000,
+    "value": 516.9,
     "currency": "INR",
-    "period": "FY2024-25",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "delistedstocks.in",
-      "url": "https://www.delistedstocks.in/shares/philips-india-unlisted-share-price",
-      "date": "2026-01-01"
+      "name": "Philips India Annual Reports | Balance Sheet | Financials | Revenue",
+      "url": "https://wwipl.com/unlisted-shares/philips-india-unlisted-share-price/financial",
+      "date": "2026-03-31"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Marketing Expenses",
-        "value": 55870000000,
+        "label": "Operating Expenses",
+        "value": 3743.7,
         "confidence": "disclosed"
       },
       {
-        "label": "Cost of Material Consumed",
-        "value": 27560000000,
+        "label": "Employee Expenses",
+        "value": 2410.4,
         "confidence": "disclosed"
       },
       {
-        "label": "Information Technology Expenses",
-        "value": 59160000000,
+        "label": "Expenses from other activities",
+        "value": 1160.3,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Finance cost",
+        "value": 39.8,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 55870000000,
-    "value_high": 55870000000,
+    "value_low": 286.76,
+    "value_high": 430.15,
     "currency": "INR",
-    "period": "FY2024-25",
-    "tier": "1_disclosed",
-    "derivation": "Directly disclosed marketing expenses of ₹5,587 crore for FY 2024-25 in company financial summary.",
-    "source": {
-      "name": "Tracxn",
-      "url": "https://tracxn.com/d/legal-entities/india/philips-india-limited/__nv4GKWcarbqkQHR5Qn5ClSIfdLOef2vWZsmGJEYgC3A",
-      "date": "2026-02-01"
-    }
+    "period": "FY2026",
+    "tier": "3_modeled",
+    "derivation": "Estimated at 4%–6% of Philips India's FY2026 operations revenue of ₹7,169.1 Cr, consistent with standard ad spend ratios for personal care and consumer technology brands in India.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -144,7 +145,7 @@
       },
       {
         "period": "FY2024",
-        "value": 6000.4
+        "value": 5996.5
       },
       {
         "period": "FY2024-25",
@@ -160,17 +161,17 @@
       },
       {
         "period": "FY2026",
-        "value": 7169
+        "value": 7169.1
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Philips Unveils New Innovation Campus in Bengaluru, India, to Accommodate 5,000 Engineers",
-      "date": "2025-05-24",
+      "headline": "Koninklijke Philips reports strong Q3 results with 3% comparable sales growth and 8% order intake growth",
+      "date": "2026-11-03",
       "source": {
-        "name": "Altius Investech",
-        "url": "https://altiusinvestech.com/company/company/company/philips-india-buy-sell-unlisted-shares"
+        "name": "Koninklijke Philips Share Price Today (PHG)",
+        "url": "https://www.indmoney.com/us-stocks/koninklijke-philips-nv-share-price-phg"
       }
     }
   ]

@@ -4,65 +4,54 @@
   "parent": "Dreamplug Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "CRED is an Indian fintech company and credit card bill payment platform owned by Dreamplug Technologies Private Limited.",
-  "last_refreshed": "2026-12-08T14:50:44.222Z",
+  "description": "CRED is an Indian fintech brand owned by private entity Dreamplug Technologies Pvt. Ltd., providing credit card bill payment services, personal loans, UPI, and member reward programs.",
+  "last_refreshed": "2026-12-11T20:02:19.352Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "CRED is a privately held brand under Dreamplug Technologies Pvt Ltd and is not publicly listed.",
+    "note": "CRED is a brand under unlisted private entity Dreamplug Technologies Private Limited.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 24730000000,
-    "currency": "INR",
-    "period": "FY2024",
+    "value": 2735,
+    "currency": "INR (Cr)",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "EnTrackr via Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Cred_(company)#Funding",
-      "date": "2024-09-30"
+      "name": "PrivoraCapital",
+      "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29",
+      "date": "2026-06"
     }
   },
   "operating_profit": {
-    "value": -16440000000,
-    "currency": "INR",
-    "period": "FY2024",
+    "value": -298,
+    "currency": "INR (Cr)",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "EnTrackr via Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Cred_(company)#Funding",
-      "date": "2024-09-30"
+      "name": "PrivoraCapital",
+      "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29",
+      "date": "2026-06"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Marketing expenses (FY21)",
-        "value": 2220000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Employee benefits (FY21)",
-        "value": 830000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 2220000000,
-    "value_high": 2220000000,
-    "currency": "INR",
-    "period": "FY2021",
+    "value_low": 120,
+    "value_high": 120,
+    "currency": "INR (Cr)",
+    "period": "2020-2022",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in official financial documents shared by the company for FY21, where marketing spends reached ₹222 crore, up from ₹57 crore in FY20.",
+    "derivation": "Disclosed committed spend of ₹120 crore for CRED's official IPL partnership across three seasons from 2020 to 2022.",
     "source": {
-      "name": "Livemint",
-      "url": "https://www.livemint.com/companies/news/cred-fy21-losses-widen-as-marketing-spends-grow-manifold-11646404617147.html",
-      "date": "2022-03-04"
+      "name": "Nico Digital",
+      "url": "https://www.nicodigital.com/marketing-strategy/cred-business-model",
+      "date": "2024-12"
     }
   },
   "trend_history": {
@@ -81,12 +70,16 @@
         "value": 880000000
       },
       {
+        "period": "FY2023",
+        "value": 1484
+      },
+      {
         "period": "FY2024",
-        "value": 24730000000
+        "value": 2473
       },
       {
         "period": "FY2025",
-        "value": 27350000000
+        "value": 2735
       },
       {
         "period": "FY21",
@@ -100,27 +93,27 @@
   },
   "business_updates": [
     {
-      "headline": "CRED nears Rs 2,500 Cr revenue in FY24; cuts operating losses by 41%",
-      "date": "2024-09-30",
+      "headline": "Meta invests $900 million (₹8,550 Cr) in CRED Series H round at $4.5B valuation",
+      "date": "2026-06-21",
       "source": {
-        "name": "EnTrackr via Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Cred_(company)#Funding"
+        "name": "PrivoraCapital",
+        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
       }
     },
     {
-      "headline": "CRED raising Series F capital at $6.4 billion valuation",
-      "date": "2022-06-10",
+      "headline": "CRED Founder Kunal Shah steps down to become WhatsApp Global CEO",
+      "date": "2026-06-21",
       "source": {
-        "name": "M&A Critique",
-        "url": "https://mnacritique.mergersindia.com/news/cred-raising-series-f-capital-at-6-4-billion"
+        "name": "PrivoraCapital",
+        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
       }
     },
     {
-      "headline": "CRED FY21 net loss widens to ₹524 crore as marketing expenses grow manifold",
-      "date": "2022-03-04",
+      "headline": "CRED reports first profitable quarter in Q4 FY26 (January-March 2026)",
+      "date": "2026-03-31",
       "source": {
-        "name": "Livemint",
-        "url": "https://www.livemint.com/companies/news/cred-fy21-losses-widen-as-marketing-spends-grow-manifold-11646404617147.html"
+        "name": "PrivoraCapital",
+        "url": "https://privoracapital.com/CRED-%28Dreamplug-Technologies-Private-Limited%29"
       }
     }
   ]
