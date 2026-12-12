@@ -4,50 +4,61 @@
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is an IT services, consulting, and business solutions organization and a public standalone subsidiary of the Tata Group.",
-  "last_refreshed": "2026-12-09T17:25:55.237Z",
+  "description": "Tata Consultancy Services (TCS) is an IT services, consulting, and business solutions organization operating as a flagship listed company of the Tata Group.",
+  "last_refreshed": "2026-12-12T18:50:52.337Z",
   "stock": {
     "applicable": true,
-    "value": 2376.2,
+    "value": 2646.6,
     "currency": "INR",
     "ticker": "TCS.NS",
-    "as_of": "2026-11-20",
-    "note": "Latest analyzed closing price on NSE",
+    "as_of": "2026-12-03",
+    "note": "Reflects direct stock trading price on NSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 2670210000000,
+    "value": 2524310000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025-26",
     "confidence": "disclosed",
     "source": {
-      "name": "Fin Tech",
-      "url": "https://finbankingtech.com/stock/tcs-share-analysis",
-      "date": "2026-11-20"
+      "name": "Ticker Finology",
+      "url": "https://ticker.finology.in/company/TCS",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 668380000000,
+    "value": 610880000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025-26",
     "confidence": "disclosed",
     "source": {
-      "name": "stockexact.com",
-      "url": "https://stockexact.com/stocks/TCS",
-      "date": "2026-10-08"
+      "name": "Ticker Finology",
+      "url": "https://ticker.finology.in/company/TCS",
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Total expenses (Q3FY26)",
+        "value": 556350000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Employee benefits expense (Q3FY26)",
+        "value": 418900000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 13350000000,
-    "value_high": 26702100000,
+    "value_low": 12621550000,
+    "value_high": 25243100000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025-26",
     "tier": "3_modeled",
-    "derivation": "Modeled using a category-typical IT services marketing-to-revenue benchmark ratio of 0.5% to 1.0% applied to TCS's reported FY2026 revenue of ₹2,67,021 crore.",
+    "derivation": "Estimated at 0.5% to 1.0% of full-year consolidated revenue (₹2,52,431 crore), based on standard IT services industry marketing-to-revenue expense benchmarks.",
     "source": null
   },
   "trend_history": {
@@ -139,6 +150,10 @@
       {
         "date": "2026-11-27",
         "value": 2572.5
+      },
+      {
+        "date": "2026-12-03",
+        "value": 2646.6
       },
       {
         "date": "2026-12-04",
@@ -234,11 +249,19 @@
   },
   "business_updates": [
     {
-      "headline": "TCS reports Q2 FY27 revenue of ₹73,188 crore with annualized AI revenue reaching $3.1 billion",
-      "date": "2026-10-08",
+      "headline": "TCS achieves ₹2,52,431 crore in consolidated gross revenue with an operating margin of 24.2% for FY2025-26",
+      "date": "2026-04-01",
       "source": {
-        "name": "Flash Finance",
-        "url": "https://flashfinance.news/stocks/TCS"
+        "name": "Ticker Finology",
+        "url": "https://ticker.finology.in/company/TCS"
+      }
+    },
+    {
+      "headline": "TCS reports final quarter Order Book TCV at USD 8.9 billion and net employee addition of 2,420 professionals",
+      "date": "2026-04-01",
+      "source": {
+        "name": "Ticker Finology",
+        "url": "https://ticker.finology.in/company/TCS"
       }
     }
   ]

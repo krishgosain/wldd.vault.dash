@@ -4,58 +4,66 @@
   "parent": "Agilitas Sports Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian sportswear and footwear brand and manufacturing platform owned by Agilitas Sports Private Limited.",
-  "last_refreshed": "2026-12-09T17:21:57.291Z",
+  "description": "Agilitas is an Indian footwear and sportswear manufacturing and brand platform owned by Agilitas Sports Private Limited.",
+  "last_refreshed": "2026-12-12T18:49:46.027Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Agilitas Sports Private Limited is an unlisted private company.",
+    "note": "Private unlisted company",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 10151000000,
-    "currency": "INR",
+    "value": 1015.1,
+    "currency": "INR Crore",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Inc42",
-      "url": "https://inc42.com/company/agilitas-sports",
-      "date": "2025"
+      "name": "LiveMint",
+      "url": "https://www.livemint.com/companies/news/agilitas-sports-raises-rs-225-crore-from-nexus-rainmatter-for-retail-brand-expansion-11780386423235.html",
+      "date": "2026-06-18"
     }
   },
   "operating_profit": {
-    "value": null,
-    "currency": "INR",
+    "value": -86.1,
+    "currency": "INR Crore",
     "period": "FY2025",
-    "confidence": "not_found",
-    "source": null
+    "confidence": "disclosed",
+    "source": {
+      "name": "LiveMint",
+      "url": "https://www.livemint.com/companies/news/agilitas-sports-raises-rs-225-crore-from-nexus-rainmatter-for-retail-brand-expansion-11780386423235.html",
+      "date": "2026-06-18"
+    }
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 507550000,
-    "value_high": 1015100000,
-    "currency": "INR",
+    "value_low": 81.2,
+    "value_high": 121.8,
+    "currency": "INR Crore",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Calculated using a typical benchmark of 5% to 10% marketing-to-revenue ratio for Indian footwear and sportswear retail brands applied to reported FY2025 revenue of ₹1,015.1 crore.",
-    "source": null
+    "derivation": "Modeled using reported FY25 revenue of ₹1,015.1 crore and an estimated 8-12% ad spend ratio standard for Indian footwear and athleisure brands.",
+    "source": {
+      "name": "LiveMint",
+      "url": "https://www.livemint.com/companies/news/agilitas-sports-raises-rs-225-crore-from-nexus-rainmatter-for-retail-brand-expansion-11780386423235.html",
+      "date": "2026-06-18"
+    }
   },
   "trend_history": {
     "stock": [],
     "revenue": [
       {
         "period": "FY2024",
-        "value": 7280000000
+        "value": 728
       },
       {
         "period": "FY2025",
-        "value": 10151000000
+        "value": 1015.1
       },
       {
         "period": "FY2026",
@@ -65,19 +73,19 @@
   },
   "business_updates": [
     {
-      "headline": "Virat Kohli's stake in Agilitas Sports rises to 6.4% after one8 merger",
-      "date": "2026-10-29",
+      "headline": "Agilitas Sports raises ₹225 crore from Nexus Venture Partners and Rainmatter for brand expansion.",
+      "date": "2026-06-18",
       "source": {
-        "name": "Storyboard18",
-        "url": "https://www.storyboard18.com/amp/brand-marketing/virat-kohlis-stake-in-agilitas-sports-rises-to-6-4-after-one8-merger-113653.htm"
+        "name": "LiveMint",
+        "url": "https://www.livemint.com/companies/news/agilitas-sports-raises-rs-225-crore-from-nexus-rainmatter-for-retail-brand-expansion-11780386423235.html"
       }
     },
     {
-      "headline": "Agilitas Sports raises Rs 225 crore funding from Nexus Venture Partners and Rainmatter to expand manufacturing and retail ecosystem",
-      "date": "2026-06-03",
+      "headline": "Anushka Sharma acquires stake in Agilitas Sports to co-create One8 Yoga brand.",
+      "date": "2026-05-29",
       "source": {
-        "name": "Inc42",
-        "url": "https://inc42.com/company/agilitas-sports"
+        "name": "Indian Retailer",
+        "url": "https://indianretailer.com/news/retail-india-news-anushka-sharma-acquires-stake-agilitas-sports"
       }
     }
   ]

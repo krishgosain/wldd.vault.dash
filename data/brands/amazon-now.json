@@ -4,15 +4,15 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Quick Commerce",
-  "description": "Amazon Now is a quick commerce grocery and essential delivery service operated by parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-12-09T17:18:12.417Z",
+  "description": "Amazon Now is a quick commerce delivery service offering rapid fulfillment of groceries and daily essentials, operated by parent company Amazon.com, Inc. (NASDAQ: AMZN).",
+  "last_refreshed": "2026-12-12T18:47:47.831Z",
   "stock": {
     "applicable": false,
-    "value": 259.3,
+    "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
-    "as_of": "2026-11-06",
-    "note": "Reflects parent company Amazon.com, Inc. (AMZN), as Amazon Now does not trade as a separate entity.",
+    "ticker": null,
+    "as_of": null,
+    "note": "Amazon Now is a brand service unit of Amazon.com, Inc. (NASDAQ: AMZN) and does not trade separately.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -37,9 +37,9 @@
     "value_low": 50000000,
     "value_high": 150000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Specific advertising and marketing spend for the Amazon Now brand is not separately disclosed in Amazon's consolidated filings; modeled based on category quick-commerce marketing ratios.",
+    "derivation": "Modeled using a standard quick commerce marketing-to-GMV intensity ratio of 5-8% applied against estimated quick commerce order volume within Amazon's overall retail stores segment.",
     "source": null
   },
   "trend_history": {
@@ -164,14 +164,5 @@
       }
     ]
   },
-  "business_updates": [
-    {
-      "headline": "Amazon reports Q3 2026 net sales of $201.9 billion with operating income reaching $28.1 billion",
-      "date": "2026-10-29",
-      "source": {
-        "name": "Admiral Markets",
-        "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest"
-      }
-    }
-  ]
+  "business_updates": []
 }

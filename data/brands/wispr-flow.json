@@ -4,32 +4,32 @@
   "parent": "Wispr AI, Inc.",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered voice dictation application developed by parent company Wispr AI, Inc.",
-  "last_refreshed": "2026-12-09T17:22:49.079Z",
+  "description": "Wispr Flow is an AI-powered voice dictation and interface platform developed by private US startup Wispr AI, Inc.",
+  "last_refreshed": "2026-12-12T18:50:03.945Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Wispr Flow is owned by privately held Wispr AI, Inc. and does not have a publicly listed stock ticker.",
+    "note": "Wispr Flow is owned by Wispr AI, Inc., a private entity.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 10000000,
+    "value": 67000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2026",
     "confidence": "press_estimate",
     "source": {
-      "name": "GetLatka",
-      "url": "https://getlatka.com/companies/wisprflow.ai",
-      "date": "2025-10-07"
+      "name": "Specter",
+      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
+      "date": "2026-10"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "",
+    "period": "2026",
     "confidence": "not_found",
     "source": null
   },
@@ -38,16 +38,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3000000,
-    "value_high": 5000000,
+    "value_low": 5550000,
+    "value_high": 24250000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard 30% to 50% sales and marketing expense ratio typical for VC-backed growth-stage consumer AI SaaS startups to GetLatka's estimated $10M annual revenue figure.",
+    "derivation": "Modeled assuming a standard growth-stage AI/SaaS marketing ratio of 15% to 25% applied to Specter's estimated annual revenue range of $37M to $97M.",
     "source": {
-      "name": "GetLatka",
-      "url": "https://getlatka.com/companies/wisprflow.ai",
-      "date": "2025-10-07"
+      "name": "Specter",
+      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
+      "date": "2026-10"
     }
   },
   "trend_history": {
@@ -70,6 +70,10 @@
         "value": 67000000
       },
       {
+        "period": "2026 (Estimate)",
+        "value": 67000000
+      },
+      {
         "period": "2026-08",
         "value": 50000000
       },
@@ -80,6 +84,10 @@
       {
         "period": "FY2026",
         "value": 37000000
+      },
+      {
+        "period": "July 2024 - July 2025",
+        "value": 3800000
       },
       {
         "period": "Oct 2025",
@@ -97,19 +105,27 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr Flow announced a $280 million Series B funding round at a $2 billion post-money valuation led by Menlo Ventures",
+      "headline": "Wispr Flow raised $280 million in a Series B round led by Menlo Ventures at a $2 billion valuation",
       "date": "2026-08-17",
       "source": {
-        "name": "MetaWhisp",
-        "url": "https://metawhisp.com/blog/wispr-flow-valuation-funding"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/private/wispr-flow"
       }
     },
     {
-      "headline": "Wispr Flow estimated annual revenue reached $10 million with 50 employees",
-      "date": "2025-10-07",
+      "headline": "Wispr Flow launched Wispr Notetaker for Mac, expanding beyond dictation into meeting summaries and transcripts",
+      "date": "2026-08-01",
       "source": {
-        "name": "GetLatka",
-        "url": "https://getlatka.com/companies/wisprflow.ai"
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/private/wispr-flow"
+      }
+    },
+    {
+      "headline": "Wispr Flow's valuation rose from $700 million at Series A to $2 billion at Series B",
+      "date": "2026-08-17",
+      "source": {
+        "name": "LeadWave",
+        "url": "https://getleadwave.io/dossier/wispr-flow"
       }
     }
   ]

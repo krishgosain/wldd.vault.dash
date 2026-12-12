@@ -3,33 +3,33 @@
   "slug": "bajaj-ev",
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
-  "category": "Auto / EV",
-  "description": "Bajaj EV is the electric vehicle business arm of Bajaj Auto Ltd., manufacturing electric two-wheelers like the Chetak and electric three-wheelers.",
-  "last_refreshed": "2026-12-09T17:21:02.545Z",
+  "category": "Auto",
+  "description": "Bajaj EV is the electric vehicle brand and division of listed automotive manufacturer Bajaj Auto Ltd.",
+  "last_refreshed": "2026-12-12T18:49:22.343Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
-    "ticker": "BAJAJ-AUTO.NS",
+    "ticker": null,
     "as_of": null,
-    "note": "Ticker BAJAJ-AUTO.NS represents parent company Bajaj Auto Ltd., not Bajaj EV directly.",
+    "note": "Bajaj EV is a division of parent company Bajaj Auto Ltd (NSE: BAJAJ-AUTO); it does not trade under a standalone ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 55000000000,
+    "value": 80000000000,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "HDFC Sky",
-      "url": "https://hdfcsky.com/stocks/bajaj-auto-ltd",
-      "date": "unknown"
+      "name": "Kalkine India",
+      "url": "https://www.kalkine.co.in/article/consumer/will-bajaj-autos-nsebajaj-auto-share-buyback-boost-investor-sentiment-further",
+      "date": "2026-05-07"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "not_found",
     "source": null
   },
@@ -38,17 +38,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1100000000,
-    "value_high": 2200000000,
+    "value_low": 1600000000,
+    "value_high": 3200000000,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 2% to 4% of Bajaj EV's reported FY2025 revenue of ₹5,500 crore based on standard automotive sector marketing-to-revenue benchmarks.",
-    "source": {
-      "name": "HDFC Sky",
-      "url": "https://hdfcsky.com/stocks/bajaj-auto-ltd",
-      "date": "unknown"
-    }
+    "derivation": "Modeled as 2% to 4% of Bajaj EV's reported FY2026 domestic revenue of ₹8,000 crore, adhering to standard automotive industry ad-spend ratios.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -152,7 +148,7 @@
       },
       {
         "period": "FY2026",
-        "value": 47170000000
+        "value": 80000000000
       },
       {
         "period": "Jun 2026",
@@ -170,27 +166,19 @@
   },
   "business_updates": [
     {
-      "headline": "EV revenues exceeded ₹5,500 crore in FY2025, forming a material portion of domestic sales",
-      "date": "unknown",
+      "headline": "Bajaj EV business revenue reached ~₹5,500 crore in H1 FY27 and became margin accretive",
+      "date": "2026-10-27",
       "source": {
-        "name": "HDFC Sky",
-        "url": "https://hdfcsky.com/stocks/bajaj-auto-ltd"
+        "name": "Investing.com",
+        "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-bajaj-auto-posts-record-q2-2026-as-shares-rise-317-93CH-5657711"
       }
     },
     {
-      "headline": "Electric vehicles and three-wheelers contribute ~20% to Bajaj Auto's domestic revenue",
-      "date": "unknown",
+      "headline": "Domestic EV revenue crossed ₹8,000 crore in FY26, with Chetak revenue exceeding ₹4,000 crore",
+      "date": "2026-05-07",
       "source": {
-        "name": "Livemint",
-        "url": "https://www.livemint.com/companies/company-results/bajaj-auto-posts-strong-fy26-warns-of-demand-slowdown-ahead/amp-11778080919067.html"
-      }
-    },
-    {
-      "headline": "Kotak Equities notes lower profitability in domestic EV 3W business due to expiration of PM e-drive incentives",
-      "date": "unknown",
-      "source": {
-        "name": "Livemint",
-        "url": "https://www.livemint.com//market/stock-market-news/bajaj-auto-q4-results-2026-live-bajaj-auto-share-price-bajaj-auto-q4-dividend-bajaj-auto-buyback-earnings-6-may-2026-11778041542546.html"
+        "name": "Kalkine India",
+        "url": "https://www.kalkine.co.in/article/consumer/will-bajaj-autos-nsebajaj-auto-share-buyback-boost-investor-sentiment-further"
       }
     }
   ]

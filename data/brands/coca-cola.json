@@ -4,76 +4,57 @@
   "parent": "The Coca-Cola Company",
   "entity_type": "public_parent",
   "category": "F&B",
-  "description": "Coca-Cola is a global beverage brand produced and marketed by The Coca-Cola Company (NYSE: KO), with Indian bottling and distribution operations managed through Hindustan Coca-Cola Beverages Pvt Ltd.",
-  "last_refreshed": "2026-12-11T19:59:14.499Z",
+  "description": "Coca-Cola is a global non-alcoholic beverage brand owned and operated by parent entity The Coca-Cola Company.",
+  "last_refreshed": "2026-12-12T18:51:14.215Z",
   "stock": {
     "applicable": true,
-    "value": 95.7,
+    "value": 94.18,
     "currency": "USD",
     "ticker": "NYSE:KO",
-    "as_of": "2026-09-30",
-    "note": "Reflects parent company The Coca-Cola Company stock price.",
+    "as_of": "2026-12-12",
+    "note": "reflects parent company (The Coca-Cola Company), not this brand specifically",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 47940000000,
+    "value": 13400000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Coca-Cola Company Knowledge Graph / Tavily",
-      "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
-      "date": "2025"
+      "name": "Investing.com",
+      "url": "https://www.investing.com/equities/coca-cola-co",
+      "date": "2026-10-27"
     }
   },
   "operating_profit": {
-    "value": 13760000000,
+    "value": 4465000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Coca-Cola Company Knowledge Graph / Tavily",
-      "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
-      "date": "2025"
+      "name": "Invest From India",
+      "url": "https://www.indmoney.com/us-stocks/ko/coca-cola-co-share-price",
+      "date": "2026-12-12"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Operating Expenses (HCCB India FY25)",
-        "value": 71940000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Employee Expenses (HCCB India FY25)",
-        "value": 94950000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Marketing Expenses (HCCB India FY25)",
-        "value": 58860000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Information Technology Expenses (HCCB India FY25)",
-        "value": 33890000000,
+        "label": "Interest Expense",
+        "value": 354000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 58860000000,
-    "value_high": 58860000000,
-    "currency": "INR",
-    "period": "FY2025",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed under Marketing Expenses in the FY 2024-25 financial statement summary for Hindustan Coca-Cola Beverages Private Limited (HCCB).",
-    "source": {
-      "name": "Tracxn - HINDUSTAN COCA-COLA BEVERAGES PRIVATE LIMITED",
-      "url": "https://www.tracxn.com/d/legal-entities/india/hindustan-coca-cola-beverages-private-limited/__CldKwO9YQ0Zi6wYqnA0w5F_axW6DWnirJ7V6qnktX1s",
-      "date": "2025"
-    }
+    "value_low": 1072000000,
+    "value_high": 1340000000,
+    "currency": "USD",
+    "period": "Q3 2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying a standard F&B industry advertising and promotion benchmark ratio of 8% to 10% against reported Q3 2026 revenue of $13.4 billion USD.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -96,6 +77,10 @@
       {
         "date": "2026-11-30",
         "value": 97.4
+      },
+      {
+        "date": "2026-12-12",
+        "value": 94.18
       }
     ],
     "revenue": [
@@ -149,7 +134,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 12.47
+        "value": 12470000000
       },
       {
         "period": "Q2 2024",
@@ -161,7 +146,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 13.38
+        "value": 13380000000
       },
       {
         "period": "Q3 2024",
@@ -173,7 +158,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 13.38
+        "value": 13400000000
       },
       {
         "period": "Q4 2024",
@@ -187,27 +172,19 @@
   },
   "business_updates": [
     {
-      "headline": "Coca-Cola Reports Strong Q3 2026 Results with 7.4% Revenue Increase and Higher EPS Guidance",
-      "date": "2026-11-22",
+      "headline": "Coca-Cola Q3 2026 earnings exceed expectations with $13.4B revenue and $0.91 EPS",
+      "date": "2026-10-27",
       "source": {
-        "name": "INDMoney",
-        "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko"
+        "name": "Investing.com",
+        "url": "https://www.investing.com/equities/coca-cola-co"
       }
     },
     {
-      "headline": "Hindustan Coca-Cola Holdings Files DRHP for Domestic IPO with 15% Stake Sale",
-      "date": "2026-11-11",
+      "headline": "The Coca-Cola Company plans 2027 India IPO for bottling arm Hindustan Coca-Cola Holdings",
+      "date": "2026-06-01",
       "source": {
-        "name": "Univest",
-        "url": "https://univest.in/blogs/coca-cola-india-ipo-hcch-drhp-offer-for-sale-15-percent-stake-hindustan-coca-cola-beverages-11-november-2026"
-      }
-    },
-    {
-      "headline": "Jubilant Bhartia Group Acquires 40% Stake in Hindustan Coca-Cola Holdings",
-      "date": "2025-07-01",
-      "source": {
-        "name": "Baiduwiki",
-        "url": "https://baike.baidu.com/en/item/Hindustan%20Coca-Cola%20Beverages%20Pvt.%20Ltd./3426661"
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com/pr/20535869-the-coca-cola-company-exploring-potential-public-listing-in-india-for-hindustan-coca-cola"
       }
     }
   ]

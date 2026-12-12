@@ -4,40 +4,39 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is an over-the-top video streaming service owned and operated by Amazon.",
-  "last_refreshed": "2026-12-09T17:18:54.987Z",
+  "description": "Prime Video is an over-the-top streaming and video-on-demand platform owned and operated by public tech company Amazon.",
+  "last_refreshed": "2026-12-12T18:48:11.896Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Amazon (NASDAQ: AMZN), not Prime Video specifically.",
+    "note": "Reflects parent company Amazon (NASDAQ: AMZN); Prime Video does not have a standalone ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": null,
+    "value": 14000000000,
     "currency": "USD",
-    "period": "FY2026",
-    "confidence": "not_found",
-    "source": null
+    "period": "FY2024",
+    "confidence": "press_estimate",
+    "source": {
+      "name": "Sig.ai",
+      "url": "https://geo.sig.ai/brands/amazon-prime-video",
+      "date": "2026-01-01"
+    }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Video and music content expense (Q3 2026)",
-        "value": 5900000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Video and music content expense (First 9 Months 2026)",
+        "label": "Video and music expense (First 9 months 2026)",
         "value": 18800000000,
         "confidence": "disclosed"
       }
@@ -45,16 +44,16 @@
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 2000000000,
-    "value_high": 4500000000,
+    "value_low": 1400000000,
+    "value_high": 3000000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled by taking Prime Video's reported annual revenue run rate of tens of billions of dollars ($20B-$30B) and applying a standard OTT industry marketing-to-revenue ratio of 10% to 15%.",
+    "derivation": "Modeled as 10-15% of Prime Video's estimated annual revenue run rate of $14 billion to $20 billion, in line with standard streaming platform marketing intensity benchmarks.",
     "source": {
       "name": "Variety",
       "url": "https://variety.com/2026/tv/news/prime-video-profitable-content-spending-q3-amazon-ceo-1236935186",
-      "date": "2026-10-30"
+      "date": "2026-10-29"
     }
   },
   "trend_history": {
@@ -145,27 +144,19 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon CEO Andy Jassy confirms Prime Video is profitable in its own right with a revenue run rate in tens of billions",
-      "date": "2026-10-30",
+      "headline": "Prime Video reaches 315 million global viewers as Amazon advertising hits $21.3 billion in Q4",
+      "date": "2026-02-06",
+      "source": {
+        "name": "PPC Land",
+        "url": "https://ppc.land/amazons-ad-revenue-hits-21-3b-as-prime-video-reaches-315m-viewers"
+      }
+    },
+    {
+      "headline": "Amazon CEO Andy Jassy states Prime Video is profitable in its own right with a run rate in the tens of billions",
+      "date": "2026-10-29",
       "source": {
         "name": "Variety",
         "url": "https://variety.com/2026/tv/news/prime-video-profitable-content-spending-q3-amazon-ceo-1236935186"
-      }
-    },
-    {
-      "headline": "Prime Video ad tier reaches over 315 million monthly active users worldwide",
-      "date": "2026-10-30",
-      "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/analysis/amazon-says-prime-video-revenue-is-running-at-tens-of-billions-200690565"
-      }
-    },
-    {
-      "headline": "UBS projects Prime Video advertising venture to boost revenue by over $6 billion",
-      "date": "2023-09-01",
-      "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/news/stock-market-news/amazons-prime-video-ad-venture-to-boost-revenue-by-over-6-billion--ubs-93CH-3189606"
       }
     }
   ]

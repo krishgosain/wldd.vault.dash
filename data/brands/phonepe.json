@@ -1,29 +1,29 @@
 {
   "name": "PhonePe",
   "slug": "phonepe",
-  "parent": "Walmart",
+  "parent": "PhonePe Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "PhonePe is an Indian digital payments and financial technology platform that is majority-owned by American retail giant Walmart.",
-  "last_refreshed": "2026-12-11T20:00:49.784Z",
+  "description": "PhonePe is an Indian digital payments and financial technology platform majority-owned by Walmart.",
+  "last_refreshed": "2026-12-12T18:52:18.330Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "PhonePe is currently an unlisted private entity controlled by Walmart, targeting an IPO in early 2027.",
+    "note": "PhonePe is a private entity majority-owned by Walmart and is not separately listed on stock exchanges.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 79205000000,
+    "value": 79200000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Indian Startup News",
-      "url": "https://indianstartupnews.com/news/phonepe-turns-profitable-for-the-first-time-in-its-history-ahead-of-ipo-12879833",
-      "date": "2026-09-06"
+      "name": "BW Marketing World",
+      "url": "https://www.bwmarketingworld.com/article/phonepe-revenue-jumps-11-in-fy26-net-loss-widens-to-rs-2-792-616705-616964",
+      "date": "2026-04-01"
     }
   },
   "operating_profit": {
@@ -34,23 +34,23 @@
     "source": {
       "name": "BW Marketing World",
       "url": "https://www.bwmarketingworld.com/article/phonepe-revenue-jumps-11-in-fy26-net-loss-widens-to-rs-2-792-616705-616964",
-      "date": "2026-09-06"
+      "date": "2026-04-01"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Employee stock option costs",
+        "label": "Employee Stock Option Costs",
         "value": 23905000000,
         "confidence": "disclosed"
       },
       {
-        "label": "Goodwill impairment on Indus Appstore",
-        "value": 6847000000,
+        "label": "Goodwill Impairment (Indus Appstore)",
+        "value": 684700000,
         "confidence": "disclosed"
       },
       {
-        "label": "Loss from discontinued Pincode commerce business",
+        "label": "Loss from Discontinued Pincode Business",
         "value": 3647000000,
         "confidence": "disclosed"
       }
@@ -63,8 +63,12 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Calculated by applying a standard consumer fintech marketing-to-revenue benchmark ratio of 15% to 25% to PhonePe's disclosed FY26 consolidated revenue of ₹7,920 crore.",
-    "source": null
+    "derivation": "Modeled using a fintech industry benchmark of 15% to 25% marketing-to-revenue ratio applied to PhonePe's reported FY26 revenue of ₹7,920 crore.",
+    "source": {
+      "name": "CorpDigest",
+      "url": "https://corpdigest.com/company/phonepe",
+      "date": "2026-04-01"
+    }
   },
   "trend_history": {
     "stock": [],
@@ -99,11 +103,11 @@
       },
       {
         "period": "FY2025",
-        "value": 71150000000
+        "value": 71050000000
       },
       {
         "period": "FY2026",
-        "value": 79205000000
+        "value": 79200000000
       },
       {
         "period": "H1 FY2026",
@@ -117,19 +121,19 @@
   },
   "business_updates": [
     {
-      "headline": "PhonePe turns profitable for the first time with PAT of ₹201 crore in H1 FY27",
-      "date": "2026-09-30",
+      "headline": "PhonePe achieves first consolidated net profit of ₹201.2 crore in H1 FY27 ahead of planned IPO",
+      "date": "2026-10-01",
       "source": {
-        "name": "The Hindu",
-        "url": "https://www.thehindu.com/business/Industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece"
+        "name": "Indian Startup News",
+        "url": "https://indianstartupnews.com/news/phonepe-turns-profitable-for-the-first-time-in-its-history-ahead-of-ipo-12879833"
       }
     },
     {
-      "headline": "PhonePe revives IPO plans targeting $12-15 billion valuation",
-      "date": "2026-09-06",
+      "headline": "PhonePe reports 11% revenue jump in FY26 to ₹7,920 crore while net loss widens to ₹2,792 crore",
+      "date": "2026-04-01",
       "source": {
-        "name": "News18",
-        "url": "https://www.news18.com/business/ipo/phonepe-turns-profitable-for-first-time-posts-rs-201-crore-h1-fy27-profit-ahead-of-ipo-10458850.html"
+        "name": "BW Marketing World",
+        "url": "https://www.bwmarketingworld.com/article/phonepe-revenue-jumps-11-in-fy26-net-loss-widens-to-rs-2-792-616705-616964"
       }
     }
   ]

@@ -4,37 +4,37 @@
   "parent": "JioStar",
   "entity_type": "india_private_registered",
   "category": "OTT",
-  "description": "JioHotstar is an Indian video streaming and OTT service operated by JioStar, a joint venture between Reliance Industries, The Walt Disney Company, and Bodhi Tree Systems.",
-  "last_refreshed": "2026-12-09T17:16:48.332Z",
+  "description": "JioHotstar is India's largest OTT streaming platform, operated by JioStar—a joint venture between Reliance Industries and The Walt Disney Company.",
+  "last_refreshed": "2026-12-12T18:46:59.342Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Not listed directly; parent venture JioStar is consolidated under Reliance Industries (RELIANCE.NS) with Disney (DIS) using equity accounting.",
+    "note": "Private joint venture entity; parent equity is consolidated under Reliance Industries (RELIANCE.NS) and Disney (DIS).",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 310480000000,
     "currency": "INR",
-    "period": "FY26",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms",
-      "date": ""
+      "name": "StartupTalky",
+      "url": "https://startuptalky.com/news/jiohotstar-fy26-revenue-31048-crore-maus-ipl-growth",
+      "date": "2026-06-01"
     }
   },
   "operating_profit": {
     "value": 48850000000,
     "currency": "INR",
-    "period": "FY26",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/printarticle/131296128.cms",
-      "date": ""
+      "name": "StartupTalky",
+      "url": "https://startuptalky.com/news/jiohotstar-fy26-revenue-31048-crore-maus-ipl-growth",
+      "date": "2026-06-01"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 31050000000,
-    "value_high": 46570000000,
+    "value_low": 31048000000,
+    "value_high": 46572000000,
     "currency": "INR",
-    "period": "FY26",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled based on a typical OTT/media industry marketing intensity of 10%–15% applied to JioStar's full-year FY26 operating revenue of ₹31,048 crore.",
+    "derivation": "Modeled at 10% to 15% of reported FY26 operating revenue (₹31,048 crore), reflecting category-typical marketing-to-revenue ratios for large Indian streaming platforms during major sports properties like the IPL.",
     "source": null
   },
   "trend_history": {
@@ -59,7 +59,7 @@
       },
       {
         "period": "FY2025",
-        "value": 100060000000
+        "value": 210440000000
       },
       {
         "period": "FY2026",
@@ -93,19 +93,27 @@
   },
   "business_updates": [
     {
-      "headline": "JioHotstar crosses 100 million paid subscribers within five weeks of launch",
-      "date": "2025-04-25",
+      "headline": "JioHotstar crosses ₹31,000 crore revenue in FY26 driven by IPL viewership and 500M MAUs",
+      "date": "2026-06-01",
       "source": {
-        "name": "Business Standard",
-        "url": "https://www.business-standard.com/companies/news/jiostar-revenue-hits-rs-10-006-cr-jiohotstar-crosses-100-mn-paid-user-125042501547_1.html"
+        "name": "StartupTalky",
+        "url": "https://startuptalky.com/news/jiohotstar-fy26-revenue-31048-crore-maus-ipl-growth"
       }
     },
     {
-      "headline": "JioHotstar reaches 500 million digital monthly active users with peak streaming concurrency of 72.5 million",
+      "headline": "JioHotstar app officially launched combining JioCinema and Disney+ Hotstar content libraries",
+      "date": "2025-02-14",
+      "source": {
+        "name": "Business Outreach",
+        "url": "https://www.businessoutreach.in/jiohotstar-business-model"
+      }
+    },
+    {
+      "headline": "JioHotstar records global live streaming peak concurrency record of 72.5 million viewers during T20 World Cup final",
       "date": "2026-03-31",
       "source": {
-        "name": "Indian Startup News on Facebook",
-        "url": "https://www.facebook.com/indianstartupnews/posts/jiohotstar-the-streaming-platform-under-reliance-industries-media-arm-jiostar-re/1591396372619922"
+        "name": "Course Hero",
+        "url": "https://www.coursehero.com/file/255990988/Reliance-Disney-JioStar-Sections-F-G-Hdocx"
       }
     }
   ]
