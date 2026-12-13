@@ -4,36 +4,36 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "OTT",
-  "description": "Netflix, Inc. is a public standalone over-the-top (OTT) subscription streaming service and media production company.",
-  "last_refreshed": "2026-12-11T20:05:19.117Z",
+  "description": "Netflix is a global subscription video-on-demand streaming service and entertainment company.",
+  "last_refreshed": "2026-12-13T18:23:40.743Z",
   "stock": {
     "applicable": true,
-    "value": 65.69,
+    "value": null,
     "currency": "USD",
     "ticker": "NFLX",
     "as_of": null,
-    "note": "Reflects standalone stock price for Netflix, Inc. (NASDAQ: NFLX)",
+    "note": "Exact stock price not stated in context, but reported trading 35% off its peak.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 12874000000,
+    "value": 12870000000,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "StockTitan",
+      "name": "Stock Titan",
       "url": "https://www.stocktitan.net/news/NFLX/netflix-q3-2026-earnings-revenue-12-billion-35pct-margin.html",
       "date": ""
     }
   },
   "operating_profit": {
-    "value": 4460000000,
+    "value": 4500000000,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TradingNEWS",
-      "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin",
+      "name": "TradingView News",
+      "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock",
       "date": ""
     }
   },
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 4088000000,
-    "value_high": 5110000000,
+    "value_low": 4000000000,
+    "value_high": 5100000000,
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying an industry-benchmark marketing-to-revenue ratio of 8% to 10% for global OTT streaming platforms against Netflix's FY2026 projected revenue of $51.1 billion.",
+    "derivation": "Modeled using an estimated category-typical marketing-to-revenue ratio of 8% to 10% applied to full-year 2026 expected revenue of $51.1 billion.",
     "source": null
   },
   "trend_history": {
@@ -144,7 +144,7 @@
       },
       {
         "period": "FY2025",
-        "value": 45180000000
+        "value": 45200000000
       },
       {
         "period": "FY2026 Forecast",
@@ -160,7 +160,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 12170000000
+        "value": 12250000000
       },
       {
         "period": "Q1 FY2026",
@@ -184,7 +184,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 12874000000
+        "value": 12870000000
       },
       {
         "period": "Q3 FY2025",
@@ -218,27 +218,27 @@
   },
   "business_updates": [
     {
-      "headline": "Netflix lowers 2026 advertising revenue forecast by $300M to $2.7B due to ad-product rollout delays",
+      "headline": "Netflix Lowers 2026 Ad Revenue Forecast to $2.7 Billion",
       "date": "2026",
       "source": {
-        "name": "TradingNEWS",
-        "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin"
+        "name": "TradingView News",
+        "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock"
       }
     },
     {
-      "headline": "Netflix receives $2.8 billion breakup fee following terminated acquisition bid for Warner Bros. Discovery",
+      "headline": "Netflix Repurchased Record $4.8 Billion of Own Stock in Q3 2026",
       "date": "2026",
       "source": {
-        "name": "PreMarket Daily",
-        "url": "https://premarketdaily.com/2026/04/16/netflix-nflx-q1-2026-earnings-preview-12-17b-revenue-eps-0-76-0-79-and-the-2-8b-wbd-fee-that-changes-everything-reporting-tonight-at-445-pm-et"
+        "name": "TIKR.com",
+        "url": "https://www.tikr.com/blog/netflix-spent-a-record-4-8-billion-on-its-own-stock-its-ad-forecast-just-shrank-by-300-million"
       }
     },
     {
-      "headline": "Netflix expands Q3 operating margin to 34.6% as operating profit rises 37% YoY to $4.46 billion",
+      "headline": "Netflix Q3 2026 Revenue Rises 12% YoY to $12.87B with 34.6% Operating Margin",
       "date": "2026",
       "source": {
-        "name": "EveryTicker",
-        "url": "https://everyticker.com/quote/NFLX/news/netflix-reports-q3-2026-earnings-revenue-12874-b-eps-087-operating-margin-346"
+        "name": "Stock Titan",
+        "url": "https://www.stocktitan.net/news/NFLX/netflix-q3-2026-earnings-revenue-12-billion-35pct-margin.html"
       }
     }
   ]

@@ -5,146 +5,6 @@
       "brand": "ChatGPT",
       "tavily_credits": 1,
       "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:11:30.144Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Tata Motors",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:11:47.936Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Philips India",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:12:08.751Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Spotify",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:12:23.911Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Netflix",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:12:34.579Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Tinder",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:12:54.204Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "District",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:13:06.392Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Audible",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:13:20.180Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "JioHotstar",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:13:40.103Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Amazon Shopping",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:13:54.854Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Amazon Now",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:14:13.186Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Prime Video",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:14:22.348Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "BGMI",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:14:41.308Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Paper Boat",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:14:57.770Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Bajaj EV",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:15:18.930Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Agilitas",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:15:35.711Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Wispr Flow",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:15:47.851Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Rapido",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:16:01.494Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "TCS",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:16:21.356Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Coca-Cola",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-14T09:16:41.069Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "ChatGPT",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
       "timestamp": "2026-09-15T11:44:34.120Z"
     },
     {
@@ -3030,6 +2890,118 @@
       "tavily_credits": 1,
       "gemini_requests": 1,
       "timestamp": "2026-12-12T18:53:43.002Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Meesho",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:15:35.564Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Ola Electric",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:18:04.827Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Uber",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:19:32.875Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Duolingo",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:20:14.981Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Instagram",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:20:56.419Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "ChatGPT",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:21:24.360Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Tata Motors",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:22:08.066Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Philips India",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:22:40.593Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Spotify",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:23:03.145Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Netflix",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:23:40.743Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Tinder",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:24:06.506Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "District",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:24:43.140Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Audible",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:25:21.307Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "JioHotstar",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:26:03.820Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Amazon Shopping",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:26:45.649Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Amazon Now",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-13T18:27:22.832Z"
     }
   ]
 }

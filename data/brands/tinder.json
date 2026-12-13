@@ -4,60 +4,50 @@
   "parent": "Match Group",
   "entity_type": "public_parent",
   "category": "Social / Dating",
-  "description": "Tinder is a social discovery and online dating application owned by public parent Match Group, Inc. (NASDAQ: MTCH).",
-  "last_refreshed": "2026-12-11T20:05:39.801Z",
+  "description": "Tinder is a social networking and online dating application owned by publicly traded parent company Match Group (NASDAQ: MTCH).",
+  "last_refreshed": "2026-12-13T18:24:06.506Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Match Group (MTCH), not Tinder specifically.",
+    "note": "Reflects parent company Match Group (NASDAQ: MTCH); Tinder does not trade as a standalone public entity.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 1920000000,
+    "value": 463800000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q4 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "How Does Tinder Make Money? Tinder Business Model (2026)",
-      "url": "https://fourweekmba.com/how-does-tinder-make-money",
-      "date": "2026-02-26"
+      "name": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tinder-parent-match-groups-stock-rises-7-premarket-whats-making-traders-swipe-right/cZbSHprR4ZJ",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": 832600000,
+    "value": null,
     "currency": "USD",
-    "period": "FY2025",
-    "confidence": "disclosed",
-    "source": {
-      "name": "How Does Tinder Make Money? Tinder Business Model (2026)",
-      "url": "https://fourweekmba.com/how-does-tinder-make-money",
-      "date": "2026-02-26"
-    }
+    "period": "Q4 2026",
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "California class action settlement",
-        "value": 60500000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 192000000,
-    "value_high": 288000000,
+    "value_low": 92500000,
+    "value_high": 111000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying a standard category marketing spend benchmark of 10% to 15% of revenue for consumer dating apps against Tinder's disclosed FY2025 revenue of $1.92 billion.",
+    "derivation": "Modeled using Match Group's disclosed total Q3 2026 selling and marketing spend of $185.0 million, allocating 50% to 60% to Tinder based on its ~53% direct revenue contribution to Match Group's overall Q3 total revenue ($447M of $831M).",
     "source": {
-      "name": "How Does Tinder Make Money? Tinder Business Model (2026)",
-      "url": "https://fourweekmba.com/how-does-tinder-make-money",
-      "date": "2026-02-26"
+      "name": "Eastern Progress",
+      "url": "https://www.easternprogress.com/why-is-match-group-mtch-up-10-2-since-last-earnings-report/article_54b600fe-eafb-560c-84c9-903ed3e7361b.html",
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -166,7 +156,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 480000000
+        "value": 447000000
       },
       {
         "period": "Q4 2023",
@@ -175,32 +165,36 @@
       {
         "period": "Q4 2025",
         "value": 463800000
+      },
+      {
+        "period": "Q4 2026",
+        "value": 463800000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Tinder Daily Active Users returned to year-over-year growth in September after more than three years",
-      "date": "2026-11-02",
-      "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/stocks/mtch"
-      }
-    },
-    {
-      "headline": "Match Group CEO Spencer Rascoff prioritizes Tinder repair plan addressing young user swiping fatigue",
-      "date": "2026-08-01",
-      "source": {
-        "name": "Ruslan Averin Journal",
-        "url": "https://averin.com/en/journal/ruslan-averin-match-group-mtch-q2-2026-tinder-turnaround"
-      }
-    },
-    {
-      "headline": "Tinder direct revenue rose 3% to $463.8 million in December quarter despite paying users declining 8% to 8.8 million",
-      "date": "2026-02-01",
+      "headline": "Tinder Direct Revenue reaches $463.8 million in Q4 2026 as paying users decline to 8.8 million",
+      "date": "2026",
       "source": {
         "name": "Stocktwits",
         "url": "https://stocktwits.com/news-articles/markets/equity/tinder-parent-match-groups-stock-rises-7-premarket-whats-making-traders-swipe-right/cZbSHprR4ZJ"
+      }
+    },
+    {
+      "headline": "Tinder launches first full global rebrand in nearly a decade to boost engagement",
+      "date": "2026",
+      "source": {
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/companies/mtch/feed"
+      }
+    },
+    {
+      "headline": "Tinder daily active users turn positive in September after over three years of continuous declines",
+      "date": "2026",
+      "source": {
+        "name": "Finsee on X",
+        "url": "https://x.com/Finsee_main/status/2117368006602793176"
       }
     }
   ]

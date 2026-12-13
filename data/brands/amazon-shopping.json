@@ -1,22 +1,22 @@
 {
   "name": "Amazon Shopping",
   "slug": "amazon-shopping",
-  "parent": "Amazon (Amazon Seller Services Pvt Ltd)",
+  "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the flagship online retail and third-party marketplace brand operated by parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-12-12T18:47:32.523Z",
+  "description": "Amazon Shopping is the flagship e-commerce and retail marketplace brand operated by publicly listed Amazon.com, Inc.",
+  "last_refreshed": "2026-12-13T18:26:45.649Z",
   "stock": {
     "applicable": false,
     "value": 252.29,
     "currency": "USD",
     "ticker": "AMZN",
     "as_of": "2026-11-24",
-    "note": "Reflects parent company Amazon.com, Inc. (AMZN), not the Amazon Shopping brand specifically.",
+    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping as a distinct listing.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 201900000000,
+    "value": 68500000000,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
@@ -32,28 +32,22 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Gotrade",
-      "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast",
+      "name": "Admiral Markets",
+      "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest",
       "date": "2026-10-29"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Capital expenditure",
-        "value": 77300000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 8076000000,
-    "value_high": 14133000000,
+    "value_low": 3425000000,
+    "value_high": 4795000000,
     "currency": "USD",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an industry-typical e-commerce marketing-to-revenue ratio of 4% to 7% applied to Amazon's Q3 2026 net sales of $201.9 billion.",
+    "derivation": "Estimated by applying a standard e-commerce marketing-to-sales ratio of 5% to 7% against Amazon's reported Q3 2026 online store sales of $68.5 billion.",
     "source": null
   },
   "trend_history": {
@@ -85,6 +79,10 @@
       {
         "date": "2026-11-05",
         "value": 260.21
+      },
+      {
+        "date": "2026-11-06",
+        "value": 259.3
       },
       {
         "date": "2026-11-11",
@@ -142,7 +140,7 @@
       },
       {
         "period": "FY2023",
-        "value": 574785000000
+        "value": 574800000000
       },
       {
         "period": "FY2024",
@@ -150,11 +148,11 @@
       },
       {
         "period": "FY2025",
-        "value": 716920000000
+        "value": 716900000000
       },
       {
         "period": "Q1 2026",
-        "value": 181520000000
+        "value": 181500000000
       },
       {
         "period": "Q1 FY2026",
@@ -180,19 +178,19 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon reports Q3 2026 net sales rise 12% to $201.9 billion with operating income reaching record $28.1 billion",
+      "headline": "Amazon Reports Q3 2026 Net Sales of $201.9 Billion and Record 13.9% Operating Margin",
+      "date": "2026-10-29",
+      "source": {
+        "name": "Admiral Markets",
+        "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest"
+      }
+    },
+    {
+      "headline": "Amazon Online Stores Net $68.5 Billion and Third-Party Seller Services Reach $46.5 Billion in Q3 2026",
       "date": "2026-10-29",
       "source": {
         "name": "Gotrade",
         "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast"
-      }
-    },
-    {
-      "headline": "AWS generates over half of group operating profit while advertising services reaches $19.6 billion in Q3 2026",
-      "date": "2026-10-29",
-      "source": {
-        "name": "Syfe Magazine",
-        "url": "https://www.syfe.com/magazine/amazon-stock-and-market-cap"
       }
     }
   ]

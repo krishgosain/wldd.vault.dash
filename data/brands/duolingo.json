@@ -4,56 +4,50 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "EdTech",
-  "description": "Duolingo, Inc. is a standalone public EdTech company that provides a gamified digital language-learning platform and educational assessments.",
-  "last_refreshed": "2026-12-11T20:03:38.642Z",
+  "description": "Duolingo, Inc. is a public educational technology company providing digital language learning, literacy, math tools, and AI-driven English assessment services.",
+  "last_refreshed": "2026-12-13T18:20:14.980Z",
   "stock": {
     "applicable": true,
-    "value": 155.09,
+    "value": 166.38,
     "currency": "USD",
-    "ticker": "DUOL",
+    "ticker": "NASDAQ:DUOL",
     "as_of": "2026-12-11",
-    "note": "Traded on NASDAQ under ticker DUOL",
+    "note": "Reflects standalone share price of Duolingo, Inc. on NASDAQ.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 298450000,
+    "value": 309.01,
     "currency": "USD",
-    "period": "Q2 2026",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Duolingo",
-      "url": "https://tavily.com/knowledge/company/MtWu3VAOtbgT",
-      "date": "2026-08-05"
+      "name": "Longbridge",
+      "url": "https://longbridge.com/en/quote/DUOL.US",
+      "date": "2026-12-11"
     }
   },
   "operating_profit": {
-    "value": 33950000,
+    "value": 24.1,
     "currency": "USD",
-    "period": "Q2 2026",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Duolingo",
-      "url": "https://tavily.com/knowledge/company/MtWu3VAOtbgT",
-      "date": "2026-08-05"
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/us-stocks/duolingo-inc-share-price-duol",
+      "date": "2026-12-11"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of Revenue",
-        "value": 81710000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 44767500,
-    "value_high": 59690000,
+    "value_low": 236,
+    "value_high": 354,
     "currency": "USD",
-    "period": "Q2 2026",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Calculated based on Q2 2026 revenue of $298.45 million using an estimated B2C EdTech marketing spend ratio of 15% to 20% of total revenue.",
+    "derivation": "Modeled using a standard EdTech/consumer SaaS marketing budget benchmark of 20% to 30% of revenue applied to Duolingo's trailing twelve month revenue of $1.18 billion ($1,180 million), supported by reports of expanding advertising spend.",
     "source": null
   },
   "trend_history": {
@@ -136,7 +130,7 @@
       },
       {
         "date": "2026-12-11",
-        "value": 155.09
+        "value": 166.38
       }
     ],
     "revenue": [
@@ -178,7 +172,7 @@
       },
       {
         "period": "Q1 2026",
-        "value": 291970000
+        "value": 291.97
       },
       {
         "period": "Q2 2025",
@@ -186,7 +180,7 @@
       },
       {
         "period": "Q2 2026",
-        "value": 298450000
+        "value": 298.45
       },
       {
         "period": "Q3 2025",
@@ -194,7 +188,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 309000000
+        "value": 309.01
       },
       {
         "period": "Q4 2025",
@@ -204,19 +198,19 @@
   },
   "business_updates": [
     {
-      "headline": "Duolingo Posts Better-Than-Expected Sales In Q2 CY2026 But Stock Drops 12%",
-      "date": "2026-08-05",
+      "headline": "Duolingo Q3 2026 revenue grows 13.73% year-over-year to $309 million",
+      "date": "2026-12-11",
       "source": {
-        "name": "The Globe and Mail",
-        "url": "https://www.theglobeandmail.com/investing/markets/stocks/DUOL/pressreleases/3675520/duolingo-nasdaqduol-posts-better-than-expected-sales-in-q2-cy2026-but-stock-drops-12"
+        "name": "Longbridge",
+        "url": "https://longbridge.com/en/quote/DUOL.US"
       }
     },
     {
-      "headline": "Securities class action filed concerning company's statements on daily active users and monetization",
-      "date": "2026-10-01",
+      "headline": "Duolingo reports Q2 2026 revenue of $298.45 million with 58.7 million DAUs and 12.7 million paid subscribers",
+      "date": "2026-08-01",
       "source": {
-        "name": "Walnut AI Investing App",
-        "url": "https://walnutinvest.com/stocks/duol"
+        "name": "Flash",
+        "url": "https://flash.stocksentinel.ai/stock/DUOL"
       }
     }
   ]

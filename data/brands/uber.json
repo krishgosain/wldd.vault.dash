@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a public standalone technology platform providing ride-hailing, food delivery, and logistics services globally.",
-  "last_refreshed": "2026-12-11T20:03:18.700Z",
+  "description": "Uber Technologies, Inc. is a public standalone mobility and delivery platform providing ride-hailing, food delivery, and logistics services globally.",
+  "last_refreshed": "2026-12-13T18:19:32.874Z",
   "stock": {
     "applicable": true,
-    "value": 62.38,
+    "value": 60.37,
     "currency": "USD",
     "ticker": "UBER",
-    "as_of": "2026-12-08",
-    "note": "Closed at $62.38 on December 8, 2026 on the NYSE.",
+    "as_of": "2026-12-11",
+    "note": "Closing price on NYSE",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -22,52 +22,36 @@
     "confidence": "disclosed",
     "source": {
       "name": "StockStory",
-      "url": "https://stockstory.org/us/stocks/nyse/uber/news/earnings/uber-nyseuber-posts-q3-2026-sales-in-line-with-estimates",
-      "date": "2026"
+      "url": "https://stockstory.org/us/stocks/nyse/uber?partner=finviz",
+      "date": "2026-11-01"
     }
   },
   "operating_profit": {
-    "value": 7030000000,
+    "value": 1447460000,
     "currency": "USD",
-    "period": "TTM Q3 2026",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-now-touts-10-billion-122838174.html",
-      "date": "2026"
+      "name": "Trefis",
+      "url": "https://www.trefis.com/stock/uber/articles/625156/is-uber-stock-worth-more-than-its-competitors-after-its-fall/2026-11-16",
+      "date": "2026-11-16"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of Revenue",
-        "value": 8700000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "SG&A",
-        "value": 2100000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "R&D",
-        "value": 900000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1050000000,
-    "value_high": 1470000000,
+    "value_low": 4520000000,
+    "value_high": 6780000000,
     "currency": "USD",
-    "period": "Q2 2026",
+    "period": "TTM 2026",
     "tier": "3_modeled",
-    "derivation": "Calculated based on disclosed SG&A expenses of $2.1 billion (14.5% of Q2 2026 revenue), assuming sales and advertising costs represent approximately 50% to 70% of total SG&A expenditure.",
+    "derivation": "Estimated by applying a benchmark 8% to 12% sales and marketing spend ratio to Uber's reported trailing twelve-month revenue of $56.5 billion.",
     "source": {
-      "name": "ValueSense",
-      "url": "https://blog.valuesense.io/uber-technologies-uber-how-it-makes-money",
-      "date": "2026"
+      "name": "Walnut AI Investing App",
+      "url": "https://walnutinvest.com/stocks/uber",
+      "date": "2026-11-20"
     }
   },
   "trend_history": {
@@ -119,6 +103,10 @@
       {
         "date": "2026-12-08",
         "value": 62.38
+      },
+      {
+        "date": "2026-12-11",
+        "value": 60.37
       }
     ],
     "revenue": [
@@ -194,27 +182,19 @@
   },
   "business_updates": [
     {
-      "headline": "Uber monthly active platform consumers reach record 215 million in Q3 2026",
+      "headline": "Uber reports Q3 2026 gross bookings up 20% to $59.8 billion with record 215 million monthly active users",
       "date": "2026-11-20",
       "source": {
-        "name": "Investing.com PH",
-        "url": "https://m.ph.investing.com/equities/uber-technologies-inc"
-      }
-    },
-    {
-      "headline": "Gross bookings surge 20% to $59.8 billion led by Mobility and Delivery expansion",
-      "date": "2026-11-20",
-      "source": {
-        "name": "Walnut AI Investing",
+        "name": "Walnut AI Investing App",
         "url": "https://walnutinvest.com/stocks/uber"
       }
     },
     {
-      "headline": "Trailing 12-month operating income climbs to $7.03 billion",
-      "date": "2026-11-20",
+      "headline": "Uber shifts incentive dollars from riders to drivers to preserve driver supply",
+      "date": "2026-11-16",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-now-touts-10-billion-122838174.html"
+        "name": "Trefis",
+        "url": "https://www.trefis.com/stock/uber/articles/625156/is-uber-stock-worth-more-than-its-competitors-after-its-fall/2026-11-16"
       }
     }
   ]

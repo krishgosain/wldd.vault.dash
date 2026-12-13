@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a Luxembourg-based global audio streaming provider offering premium subscriptions and ad-supported digital music and podcast streaming services.",
-  "last_refreshed": "2026-12-11T20:05:01.606Z",
+  "description": "Spotify Technology S.A. is a standalone public audio streaming provider offering music, podcasts, and audiobooks worldwide.",
+  "last_refreshed": "2026-12-13T18:23:03.144Z",
   "stock": {
     "applicable": true,
-    "value": 609.12,
+    "value": 616.46,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": "2026-11-11",
-    "note": "Closing share price on NYSE",
+    "as_of": "2026-11-25",
+    "note": "Reflects Spotify Technology S.A. share price on NYSE.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 200000000,
-    "value_high": 250000000,
+    "value_low": 1881000000,
+    "value_high": 2257000000,
     "currency": "EUR",
-    "period": "FY2026",
+    "period": "TTM 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using management commentary stating that incremental marketing and AI investments added approximately €200 million to full-year 2026 operating expenses.",
+    "derivation": "Modeled by applying a standard digital consumer subscription platform marketing-to-revenue benchmark of 10% to 12% against Spotify's reported trailing twelve-month revenue of €18.81 billion.",
     "source": {
       "name": "INDmoney",
       "url": "https://www.indmoney.com/blog/us-stocks/spotify-wrapped-spot-stock-analysis",
@@ -242,7 +242,7 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify Reports Q3 2026 Revenue of €4.969 Billion and Operating Profit of €672 Million",
+      "headline": "Spotify Reports Q3 2026 Revenue of €4.969 Billion and Operating Income of €672 Million",
       "date": "2026-10-22",
       "source": {
         "name": "AKKA",
@@ -250,11 +250,11 @@
       }
     },
     {
-      "headline": "Spotify Announces Partner Program Expansion to Over 35 Additional Markets",
-      "date": "2026-09-17",
+      "headline": "Spotify Reaches Milestone of 300 Million Paying Premium Subscribers",
+      "date": "2026-07-01",
       "source": {
-        "name": "SPOT Spotify: Subscription Growth and the Next Audio Opportunity",
-        "url": "https://www.youtube.com/watch?v=vJ07RCDqyds"
+        "name": "Charged Alpha / YouTube",
+        "url": "https://www.youtube.com/watch?v=sJzUsGn5k9M"
       }
     }
   ]

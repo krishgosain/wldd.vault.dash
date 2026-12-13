@@ -4,15 +4,15 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is an unlisted Indian subsidiary of Koninklijke Philips N.V., providing healthcare devices, diagnostic imaging, patient monitoring, and personal health technology.",
-  "last_refreshed": "2026-12-11T20:04:44.332Z",
+  "description": "Philips India Limited is the Indian subsidiary of Dutch health technology and consumer electronics group Koninklijke Philips N.V.",
+  "last_refreshed": "2026-12-13T18:22:40.592Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Delisted from Indian stock exchanges in 2004; 96% owned by parent Koninklijke Philips N.V. (AMS: PHIA). Trades solely in unlisted/OTC markets.",
+    "note": "Philips India is an unlisted private entity in India; parent company Koninklijke Philips N.V. is publicly traded on Euronext Amsterdam under ticker PHIA.AS.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Philips India Annual Reports | Balance Sheet | Financials | Revenue",
-      "url": "https://wwipl.com/unlisted-shares/philips-india-unlisted-share-price/financial",
-      "date": "2026-03-31"
+      "name": "ET BrandEquity",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands",
+      "date": ""
     }
   },
   "operating_profit": {
@@ -32,13 +32,18 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Philips India Annual Reports | Balance Sheet | Financials | Revenue",
+      "name": "WWIPL",
       "url": "https://wwipl.com/unlisted-shares/philips-india-unlisted-share-price/financial",
-      "date": "2026-03-31"
+      "date": ""
     }
   },
   "expenses": {
     "breakdown": [
+      {
+        "label": "Total Expenses",
+        "value": 6790.6,
+        "confidence": "disclosed"
+      },
       {
         "label": "Operating Expenses",
         "value": 3743.7,
@@ -50,12 +55,12 @@
         "confidence": "disclosed"
       },
       {
-        "label": "Expenses from other activities",
-        "value": 1160.3,
+        "label": "Advertising & Promotional Expenses",
+        "value": 179.7,
         "confidence": "disclosed"
       },
       {
-        "label": "Finance cost",
+        "label": "Finance Cost",
         "value": 39.8,
         "confidence": "disclosed"
       }
@@ -63,13 +68,17 @@
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 286.76,
-    "value_high": 430.15,
+    "value_low": 179.7,
+    "value_high": 179.7,
     "currency": "INR",
     "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Estimated at 4%–6% of Philips India's FY2026 operations revenue of ₹7,169.1 Cr, consistent with standard ad spend ratios for personal care and consumer technology brands in India.",
-    "source": null
+    "tier": "1_disclosed",
+    "derivation": "Philips India disclosed advertising and promotional expenses of Rs 179.7 crore in FY2026, representing a 22.5% increase year-on-year.",
+    "source": {
+      "name": "ET BrandEquity",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands",
+      "date": ""
+    }
   },
   "trend_history": {
     "stock": [
@@ -145,7 +154,7 @@
       },
       {
         "period": "FY2024",
-        "value": 5996.5
+        "value": 6000.4
       },
       {
         "period": "FY2024-25",
@@ -167,11 +176,11 @@
   },
   "business_updates": [
     {
-      "headline": "Koninklijke Philips reports strong Q3 results with 3% comparable sales growth and 8% order intake growth",
-      "date": "2026-11-03",
+      "headline": "Philips India FY26 revenue rises 9.7% to Rs 7,169 cr; advertising spend up 22.5%",
+      "date": "",
       "source": {
-        "name": "Koninklijke Philips Share Price Today (PHG)",
-        "url": "https://www.indmoney.com/us-stocks/koninklijke-philips-nv-share-price-phg"
+        "name": "ET BrandEquity",
+        "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands"
       }
     }
   ]

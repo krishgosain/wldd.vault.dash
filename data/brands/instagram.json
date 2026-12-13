@@ -4,24 +4,24 @@
   "parent": "Meta Platforms",
   "entity_type": "public_parent",
   "category": "Social",
-  "description": "Instagram is a global social media photo and video sharing service owned by parent company Meta Platforms, Inc.",
-  "last_refreshed": "2026-12-11T20:03:51.101Z",
+  "description": "Instagram is a social media and video-sharing platform owned by parent company Meta Platforms.",
+  "last_refreshed": "2026-12-13T18:20:56.418Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Instagram is a subsidiary brand inside Meta's Family of Apps and is not publicly traded; parent company Meta Platforms trades on NASDAQ under ticker META.",
+    "note": "Instagram is not separately traded; stock performance reflects parent company Meta Platforms (NASDAQ: META).",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 60000000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2025",
     "confidence": "press_estimate",
     "source": {
-      "name": "Revenue Memo",
+      "name": "RevenueMemo",
       "url": "https://www.revenuememo.com/p/who-owns-instagram",
       "date": "2026-01-01"
     }
@@ -29,7 +29,7 @@
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2025",
     "confidence": "not_found",
     "source": null
   },
@@ -41,14 +41,10 @@
     "value_low": 3000000000,
     "value_high": 6000000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "2025",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard tech/social platform sales and marketing ratio of 5% to 10% to Instagram's estimated annual global revenue of $60 billion.",
-    "source": {
-      "name": "Revenue Memo",
-      "url": "https://www.revenuememo.com/p/who-owns-instagram",
-      "date": "2026-01-01"
-    }
+    "derivation": "Modeled using external global ad revenue estimates of $60 billion for Instagram and applying a standard tech platform marketing-to-revenue benchmark ratio of 5% to 10%.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -178,24 +174,16 @@
   },
   "business_updates": [
     {
-      "headline": "Meta reports Q3 2026 revenue of $64.60 billion",
+      "headline": "Meta reports Q3 2026 revenue of $64.60 billion while operating income declined due to legal settlement expenses",
       "date": "2026-10-21",
       "source": {
-        "name": "Instagram / Stock Score",
-        "url": "https://www.instagram.com/p/DexQ4FVFK2x"
+        "name": "Medium",
+        "url": "https://medium.com@medium.com/@shashiastrodunia/meta-platforms-meta-stock-analysis-financial-performance-advertising-revenue-earnings-ai-0f157ed55b31"
       }
     },
     {
-      "headline": "Instagram advertising reach reported at 1.99 billion as Meta Q2 2026 ad revenue expands",
+      "headline": "Instagram advertising reach reaches 1.99 billion users as Meta reports Q2 2026 ad revenue of $59.36 billion",
       "date": "2026-07-29",
-      "source": {
-        "name": "SQ Magazine",
-        "url": "https://sqmagazine.co.uk/instagram-ads-statistics"
-      }
-    },
-    {
-      "headline": "Meta video generation tools reach $10 billion annual run-rate driven by Reels ad growth",
-      "date": "2026-01-30",
       "source": {
         "name": "SQ Magazine",
         "url": "https://sqmagazine.co.uk/instagram-ads-statistics"

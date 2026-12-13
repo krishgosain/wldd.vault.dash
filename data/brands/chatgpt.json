@@ -4,24 +4,24 @@
   "parent": "OpenAI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "ChatGPT is a generative artificial intelligence chatbot and platform developed by private AI research and deployment company OpenAI.",
-  "last_refreshed": "2026-12-11T20:04:09.417Z",
+  "description": "ChatGPT is an artificial intelligence chatbot and platform developed and owned by US-based AI research organization OpenAI.",
+  "last_refreshed": "2026-12-13T18:21:24.359Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "OpenAI is a privately held company and does not have a public stock ticker.",
+    "note": "OpenAI is a private entity and does not have a public stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 13070000000,
     "currency": "USD",
     "period": "FY2025",
-    "confidence": "press_estimate",
+    "confidence": "disclosed",
     "source": {
-      "name": "Financial Times via Luminix",
+      "name": "OpenAI financial fact-sheet June 2026",
       "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
       "date": "2026-06-01"
     }
@@ -30,9 +30,9 @@
     "value": -20920000000,
     "currency": "USD",
     "period": "FY2025",
-    "confidence": "press_estimate",
+    "confidence": "disclosed",
     "source": {
-      "name": "Financial Times via Luminix",
+      "name": "OpenAI financial fact-sheet June 2026",
       "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
       "date": "2026-06-01"
     }
@@ -40,7 +40,7 @@
   "expenses": {
     "breakdown": [
       {
-        "label": "Cost of Revenue",
+        "label": "Cost of revenue",
         "value": 7500000000,
         "confidence": "disclosed"
       },
@@ -60,7 +60,7 @@
         "confidence": "disclosed"
       }
     ],
-    "confidence": "press_estimate"
+    "confidence": "disclosed"
   },
   "marketing_spend": {
     "value_low": 5730000000,
@@ -68,9 +68,9 @@
     "currency": "USD",
     "period": "FY2025",
     "tier": "1_disclosed",
-    "derivation": "Disclosed as Sales & Marketing expense in OpenAI's leaked 2025 audited financial statements, reviewed and reported by the Financial Times.",
+    "derivation": "Disclosed sales & marketing expense of $5.73 billion for FY2025 per OpenAI's leaked audited financial statements reported by Financial Times.",
     "source": {
-      "name": "Financial Times via Luminix",
+      "name": "OpenAI financial fact-sheet June 2026",
       "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
       "date": "2026-06-01"
     }
@@ -130,23 +130,15 @@
   },
   "business_updates": [
     {
-      "headline": "ChatGPT advertising reaches $3 billion annualized revenue run rate in December 2026",
-      "date": "2026-12-03",
+      "headline": "OpenAI claims ChatGPT Ads reached $1 billion annualized revenue run rate",
+      "date": "2026-08-31",
       "source": {
-        "name": "Sorank / Adweek",
-        "url": "https://www.sorank.com/news/openai-revenue-50-billion-chatgpt-ads"
+        "name": "The Daily Star",
+        "url": "https://www.thedailystar.net/news/technology/news/openai-says-chatgpt-ads-reach-1bn-annualised-revenue-run-rate-4262186"
       }
     },
     {
-      "headline": "OpenAI raises $15 billion in funding at a $1.25 trillion valuation",
-      "date": "2026-11-12",
-      "source": {
-        "name": "AI Business Weekly / CNBC",
-        "url": "https://aibusinessweekly.net/p/openai-company-statistics"
-      }
-    },
-    {
-      "headline": "ChatGPT active users hit 1.2 billion weekly at OpenAI DevDay",
+      "headline": "ChatGPT reaches 1.2 billion weekly active users as enterprise becomes largest revenue source",
       "date": "2026-09-29",
       "source": {
         "name": "AI Business Weekly",

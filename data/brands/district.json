@@ -4,37 +4,37 @@
   "parent": "Eternal Ltd",
   "entity_type": "public_parent",
   "category": "Events / Ticketing",
-  "description": "District is the dining, event ticketing, and live entertainment business operated by public parent company Eternal Ltd (formerly Zomato).",
-  "last_refreshed": "2026-12-11T20:05:53.979Z",
+  "description": "District is the going-out and event ticketing platform owned by listed parent company Eternal Ltd (formerly Zomato).",
+  "last_refreshed": "2026-12-13T18:24:43.139Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Eternal Ltd (ETERNAL.NS); District is an unlisted operating segment.",
+    "note": "District is a business segment of Eternal Ltd (NSE: ETERNAL); stock metrics apply to the parent entity.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 304,
+    "value": 3040000000,
     "currency": "INR",
-    "period": "Q2 FY2027",
+    "period": "Q2 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "INDmoney / LinkedIn Q2 FY27 Report",
-      "url": "https://www.linkedin.com/posts/dhruvxpro-undefined-38581a290_eternal-formerly-zomato-reported-a-92-activity-7519326406728761344-ImDf",
-      "date": "2026-10-23"
+      "name": "Nico Digital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
+      "date": "2026-10-01"
     }
   },
   "operating_profit": {
-    "value": -55,
+    "value": -550000000,
     "currency": "INR",
-    "period": "Q2 FY2027",
+    "period": "Q2 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "LinkedIn / Eternal Ltd Q2 FY27 Results",
-      "url": "https://www.linkedin.com/posts/dhruvxpro-undefined-38581a290_eternal-formerly-zomato-reported-a-92-activity-7519326406728761344-ImDf",
-      "date": "2026-10-23"
+      "name": "Inc42 via Nico Digital",
+      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
+      "date": "2026-10-01"
     }
   },
   "expenses": {
@@ -42,13 +42,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 45,
-    "value_high": 76,
+    "value_low": 600000000,
+    "value_high": 900000000,
     "currency": "INR",
-    "period": "Q2 FY2027",
+    "period": "Q2 FY27",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard consumer tech marketing-to-revenue ratio of 15%-25% applied to District's disclosed Q2 FY27 revenue of ₹304 crore.",
-    "source": null
+    "derivation": "Modeled by applying a standard 20-30% marketing-to-revenue ratio for high-growth consumer event and ticketing platforms to District's Q2 FY27 reported revenue of ₹304 crore, framed within parent Eternal Ltd's total quarterly advertising spend of ₹1,138 crore.",
+    "source": {
+      "name": "LinkedIn / DhruvXpro",
+      "url": "https://www.linkedin.com/posts/dhruvxpro-undefined-38581a290_eternal-formerly-zomato-reported-a-92-activity-7519326406728761344-ImDf",
+      "date": "2026-10-01"
+    }
   },
   "trend_history": {
     "stock": [
@@ -149,24 +153,28 @@
       {
         "period": "Q4 FY2026",
         "value": 277
+      },
+      {
+        "period": "Q4 FY26",
+        "value": 2770000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "District revenue grew 61% YoY to ₹304 crore in Q2 FY27 with Net Order Value reaching ₹3,259 crore",
-      "date": "2026-10-23",
+      "headline": "District reported 61% YoY revenue growth to ₹304 crore in Q2 FY27 on net order value of ₹3,259 crore.",
+      "date": "2026-10-01",
       "source": {
-        "name": "INDmoney",
-        "url": "https://www.indmoney.com/stocks/eternal-ltd-share-price"
+        "name": "Nico Digital",
+        "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
       }
     },
     {
-      "headline": "District segment recorded an EBITDA loss of ₹55 crore during Q2 FY27 expansion phase",
-      "date": "2026-10-23",
+      "headline": "Eternal management targets breakeven for District by June 2027 while maintaining quarterly EBITDA operating loss at ₹55 crore.",
+      "date": "2026-10-01",
       "source": {
-        "name": "LinkedIn",
-        "url": "https://www.linkedin.com/posts/dhruvxpro-undefined-38581a290_eternal-formerly-zomato-reported-a-92-activity-7519326406728761344-ImDf"
+        "name": "Nico Digital",
+        "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
       }
     }
   ]
