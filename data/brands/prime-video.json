@@ -4,27 +4,23 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is an over-the-top streaming and video-on-demand platform owned and operated by public tech company Amazon.",
-  "last_refreshed": "2026-12-12T18:48:11.896Z",
+  "description": "Prime Video is a premium subscription video-on-demand and over-the-top streaming service operated as a key digital benefit and subsidiary product of Amazon.",
+  "last_refreshed": "2026-12-14T19:55:29.537Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
-    "ticker": null,
+    "ticker": "AMZN",
     "as_of": null,
-    "note": "Reflects parent company Amazon (NASDAQ: AMZN); Prime Video does not have a standalone ticker.",
+    "note": "Reflects parent company Amazon (NASDAQ: AMZN), as Prime Video is an integrated business segment without a standalone stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 14000000000,
+    "value": null,
     "currency": "USD",
-    "period": "FY2024",
-    "confidence": "press_estimate",
-    "source": {
-      "name": "Sig.ai",
-      "url": "https://geo.sig.ai/brands/amazon-prime-video",
-      "date": "2026-01-01"
-    }
+    "period": "FY2025",
+    "confidence": "not_found",
+    "source": null
   },
   "operating_profit": {
     "value": null,
@@ -34,25 +30,19 @@
     "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Video and music expense (First 9 months 2026)",
-        "value": 18800000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1400000000,
+    "value_low": 1000000000,
     "value_high": 3000000000,
     "currency": "USD",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled as 10-15% of Prime Video's estimated annual revenue run rate of $14 billion to $20 billion, in line with standard streaming platform marketing intensity benchmarks.",
+    "derivation": "Modeled based on Amazon CEO Andy Jassy's disclosure of a Prime Video annual revenue run rate in the tens of billions of dollars ($10B–$20B+) combined with standard OTT industry marketing-to-revenue benchmarks of 10% to 15%.",
     "source": {
-      "name": "Variety",
-      "url": "https://variety.com/2026/tv/news/prime-video-profitable-content-spending-q3-amazon-ceo-1236935186",
+      "name": "Studio Global AI",
+      "url": "https://www.studioglobal.ai/discover/answers/what-did-amazon-ceo-andy-jassy-reveal-6ae5de9f13d67516551b3e79",
       "date": "2026-10-29"
     }
   },
@@ -144,19 +134,19 @@
   },
   "business_updates": [
     {
-      "headline": "Prime Video reaches 315 million global viewers as Amazon advertising hits $21.3 billion in Q4",
+      "headline": "Amazon CEO Andy Jassy discloses Prime Video has a revenue run rate in the tens of billions of dollars and is profitable in its own right",
+      "date": "2026-10-29",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://sg.finance.yahoo.com/news/amazon-shares-sink-over-5-203152072.html"
+      }
+    },
+    {
+      "headline": "Amazon reports Q4 2025 ad revenue of $21.3 billion as Prime Video ad inventory scales to 315M viewers",
       "date": "2026-02-06",
       "source": {
         "name": "PPC Land",
         "url": "https://ppc.land/amazons-ad-revenue-hits-21-3b-as-prime-video-reaches-315m-viewers"
-      }
-    },
-    {
-      "headline": "Amazon CEO Andy Jassy states Prime Video is profitable in its own right with a run rate in the tens of billions",
-      "date": "2026-10-29",
-      "source": {
-        "name": "Variety",
-        "url": "https://variety.com/2026/tv/news/prime-video-profitable-content-spending-q3-amazon-ceo-1236935186"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Food Delivery / Quick Commerce",
-  "description": "Swiggy is an Indian consumer technology company operating on-demand food delivery, quick commerce grocery service Instamart, and supply chain solutions.",
-  "last_refreshed": "2026-12-12T18:52:00.175Z",
+  "description": "Swiggy is a public Indian food delivery and quick-commerce company operating platform services, Instamart, and out-of-home consumption services.",
+  "last_refreshed": "2026-12-14T20:05:17.372Z",
   "stock": {
     "applicable": true,
     "value": 2.08,
     "currency": "USD",
     "ticker": "SWIGGY.NS",
     "as_of": "2026-12-10",
-    "note": "Listed on NSE/BSE under ticker SWIGGY",
+    "note": "Standalone stock price reported on PitchBook; ticker SWIGGY.NS on NSE.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Upstox",
-      "url": "https://upstox.com/stocks/swiggy-limited-share-price",
-      "date": "2026"
+      "name": "Storyboard18",
+      "url": "https://www.storyboard18.com/advertising/swiggy-increases-advertising-spend-in-fy26-as-losses-grow-despite-revenue-surge-ws-l-97583.htm",
+      "date": ""
     }
   },
   "operating_profit": {
@@ -34,7 +34,7 @@
     "source": {
       "name": "Upstox",
       "url": "https://upstox.com/stocks/swiggy-limited-share-price",
-      "date": "2026"
+      "date": ""
     }
   },
   "expenses": {
@@ -51,7 +51,7 @@
       },
       {
         "label": "Finance costs",
-        "value": 2000000000,
+        "value": 200000000,
         "confidence": "disclosed"
       }
     ],
@@ -63,11 +63,11 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed advertising and sales promotion expenses of ₹4,207 crore in FY26 financial filings (a 55% YoY increase from ₹2,712 crore in FY25).",
+    "derivation": "Disclosed advertising and promotional spending of ₹4,207 crore in FY26 financial filings, marking a 55% increase from ₹2,712 crore in FY25.",
     "source": {
       "name": "Storyboard18",
       "url": "https://www.storyboard18.com/advertising/swiggy-increases-advertising-spend-in-fy26-as-losses-grow-despite-revenue-surge-ws-l-97583.htm",
-      "date": "2026"
+      "date": ""
     }
   },
   "trend_history": {
@@ -218,24 +218,24 @@
   },
   "business_updates": [
     {
-      "headline": "Swiggy confirms routine exit from select small Tier-II/III Instamart markets while overall store count grows",
-      "date": "2026-12-09",
-      "source": {
-        "name": "MCapital",
-        "url": "https://mcapital.in/company/swiggy"
-      }
-    },
-    {
-      "headline": "Advertising spend jumps 55% to ₹4,207 crore in FY26 to drive affordability and brand recall",
-      "date": "2026",
+      "headline": "Swiggy FY26 advertising spend jumps 55% to ₹4,207 crore as annual losses cross ₹4,100 crore",
+      "date": "",
       "source": {
         "name": "Storyboard18",
         "url": "https://www.storyboard18.com/advertising/swiggy-increases-advertising-spend-in-fy26-as-losses-grow-despite-revenue-surge-ws-l-97583.htm"
       }
     },
     {
-      "headline": "Swiggy delivery workforce expands 32% YoY to 6.9 lakh partners while piloting B2B delivery model",
-      "date": "2026",
+      "headline": "Platform services revenue including ad monetisation grew 38% YoY to ₹11,927 crore in FY26",
+      "date": "",
+      "source": {
+        "name": "LinkedIn / Storyboard18",
+        "url": "https://www.linkedin.com/posts/brandstoryboard_swiggys-fy26-advertising-spend-jumps-55-activity-7458471989368840192-1URI"
+      }
+    },
+    {
+      "headline": "Swiggy spends ₹1,039 crore on ad promotions in Q2 FY26 while delivery workforce reaches 6.9 lakh partners",
+      "date": "",
       "source": {
         "name": "BW Marketing World",
         "url": "https://www.bwmarketingworld.com/article/swiggy-s-q2-revenue-rises-to-rs-5-911-cr-rs1-039-cr-spent-on-ads-to-drive-affordability-recall-577715"

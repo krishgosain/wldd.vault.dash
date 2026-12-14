@@ -4,37 +4,37 @@
   "parent": "Kiranakart Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Quick Commerce",
-  "description": "Zepto is an Indian 10-minute quick-commerce grocery delivery platform operated by Kiranakart Technologies Pvt Ltd (renamed Zepto Ltd).",
-  "last_refreshed": "2026-12-12T18:51:39.450Z",
+  "description": "Zepto is an Indian quick commerce 10-minute grocery delivery platform owned by Kiranakart Technologies Pvt Ltd (renamed Zepto Ltd).",
+  "last_refreshed": "2026-12-14T20:04:41.340Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Unlisted pre-IPO company; DRHP filed ahead of planned listing.",
+    "note": "Zepto is an unlisted private company that has filed draft red herring prospectus (DRHP) papers for an upcoming IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 22623.58,
-    "currency": "INR Cr",
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
       "name": "Storyboard18",
       "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm",
-      "date": "2026"
+      "date": ""
     }
   },
   "operating_profit": {
     "value": -5905.19,
-    "currency": "INR Cr",
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/startup/ipo-bound-zepto-s-ad-revenue-crosses-rs-1-600-crore-in-fy26-as-brands-ramp-up-quick-commerce-spending-13945110.html",
-      "date": "2026"
+      "name": "buyunlistedshares.com",
+      "url": "https://buyunlistedshares.com/unlisted-shares/zepto-unlisted-shares",
+      "date": ""
     }
   },
   "expenses": {
@@ -50,14 +50,14 @@
   "marketing_spend": {
     "value_low": 1389.1,
     "value_high": 1389.1,
-    "currency": "INR Cr",
+    "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in Zepto's updated Draft Red Herring Prospectus (DRHP) as ₹1,389.1 crore for advertising and promotional expenses in FY2026.",
+    "derivation": "Disclosed in Zepto's Updated Draft Red Herring Prospectus (UDRHP) as advertising and promotional expenses of ₹1,389.1 crore in FY26.",
     "source": {
       "name": "Storyboard18",
       "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm",
-      "date": "2026"
+      "date": ""
     }
   },
   "trend_history": {
@@ -69,7 +69,7 @@
       },
       {
         "period": "FY2024",
-        "value": 4454
+        "value": 4455
       },
       {
         "period": "FY2025",
@@ -83,19 +83,19 @@
   },
   "business_updates": [
     {
-      "headline": "Zepto files updated DRHP for IPO targeting up to ₹12,000 crore issue",
-      "date": "2026",
-      "source": {
-        "name": "Storyboard18",
-        "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm"
-      }
-    },
-    {
-      "headline": "Zepto ad revenue crosses ₹1,636 crore in FY26, surpassing total marketing spend",
+      "headline": "Zepto ad revenue surges 151% to ₹1,636 crore in FY26, surpassing its marketing spend",
       "date": "2026",
       "source": {
         "name": "Moneycontrol",
         "url": "https://www.moneycontrol.com/news/business/startup/ipo-bound-zepto-s-ad-revenue-crosses-rs-1-600-crore-in-fy26-as-brands-ramp-up-quick-commerce-spending-13945110.html"
+      }
+    },
+    {
+      "headline": "Zepto files updated IPO papers with SEBI targeting total issue size between ₹11,000 crore and ₹12,000 crore",
+      "date": "2026",
+      "source": {
+        "name": "Storyboard18",
+        "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm"
       }
     }
   ]

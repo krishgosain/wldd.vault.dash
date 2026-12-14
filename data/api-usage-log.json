@@ -5,20 +5,6 @@
       "brand": "ChatGPT",
       "tavily_credits": 1,
       "gemini_requests": 1,
-      "timestamp": "2026-09-15T11:44:34.120Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Tata Motors",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-15T11:44:53.984Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "ChatGPT",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
       "timestamp": "2026-09-16T08:47:12.746Z"
     },
     {
@@ -3002,6 +2988,111 @@
       "tavily_credits": 1,
       "gemini_requests": 1,
       "timestamp": "2026-12-13T18:27:22.832Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Prime Video",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T19:55:29.544Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "BGMI",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T19:57:02.011Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Paper Boat",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T19:57:58.072Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Bajaj EV",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T19:58:27.288Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Agilitas",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T19:59:52.790Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Wispr Flow",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:00:15.504Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Rapido",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:01:09.137Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "TCS",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:02:02.685Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Coca-Cola",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:03:21.933Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Zepto",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:04:41.341Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Swiggy",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:05:17.373Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "PhonePe",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:06:17.754Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Nykaa",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:07:11.087Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "boAt",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:07:34.122Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Zerodha",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-14T20:09:22.485Z"
     }
   ]
 }

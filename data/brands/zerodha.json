@@ -4,48 +4,42 @@
   "parent": "Zerodha Broking Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech / Broking",
-  "description": "Zerodha is an Indian financial services company and online discount stockbroking platform operated by Zerodha Broking Ltd.",
-  "last_refreshed": "2026-12-12T18:53:19.012Z",
+  "description": "Zerodha is an Indian discount stockbroking platform owned and operated by Zerodha Broking Ltd.",
+  "last_refreshed": "2026-12-14T20:09:22.485Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Zerodha is a private bootstrapped company and is not listed on any stock exchange.",
+    "note": "Zerodha is a private, unlisted company and has never raised external venture capital.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 88470000000,
+    "value": 85000000000,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zerodha Business Model: Zero Ads, Rs 20 Trades (2026)",
-      "url": "https://upgrowth.in/how-zerodha-disrupted-indian-broking-gtm-strategy-teardown",
-      "date": "2026"
+      "name": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/technology/zerodha-revenue-and-profit-remain-flat-in-fy-26-reports-net-profit-of-rs-4-300-crore-article-14016247.html",
+      "date": "2026-08-26"
     }
   },
   "operating_profit": {
-    "value": 42370000000,
+    "value": 43000000000,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zerodha Business Model: How a Zero-Brokerage Broker Profits",
-      "url": "https://www.nicodigital.com/marketing-strategy/zerodha-business-model",
-      "date": "2026"
+      "name": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/technology/zerodha-revenue-and-profit-remain-flat-in-fy-26-reports-net-profit-of-rs-4-300-crore-article-14016247.html",
+      "date": "2026-08-26"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertising Expenses",
-        "value": 470000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
     "value_low": 470000000,
@@ -53,11 +47,11 @@
     "currency": "INR",
     "period": "FY2025",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in Zerodha Broking Ltd.'s FY25 regulatory filings as reported by Entrackr in November 2025, showing ₹47 crore spent on advertising against ₹8,847 crore of operating revenue.",
+    "derivation": "Disclosed in Zerodha's FY25 filings showing ₹47 crore of advertising spend against ₹8,847 crore of operating revenue (approx. 0.5% of total top line), as reported by Entrackr in November 2025.",
     "source": {
-      "name": "Zerodha Business Model: How a Zero-Brokerage Broker Profits",
-      "url": "https://www.nicodigital.com/marketing-strategy/zerodha-business-model",
-      "date": "2025-11"
+      "name": "upgrowth",
+      "url": "https://upgrowth.in/how-zerodha-disrupted-indian-broking-gtm-strategy-teardown",
+      "date": "2025-11-01"
     }
   },
   "trend_history": {
@@ -73,7 +67,7 @@
       },
       {
         "period": "FY2024",
-        "value": 83700000000
+        "value": 99730000000
       },
       {
         "period": "FY2025",
@@ -87,19 +81,19 @@
   },
   "business_updates": [
     {
-      "headline": "Zerodha FY26 revenue and profit stay flat as core broking business slows",
-      "date": "2026",
+      "headline": "Zerodha reports flat FY26 revenue of ~Rs 8,500 crore and net profit of Rs 4,300 crore amid F&O regulatory changes",
+      "date": "2026-08-26",
       "source": {
-        "name": "The Founder Nation",
-        "url": "https://www.thefoundernation.com/zerodha-fy26-flat-revenue-profit-broking-slowdown"
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/technology/zerodha-revenue-and-profit-remain-flat-in-fy-26-reports-net-profit-of-rs-4-300-crore-article-14016247.html"
       }
     },
     {
-      "headline": "Zerodha brokerage revenue drops nearly 40% year-on-year in June 2025 following regulatory changes",
-      "date": "2025-06",
+      "headline": "Brokerage income falls to Rs 2,738 crore in FY26 following SEBI regulatory updates impacting F&O segment",
+      "date": "2026-08-01",
       "source": {
-        "name": "Entrackr",
-        "url": "https://entrackr.com/news/zerodha-brokerage-revenue-drops-40-in-q1-fy26-10516905"
+        "name": "PageTwentyOne",
+        "url": "https://www.pagetwentyone.com/post/how-zerodha-makes-money"
       }
     }
   ]

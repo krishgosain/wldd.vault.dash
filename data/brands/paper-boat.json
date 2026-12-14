@@ -4,15 +4,15 @@
   "parent": "Hector Beverages Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "F&B",
-  "description": "Paper Boat is an Indian consumer brand offering traditional packaged beverages and snack foods, manufactured and retailed by Hector Beverages Pvt Ltd.",
-  "last_refreshed": "2026-12-12T18:48:59.236Z",
+  "description": "Paper Boat is an Indian beverage and food brand owned by Hector Beverages Pvt Ltd, known for its traditional Indian drinks and packaged snacks.",
+  "last_refreshed": "2026-12-14T19:57:58.071Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Paper Boat is a private brand owned by Hector Beverages Pvt Ltd and is not publicly listed.",
+    "note": "Reflects a privately held entity registered in India; no standalone public ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -40,13 +40,28 @@
   "expenses": {
     "breakdown": [
       {
-        "label": "Total Expenses",
-        "value": 7760000000,
+        "label": "Consumption of materials",
+        "value": 4850000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Employee benefit expenses",
+        "value": 880000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Selling and distribution expenses",
+        "value": 670000000,
         "confidence": "disclosed"
       },
       {
         "label": "Advertising and promotional expenditure",
         "value": 280000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Job work charges",
+        "value": 250000000,
         "confidence": "disclosed"
       }
     ],
@@ -58,10 +73,10 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed as ₹28 crore under advertising and promotional expenditure in annual financial statements sourced from the Registrar of Companies (RoC) for FY26.",
+    "derivation": "Disclosed as advertising and promotional expenditure of ₹28 crore in Hector Beverages' annual financial statements filed with the Registrar of Companies (RoC) for FY26.",
     "source": {
-      "name": "Lapaas Voice",
-      "url": "https://lapaasvoice.com/paper-boat-revenue-hits-₹760-crore-profit-drops-96-in-fy26",
+      "name": "Entrackr",
+      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
       "date": "2026-08-08"
     }
   },
@@ -100,7 +115,7 @@
   },
   "business_updates": [
     {
-      "headline": "Paper Boat maker Hector Beverages reports ₹760 Cr revenue in FY26 as profit drops 96% to ₹2 Cr",
+      "headline": "Hector Beverages posts ₹760 crore revenue in FY26 as net profit falls 96% to ₹2 crore amid rising cost pressures",
       "date": "2026-08-08",
       "source": {
         "name": "Entrackr",
@@ -108,11 +123,11 @@
       }
     },
     {
-      "headline": "GIC-backed Paper Boat maker Hector Beverages eyes fresh fundraise",
-      "date": "2026-03-25",
+      "headline": "Paper Boat mix shifts toward traded goods, accounting for 75% of FY26 revenue at ₹574 crore",
+      "date": "2026-08-08",
       "source": {
-        "name": "VCCircle",
-        "url": "https://tracxn.com/d/companies/hector-beverages/__-EviM7ca4W5OzMm4xkd8ge_Vq5wsximoA4Oat0Gjg00"
+        "name": "Zane Marketing",
+        "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline"
       }
     }
   ]

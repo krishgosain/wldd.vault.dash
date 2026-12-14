@@ -4,36 +4,36 @@
   "parent": "Krafton Inc.",
   "entity_type": "public_parent",
   "category": "Gaming",
-  "description": "BGMI (Battlegrounds Mobile India) is a localized mobile battle royale video game published and operated by South Korean game publisher Krafton Inc.",
-  "last_refreshed": "2026-12-12T18:48:33.235Z",
+  "description": "Battlegrounds Mobile India (BGMI) is a battle royale mobile video game published by South Korea-based Krafton Inc., specifically tailored for the Indian market.",
+  "last_refreshed": "2026-12-14T19:57:02.010Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "KRW",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Krafton Inc. (259960.KS), not BGMI specifically.",
+    "note": "BGMI is a game title owned by parent company Krafton Inc. (KRX: 259960).",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 971400000000,
+    "value": 3633000000000,
     "currency": "KRW",
-    "period": "Q3 2026",
+    "period": "9M 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis / Krafton Earnings Call Transcript Q3 2026",
-      "url": "https://stockanalysis.com/quote/krx/259960",
+      "name": "TalkEsport",
+      "url": "https://www.talkesport.com/mobile-gaming/bgmi/krafton-q3-2026-results-inr-krafton-india-bgmi-air",
       "date": "2026-11-10"
     }
   },
   "operating_profit": {
-    "value": 225000000000,
+    "value": 1197500000000,
     "currency": "KRW",
-    "period": "Q3 2026",
+    "period": "9M 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/equities/krafton",
+      "name": "TalkEsport",
+      "url": "https://www.talkesport.com/mobile-gaming/bgmi/krafton-q3-2026-results-inr-krafton-india-bgmi-air",
       "date": "2026-11-10"
     }
   },
@@ -42,15 +42,15 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 97140000000,
-    "value_high": 145710000000,
-    "currency": "KRW",
-    "period": "Q3 2026",
+    "value_low": 20000000,
+    "value_high": 35000000,
+    "currency": "USD",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Calculated using a 10%-15% industry-standard gaming marketing expense ratio applied to Krafton's Q3 2026 revenue of KRW 971.4 billion to account for ongoing user acquisition and esports event spending like BGIS.",
+    "derivation": "Estimated using a 10-15% mobile gaming marketing benchmark applied against BGMI's estimated contribution to Krafton's regional revenues, supporting major campaigns including BGMI Air pre-registrations, influencer partnerships (e.g. Samay Raina), and IP collaborations (Naruto, Ferrari).",
     "source": {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/equities/krafton",
+      "name": "Today News Hours",
+      "url": "https://todaynewshours.com/news/articles/8432-krafton-reports-11-6-revenue-growth-in-q3-2026-while-operating-profit-declines",
       "date": "2026-11-10"
     }
   },
@@ -178,27 +178,27 @@
   },
   "business_updates": [
     {
-      "headline": "BGMI Air launches in India with 14 million pre-registrations",
-      "date": "2026-12-10",
+      "headline": "BGMI Air launches Dec 10 following 14 million pre-registrations in India",
+      "date": "2026-11-10",
       "source": {
         "name": "Investing.com",
         "url": "https://www.investing.com/equities/krafton"
       }
     },
     {
-      "headline": "Krafton reports record Q1 2026 earnings supported by strong BGMI engagement and paying user expansion",
-      "date": "2026-04-30",
+      "headline": "Krafton Chairman meets PM Narendra Modi, announces $250 million investment in India",
+      "date": "2026-09-15",
       "source": {
-        "name": "UP18 News",
-        "url": "https://www.facebook.com/UP18NEWS/posts/krafton-hits-record-q1-2026-revenue-bgmi-drives-strong-engagement-in-indiabengal/1630435329088506"
+        "name": "Today News Hours",
+        "url": "https://todaynewshours.com/news/articles/8432-krafton-reports-11-6-revenue-growth-in-q3-2026-while-operating-profit-declines"
       }
     },
     {
-      "headline": "BGIS 2026 records highest-ever viewership for BGMI esports in India",
-      "date": "2026-05-15",
+      "headline": "BGMI paying users surge 27% YoY driving Krafton's record revenue performance",
+      "date": "2026-02-09",
       "source": {
-        "name": "Krafton Press",
-        "url": "https://www.krafton.com/en/news/press/krafton-announces-first-quarter-2026-results"
+        "name": "Outlook Respawn",
+        "url": "https://respawn.outlookindia.com/gaming/gaming-news/bgmi-paying-users-jump-27-yoy-as-krafton-hits-record-revenue"
       }
     }
   ]

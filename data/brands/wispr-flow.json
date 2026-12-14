@@ -1,18 +1,18 @@
 {
   "name": "Wispr Flow",
   "slug": "wispr-flow",
-  "parent": "Wispr AI, Inc.",
+  "parent": "Wispr AI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered voice dictation and interface platform developed by private US startup Wispr AI, Inc.",
-  "last_refreshed": "2026-12-12T18:50:03.945Z",
+  "description": "Wispr Flow is an AI-powered voice interface and dictation software platform developed by Wispr AI, Inc.",
+  "last_refreshed": "2026-12-14T20:00:15.503Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Wispr Flow is owned by Wispr AI, Inc., a private entity.",
+    "note": "Private company; Wispr Flow is not publicly traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -43,7 +43,7 @@
     "currency": "USD",
     "period": "2026",
     "tier": "3_modeled",
-    "derivation": "Modeled assuming a standard growth-stage AI/SaaS marketing ratio of 15% to 25% applied to Specter's estimated annual revenue range of $37M to $97M.",
+    "derivation": "Modeled by applying a standard 15%–25% SaaS marketing-to-revenue ratio to Specter's estimated annual revenue range of $37M to $97M.",
     "source": {
       "name": "Specter",
       "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
@@ -105,27 +105,19 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr Flow raised $280 million in a Series B round led by Menlo Ventures at a $2 billion valuation",
-      "date": "2026-08-17",
-      "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/private/wispr-flow"
-      }
-    },
-    {
-      "headline": "Wispr Flow launched Wispr Notetaker for Mac, expanding beyond dictation into meeting summaries and transcripts",
-      "date": "2026-08-01",
-      "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/private/wispr-flow"
-      }
-    },
-    {
-      "headline": "Wispr Flow's valuation rose from $700 million at Series A to $2 billion at Series B",
+      "headline": "Wispr Flow raised $280 million in Series B round led by Menlo Ventures at a $2 billion valuation",
       "date": "2026-08-17",
       "source": {
         "name": "LeadWave",
         "url": "https://getleadwave.io/dossier/wispr-flow"
+      }
+    },
+    {
+      "headline": "Wispr Flow launched Wispr Notetaker for Mac and previewed Canto speech recognition model",
+      "date": "2026-08",
+      "source": {
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/private/wispr-flow"
       }
     }
   ]

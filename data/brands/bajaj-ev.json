@@ -3,27 +3,27 @@
   "slug": "bajaj-ev",
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
-  "category": "Auto",
-  "description": "Bajaj EV is the electric vehicle brand and division of listed automotive manufacturer Bajaj Auto Ltd.",
-  "last_refreshed": "2026-12-12T18:49:22.343Z",
+  "category": "Auto / EV",
+  "description": "Bajaj EV is the electric vehicle division of public parent Bajaj Auto Ltd., manufacturing electric two-wheelers like the Chetak e-scooter and electric three-wheelers.",
+  "last_refreshed": "2026-12-14T19:58:27.287Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Bajaj EV is a division of parent company Bajaj Auto Ltd (NSE: BAJAJ-AUTO); it does not trade under a standalone ticker.",
+    "note": "Bajaj EV is a division of Bajaj Auto Ltd. (NSE: BAJAJ-AUTO). Stock details reflect the parent company.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 80000000000,
+    "value": 47170000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Kalkine India",
-      "url": "https://www.kalkine.co.in/article/consumer/will-bajaj-autos-nsebajaj-auto-share-buyback-boost-investor-sentiment-further",
-      "date": "2026-05-07"
+      "name": "Zerodha / Reuters",
+      "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO",
+      "date": "2026-07-22"
     }
   },
   "operating_profit": {
@@ -34,17 +34,27 @@
     "source": null
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "EV Capex and R&D Allocation",
+        "value": 7000000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1600000000,
-    "value_high": 3200000000,
+    "value_low": 943400000,
+    "value_high": 1886800000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled as 2% to 4% of Bajaj EV's reported FY2026 domestic revenue of ₹8,000 crore, adhering to standard automotive industry ad-spend ratios.",
-    "source": null
+    "derivation": "Modeled using a standard 2% to 4% marketing-to-revenue ratio for the Indian auto/EV sector applied to Bajaj EV unit's FY2026 revenue of ₹47.17 billion (₹4,717 crore).",
+    "source": {
+      "name": "Zerodha / Reuters",
+      "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO",
+      "date": "2026-07-22"
+    }
   },
   "trend_history": {
     "stock": [
@@ -148,7 +158,7 @@
       },
       {
         "period": "FY2026",
-        "value": 80000000000
+        "value": 47170000000
       },
       {
         "period": "Jun 2026",
@@ -166,19 +176,19 @@
   },
   "business_updates": [
     {
-      "headline": "Bajaj EV business revenue reached ~₹5,500 crore in H1 FY27 and became margin accretive",
-      "date": "2026-10-27",
+      "headline": "Bajaj Auto plans to launch electric motorcycles in FY2028 and expand Chetak EV production",
+      "date": "2026-07-22",
       "source": {
-        "name": "Investing.com",
-        "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-bajaj-auto-posts-record-q2-2026-as-shares-rise-317-93CH-5657711"
+        "name": "Zerodha / Reuters",
+        "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO"
       }
     },
     {
-      "headline": "Domestic EV revenue crossed ₹8,000 crore in FY26, with Chetak revenue exceeding ₹4,000 crore",
-      "date": "2026-05-07",
+      "headline": "Bajaj Auto allocates over 60% of FY2026 capex (approx. ₹700 crore) to EV R&D and new product launches",
+      "date": "2026-05-01",
       "source": {
-        "name": "Kalkine India",
-        "url": "https://www.kalkine.co.in/article/consumer/will-bajaj-autos-nsebajaj-auto-share-buyback-boost-investor-sentiment-further"
+        "name": "YouTube / Bajaj Auto Stock Analysis 2026",
+        "url": "https://www.youtube.com/watch?v=pCGXcJ5nOs8"
       }
     }
   ]

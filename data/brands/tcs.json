@@ -4,61 +4,50 @@
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is an IT services, consulting, and business solutions organization operating as a flagship listed company of the Tata Group.",
-  "last_refreshed": "2026-12-12T18:50:52.337Z",
+  "description": "Tata Consultancy Services (TCS) is an Indian multinational IT services, consulting, and business solutions company operating as a major publicly traded subsidiary of the Tata Group.",
+  "last_refreshed": "2026-12-14T20:02:02.684Z",
   "stock": {
     "applicable": true,
-    "value": 2646.6,
+    "value": null,
     "currency": "INR",
     "ticker": "TCS.NS",
-    "as_of": "2026-12-03",
-    "note": "Reflects direct stock trading price on NSE",
+    "as_of": null,
+    "note": "Public standalone IT company listed on the National Stock Exchange of India (TCS.NS) and Bombay Stock Exchange (532540).",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 2524310000000,
+    "value": 2670210000000,
     "currency": "INR",
-    "period": "FY2025-26",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Ticker Finology",
-      "url": "https://ticker.finology.in/company/TCS",
-      "date": ""
+      "name": "Tata Consultancy Services (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": 610880000000,
+    "value": 656110000000,
     "currency": "INR",
-    "period": "FY2025-26",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Ticker Finology",
-      "url": "https://ticker.finology.in/company/TCS",
-      "date": ""
+      "name": "Tata Consultancy Services (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+      "date": "2026"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Total expenses (Q3FY26)",
-        "value": 556350000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Employee benefits expense (Q3FY26)",
-        "value": 418900000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 12621550000,
-    "value_high": 25243100000,
+    "value_low": 13351050000,
+    "value_high": 26702100000,
     "currency": "INR",
-    "period": "FY2025-26",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 0.5% to 1.0% of full-year consolidated revenue (₹2,52,431 crore), based on standard IT services industry marketing-to-revenue expense benchmarks.",
+    "derivation": "Modeled using an industry-standard 0.5% to 1.0% marketing-to-revenue ratio for large enterprise B2B IT services exporters, applied to TCS's FY2026 total revenue of ₹267,021 crore.",
     "source": null
   },
   "trend_history": {
@@ -249,19 +238,19 @@
   },
   "business_updates": [
     {
-      "headline": "TCS achieves ₹2,52,431 crore in consolidated gross revenue with an operating margin of 24.2% for FY2025-26",
-      "date": "2026-04-01",
+      "headline": "TCS Q4 FY26 Net Profit jumps 12% YoY to ₹13,718 crore, revenue up 9.6% to ₹70,698 crore",
+      "date": "2026-04-09",
       "source": {
-        "name": "Ticker Finology",
-        "url": "https://ticker.finology.in/company/TCS"
+        "name": "Livemint",
+        "url": "https://www.livemint.com/market/stock-market-news/tcs-q4-results-2026-live-tcs-share-price-tcs-q4-earnings-tcs-revenue-tata-consultancy-services-q4-results-9-april-2026/amp-11775717018587.html"
       }
     },
     {
-      "headline": "TCS reports final quarter Order Book TCV at USD 8.9 billion and net employee addition of 2,420 professionals",
-      "date": "2026-04-01",
+      "headline": "TCS workforce reaches 593,798 employees following sequential net addition of over 9,200 professionals",
+      "date": "2026-07-01",
       "source": {
-        "name": "Ticker Finology",
-        "url": "https://ticker.finology.in/company/TCS"
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/posts/fakhrealam01_tcs-tcsstock-tataconsultancyservices-activity-7514288262060888065-BcjO"
       }
     }
   ]

@@ -4,20 +4,20 @@
   "parent": "Agilitas Sports Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian footwear and sportswear manufacturing and brand platform owned by Agilitas Sports Private Limited.",
-  "last_refreshed": "2026-12-12T18:49:46.027Z",
+  "description": "Agilitas is an Indian sports footwear and athleisure company founded by former Puma executives that operates sportswear brands like Lotto and One8 as well as footwear manufacturer Mochiko Shoes.",
+  "last_refreshed": "2026-12-14T19:59:52.789Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Private unlisted company",
+    "note": "Agilitas Sports Private Limited is a privately held unlisted company.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 1015.1,
-    "currency": "INR Crore",
+    "value": 10151000000,
+    "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
@@ -27,8 +27,8 @@
     }
   },
   "operating_profit": {
-    "value": -86.1,
-    "currency": "INR Crore",
+    "value": -861000000,
+    "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 81.2,
-    "value_high": 121.8,
-    "currency": "INR Crore",
+    "value_low": 507500000,
+    "value_high": 1015100000,
+    "currency": "INR",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using reported FY25 revenue of ₹1,015.1 crore and an estimated 8-12% ad spend ratio standard for Indian footwear and athleisure brands.",
+    "derivation": "Estimated using a 5–10% category-typical marketing spend-to-revenue ratio for sports footwear and athleisure companies, applied to Agilitas Sports' FY2025 consolidated revenue of ₹1,015.1 crore.",
     "source": {
       "name": "LiveMint",
       "url": "https://www.livemint.com/companies/news/agilitas-sports-raises-rs-225-crore-from-nexus-rainmatter-for-retail-brand-expansion-11780386423235.html",
@@ -59,11 +59,11 @@
     "revenue": [
       {
         "period": "FY2024",
-        "value": 728
+        "value": 7280000000
       },
       {
         "period": "FY2025",
-        "value": 1015.1
+        "value": 10151000000
       },
       {
         "period": "FY2026",
@@ -73,7 +73,7 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas Sports raises ₹225 crore from Nexus Venture Partners and Rainmatter for brand expansion.",
+      "headline": "Agilitas Raises ₹225 Cr from Rainmatter and Nexus Venture Partners",
       "date": "2026-06-18",
       "source": {
         "name": "LiveMint",
@@ -81,11 +81,19 @@
       }
     },
     {
-      "headline": "Anushka Sharma acquires stake in Agilitas Sports to co-create One8 Yoga brand.",
+      "headline": "Anushka Sharma Acquires Stake in Agilitas to Co-create One8 Yoga Brand",
       "date": "2026-05-29",
       "source": {
+        "name": "Moneycontrol",
+        "url": "https://tracxn.com/d/companies/agilitas/__TSw7AGSFziiaFwBTtn9eb_qA2C_UcO1FMp0tD8E5a2Y"
+      }
+    },
+    {
+      "headline": "Agilitas Sports Acquires Mochiko to Enhance Supply Chain with Sports Footwear Manufacturing",
+      "date": "2023-12-01",
+      "source": {
         "name": "Indian Retailer",
-        "url": "https://indianretailer.com/news/retail-india-news-anushka-sharma-acquires-stake-agilitas-sports"
+        "url": "https://www.indianretailer.com/news/retail-india-news-agilitas-sports-acquires-mochiko-enhances-supply-chain-leading-sports"
       }
     }
   ]
