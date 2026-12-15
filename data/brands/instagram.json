@@ -4,32 +4,32 @@
   "parent": "Meta Platforms",
   "entity_type": "public_parent",
   "category": "Social",
-  "description": "Instagram is a social media and video-sharing platform owned by parent company Meta Platforms.",
-  "last_refreshed": "2026-12-13T18:20:56.418Z",
+  "description": "Instagram is a photo and video sharing social network operated as a subsidiary product of public parent company Meta Platforms.",
+  "last_refreshed": "2026-12-15T23:44:20.996Z",
   "stock": {
     "applicable": false,
-    "value": null,
+    "value": 629.71,
     "currency": "USD",
-    "ticker": null,
-    "as_of": null,
-    "note": "Instagram is not separately traded; stock performance reflects parent company Meta Platforms (NASDAQ: META).",
+    "ticker": "META",
+    "as_of": "2026-11-25",
+    "note": "Reflects parent company Meta Platforms (META), as Instagram does not have a standalone ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 60000000000,
     "currency": "USD",
-    "period": "2025",
+    "period": "FY2025",
     "confidence": "press_estimate",
     "source": {
-      "name": "RevenueMemo",
+      "name": "Revenue Memo",
       "url": "https://www.revenuememo.com/p/who-owns-instagram",
-      "date": "2026-01-01"
+      "date": "2026"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "2025",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -39,12 +39,16 @@
   },
   "marketing_spend": {
     "value_low": 3000000000,
-    "value_high": 6000000000,
+    "value_high": 3200000000,
     "currency": "USD",
-    "period": "2025",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using external global ad revenue estimates of $60 billion for Instagram and applying a standard tech platform marketing-to-revenue benchmark ratio of 5% to 10%.",
-    "source": null
+    "derivation": "Modeled by applying Meta's disclosed 5% marketing expense ratio ($5 per $100 of revenue from SEC 10-Q breakdowns) to Instagram's estimated global annual revenue of $60 billion.",
+    "source": {
+      "name": "PYE Markets / SEC Filings",
+      "url": "https://www.instagram.com/reel/DfiQjIHjqGt",
+      "date": "2026"
+    }
   },
   "trend_history": {
     "stock": [
@@ -75,6 +79,10 @@
       {
         "date": "2026-11-06",
         "value": 605.08
+      },
+      {
+        "date": "2026-11-25",
+        "value": 629.71
       }
     ],
     "revenue": [
@@ -174,19 +182,27 @@
   },
   "business_updates": [
     {
-      "headline": "Meta reports Q3 2026 revenue of $64.60 billion while operating income declined due to legal settlement expenses",
+      "headline": "Meta reports Q3 2026 revenue of $64.6B, up 26% YoY led by digital ad performance",
       "date": "2026-10-21",
       "source": {
-        "name": "Medium",
-        "url": "https://medium.com@medium.com/@shashiastrodunia/meta-platforms-meta-stock-analysis-financial-performance-advertising-revenue-earnings-ai-0f157ed55b31"
+        "name": "Christian on Instagram",
+        "url": "https://www.instagram.com/p/DfV4ZJ5E4PW"
       }
     },
     {
-      "headline": "Instagram advertising reach reaches 1.99 billion users as Meta reports Q2 2026 ad revenue of $59.36 billion",
-      "date": "2026-07-29",
+      "headline": "Meta registers $9.89B legal charge following multistate settlement over teen social media mental health impact",
+      "date": "2026-10-22",
       "source": {
-        "name": "SQ Magazine",
-        "url": "https://sqmagazine.co.uk/instagram-ads-statistics"
+        "name": "Uncle Bull on Instagram",
+        "url": "https://www.instagram.com/reel/DgGKdBUueaU"
+      }
+    },
+    {
+      "headline": "Family of Apps daily active users grows to 3.64 billion across Meta platforms",
+      "date": "2026-09-30",
+      "source": {
+        "name": "opencapital on Instagram",
+        "url": "https://www.instagram.com/p/Dexq4sRisuV"
       }
     }
   ]

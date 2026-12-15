@@ -4,75 +4,65 @@
   "parent": "OpenAI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "ChatGPT is an artificial intelligence chatbot and platform developed and owned by US-based AI research organization OpenAI.",
-  "last_refreshed": "2026-12-13T18:21:24.359Z",
+  "description": "ChatGPT is an artificial intelligence chatbot platform developed and operated by OpenAI, offering consumer subscriptions, enterprise solutions, and ad-supported tiers.",
+  "last_refreshed": "2026-12-15T23:44:57.872Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "OpenAI is a private entity and does not have a public stock ticker.",
+    "note": "ChatGPT is a product of OpenAI, which is a private entity preparing for a potential IPO in 2027.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 13070000000,
+    "value": 50000000000,
     "currency": "USD",
-    "period": "FY2025",
-    "confidence": "disclosed",
+    "period": "2026 (Annualized Run Rate)",
+    "confidence": "press_estimate",
     "source": {
-      "name": "OpenAI financial fact-sheet June 2026",
-      "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
-      "date": "2026-06-01"
+      "name": "TechPulse",
+      "url": "https://techpulse.press/news/openai-revenue-50-billion-2026",
+      "date": "2026-10-01"
     }
   },
   "operating_profit": {
-    "value": -20920000000,
+    "value": -10900000000,
     "currency": "USD",
-    "period": "FY2025",
-    "confidence": "disclosed",
+    "period": "Q3 2026",
+    "confidence": "press_estimate",
     "source": {
-      "name": "OpenAI financial fact-sheet June 2026",
-      "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
-      "date": "2026-06-01"
+      "name": "fatjoe",
+      "url": "https://www.fatjoe.com/blog/chatgpt-stats",
+      "date": "2026-12-05"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Cost of revenue",
-        "value": 7500000000,
-        "confidence": "disclosed"
+        "label": "Adjusted Operating Loss (Q3 2026)",
+        "value": 10900000000,
+        "confidence": "modeled"
       },
       {
-        "label": "Research & Development",
-        "value": 19180000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Sales & Marketing",
-        "value": 5730000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "General & Administrative",
-        "value": 1570000000,
-        "confidence": "disclosed"
+        "label": "Projected Cash Burn (2026)",
+        "value": 17000000000,
+        "confidence": "modeled"
       }
     ],
-    "confidence": "disclosed"
+    "confidence": "press_estimate"
   },
   "marketing_spend": {
-    "value_low": 5730000000,
-    "value_high": 5730000000,
+    "value_low": 2500000000,
+    "value_high": 5000000000,
     "currency": "USD",
-    "period": "FY2025",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed sales & marketing expense of $5.73 billion for FY2025 per OpenAI's leaked audited financial statements reported by Financial Times.",
+    "period": "2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying an industry-standard Consumer Tech / SaaS marketing-to-revenue ratio of 5% to 10% against OpenAI's reported $50 billion annualized revenue run rate.",
     "source": {
-      "name": "OpenAI financial fact-sheet June 2026",
-      "url": "https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026",
-      "date": "2026-06-01"
+      "name": "TechPulse",
+      "url": "https://techpulse.press/news/openai-revenue-50-billion-2026",
+      "date": "2026-10-01"
     }
   },
   "trend_history": {
@@ -88,10 +78,14 @@
       },
       {
         "period": "2025",
-        "value": 13000000000
+        "value": 13100000000
       },
       {
         "period": "2026",
+        "value": 50000000000
+      },
+      {
+        "period": "2026 (ARR)",
         "value": 50000000000
       },
       {
@@ -130,19 +124,27 @@
   },
   "business_updates": [
     {
-      "headline": "OpenAI claims ChatGPT Ads reached $1 billion annualized revenue run rate",
-      "date": "2026-08-31",
+      "headline": "ChatGPT ad business reaches $3 billion annualized run-rate on Cyber Monday",
+      "date": "2026-12-03",
       "source": {
-        "name": "The Daily Star",
-        "url": "https://www.thedailystar.net/news/technology/news/openai-says-chatgpt-ads-reach-1bn-annualised-revenue-run-rate-4262186"
+        "name": "fatjoe",
+        "url": "https://www.fatjoe.com/blog/chatgpt-stats"
       }
     },
     {
-      "headline": "ChatGPT reaches 1.2 billion weekly active users as enterprise becomes largest revenue source",
-      "date": "2026-09-29",
+      "headline": "ChatGPT reaches 1.2 billion weekly users and over 100 million paying subscribers",
+      "date": "2026-12-02",
       "source": {
         "name": "AI Business Weekly",
-        "url": "https://aibusinessweekly.net/p/openai-company-statistics"
+        "url": "https://aibusinessweekly.net/p/chatgpt-statistics"
+      }
+    },
+    {
+      "headline": "OpenAI launches GPT-6 model family driving ChatGPT subscription growth",
+      "date": "2026-10-08",
+      "source": {
+        "name": "TechPulse",
+        "url": "https://techpulse.press/news/openai-revenue-50-billion-2026"
       }
     }
   ]

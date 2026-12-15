@@ -4,26 +4,26 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is the Indian subsidiary of Dutch health technology and consumer electronics group Koninklijke Philips N.V.",
-  "last_refreshed": "2026-12-13T18:22:40.592Z",
+  "description": "Philips India Limited is an unlisted Indian subsidiary of global health technology leader Koninklijke Philips N.V., operating across healthcare systems, personal health devices, and diagnostic solutions.",
+  "last_refreshed": "2026-12-15T23:45:48.454Z",
   "stock": {
     "applicable": false,
-    "value": null,
-    "currency": "INR",
-    "ticker": null,
-    "as_of": null,
-    "note": "Philips India is an unlisted private entity in India; parent company Koninklijke Philips N.V. is publicly traded on Euronext Amsterdam under ticker PHIA.AS.",
+    "value": 24.45,
+    "currency": "EUR",
+    "ticker": "PHIA.AS",
+    "as_of": "2026-12-15",
+    "note": "Reflects parent company Koninklijke Philips N.V. (PHIA.AS) stock price on Euronext Amsterdam; Philips India Limited itself is unlisted.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 7169.1,
+    "value": 7169,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "ET BrandEquity",
-      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands",
-      "date": ""
+      "name": "ET BrandEquity / Buyunlistedshares",
+      "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited",
+      "date": "2026-12-10"
     }
   },
   "operating_profit": {
@@ -34,16 +34,11 @@
     "source": {
       "name": "WWIPL",
       "url": "https://wwipl.com/unlisted-shares/philips-india-unlisted-share-price/financial",
-      "date": ""
+      "date": "2026-11-23"
     }
   },
   "expenses": {
     "breakdown": [
-      {
-        "label": "Total Expenses",
-        "value": 6790.6,
-        "confidence": "disclosed"
-      },
       {
         "label": "Operating Expenses",
         "value": 3743.7,
@@ -53,31 +48,21 @@
         "label": "Employee Expenses",
         "value": 2410.4,
         "confidence": "disclosed"
-      },
-      {
-        "label": "Advertising & Promotional Expenses",
-        "value": 179.7,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Finance Cost",
-        "value": 39.8,
-        "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 179.7,
-    "value_high": 179.7,
+    "value_low": 215,
+    "value_high": 430,
     "currency": "INR",
     "period": "FY2026",
-    "tier": "1_disclosed",
-    "derivation": "Philips India disclosed advertising and promotional expenses of Rs 179.7 crore in FY2026, representing a 22.5% increase year-on-year.",
+    "tier": "3_modeled",
+    "derivation": "Calculated at 3% to 6% of FY2026 revenue of ₹7,169 crore, aligned with consumer technology and medical device industry marketing spend benchmarks in India.",
     "source": {
-      "name": "ET BrandEquity",
-      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands",
-      "date": ""
+      "name": "Buyunlistedshares / Industry Benchmark",
+      "url": "https://buyunlistedshares.com/unlisted-shares/philips-india-limited",
+      "date": "2026-12-10"
     }
   },
   "trend_history": {
@@ -170,17 +155,17 @@
       },
       {
         "period": "FY2026",
-        "value": 7169.1
+        "value": 7169
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Philips India FY26 revenue rises 9.7% to Rs 7,169 cr; advertising spend up 22.5%",
-      "date": "",
+      "headline": "Philips India FY26 revenue rises 9.7% to Rs 7,169 cr; profit up 18% to Rs 364.8cr",
+      "date": "2026-12-13",
       "source": {
         "name": "ET BrandEquity",
-        "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands"
+        "url": "https://www.google.com/finance/quote/PHIA:AMS?hl=en"
       }
     }
   ]

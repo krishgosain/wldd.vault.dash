@@ -4,37 +4,37 @@
   "parent": "Eternal Ltd",
   "entity_type": "public_parent",
   "category": "Events / Ticketing",
-  "description": "District is the going-out and event ticketing platform owned by listed parent company Eternal Ltd (formerly Zomato).",
-  "last_refreshed": "2026-12-13T18:24:43.139Z",
+  "description": "District is the going-out, dining, movie, and event ticketing platform owned by Eternal Ltd (formerly Zomato).",
+  "last_refreshed": "2026-12-15T23:48:08.998Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "District is a business segment of Eternal Ltd (NSE: ETERNAL); stock metrics apply to the parent entity.",
+    "note": "Reflects parent company Eternal Ltd (ETERNAL.NS), not this brand specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 3040000000,
-    "currency": "INR",
-    "period": "Q2 FY27",
+    "value": 304,
+    "currency": "INR Crore",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Nico Digital",
+      "name": "Zomato Business Model Explained: How It Makes Money",
       "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10-01"
+      "date": "2026-10"
     }
   },
   "operating_profit": {
-    "value": -550000000,
-    "currency": "INR",
-    "period": "Q2 FY27",
+    "value": -55,
+    "currency": "INR Crore",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Inc42 via Nico Digital",
+      "name": "Zomato Business Model Explained: How It Makes Money",
       "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10-01"
+      "date": "2026-10"
     }
   },
   "expenses": {
@@ -42,16 +42,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 600000000,
-    "value_high": 900000000,
-    "currency": "INR",
-    "period": "Q2 FY27",
+    "value_low": 45,
+    "value_high": 76,
+    "currency": "INR Crore",
+    "period": "Q2 FY2027",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard 20-30% marketing-to-revenue ratio for high-growth consumer event and ticketing platforms to District's Q2 FY27 reported revenue of ₹304 crore, framed within parent Eternal Ltd's total quarterly advertising spend of ₹1,138 crore.",
+    "derivation": "Modeled by applying a category-standard 15% to 25% marketing-to-revenue ratio to District's reported Q2 FY27 revenue of ₹304 crore.",
     "source": {
-      "name": "LinkedIn / DhruvXpro",
-      "url": "https://www.linkedin.com/posts/dhruvxpro-undefined-38581a290_eternal-formerly-zomato-reported-a-92-activity-7519326406728761344-ImDf",
-      "date": "2026-10-01"
+      "name": "Zomato Business Model Explained: How It Makes Money",
+      "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
+      "date": "2026-10"
     }
   },
   "trend_history": {
@@ -162,18 +162,10 @@
   },
   "business_updates": [
     {
-      "headline": "District reported 61% YoY revenue growth to ₹304 crore in Q2 FY27 on net order value of ₹3,259 crore.",
-      "date": "2026-10-01",
+      "headline": "District reports ₹304 crore revenue in Q2 FY27, targets EBITDA breakeven by June 2027",
+      "date": "2026-10",
       "source": {
-        "name": "Nico Digital",
-        "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
-      }
-    },
-    {
-      "headline": "Eternal management targets breakeven for District by June 2027 while maintaining quarterly EBITDA operating loss at ₹55 crore.",
-      "date": "2026-10-01",
-      "source": {
-        "name": "Nico Digital",
+        "name": "Zomato Business Model Explained: How It Makes Money",
         "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
       }
     }

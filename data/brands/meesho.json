@@ -4,54 +4,65 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "E-commerce",
-  "description": "Meesho is an Indian horizontal e-commerce marketplace platform focusing on unorganized retail and connecting small sellers with consumers on a zero-commission model.",
-  "last_refreshed": "2026-12-13T18:15:35.555Z",
+  "description": "Meesho is an Indian e-commerce marketplace platform operating an asset-light online retail model.",
+  "last_refreshed": "2026-12-15T23:41:51.296Z",
   "stock": {
     "applicable": true,
     "value": 274.75,
     "currency": "INR",
     "ticker": "MEESHO.NS",
     "as_of": "2026-12-08",
-    "note": "Reflects Meesho Ltd stock price on NSE/BSE following its December 2025 IPO.",
+    "note": "Listed on NSE/BSE on December 10, 2025",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 93900000000,
+    "value": 126260000000,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Univest",
-      "url": "https://univest.in/blogs/meesho-share-price-citi-buy-rating-june-23-2026",
-      "date": "2026-11-23"
+      "name": "Zero to IPO",
+      "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story",
+      "date": "2026-12-08"
     }
   },
   "operating_profit": {
-    "value": -220000000,
+    "value": -13580000000,
     "currency": "INR",
-    "period": "FY2025",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "INDmoney",
-      "url": "https://www.indmoney.com/ipo/meesho-ipo",
-      "date": "2025-12-01"
+      "name": "Zero to IPO",
+      "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story",
+      "date": "2026-12-08"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Logistics and Fulfilment Expenses (FY25)",
+        "value": 73520000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Advertisements And Sales Promotion Expenses (FY25)",
+        "value": 643500000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 9390000000,
-    "value_high": 14085000000,
+    "value_low": 6062100000,
+    "value_high": 6062100000,
     "currency": "INR",
-    "period": "FY2025",
-    "tier": "3_modeled",
-    "derivation": "Modeled using a standard e-commerce marketing-to-revenue ratio of 10% to 15% applied to Meesho's FY25 operating revenue of ₹9,390 crore, consistent with IPO prospectus disclosures allocating ₹1,020 crore toward marketing initiatives.",
+    "period": "H1 FY2026",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed in IPO filings and interim statements: advertising and promotional expenses reached ₹606.21 crore in H1 FY26, representing 9.64% of total operating expenses.",
     "source": {
-      "name": "INDmoney",
-      "url": "https://www.indmoney.com/ipo/meesho-ipo",
-      "date": "2025-12-01"
+      "name": "Upstox",
+      "url": "https://upstox.com/ipo/meesho-limited-ipo",
+      "date": "2025-12-05"
     }
   },
   "trend_history": {
@@ -62,7 +73,7 @@
       },
       {
         "date": "2025-12-10",
-        "value": 162.5
+        "value": 170.09
       },
       {
         "date": "2025-12-16",
@@ -160,11 +171,11 @@
       },
       {
         "period": "FY2025",
-        "value": 93900000000
+        "value": 93899000000
       },
       {
         "period": "FY2026",
-        "value": 12626
+        "value": 126260000000
       },
       {
         "period": "FY25",
@@ -188,7 +199,7 @@
       },
       {
         "period": "Q2 FY2027",
-        "value": 4131.58
+        "value": 41315800000
       },
       {
         "period": "Q2 FY27 (Sep 2026)",
@@ -214,19 +225,19 @@
   },
   "business_updates": [
     {
-      "headline": "Meesho changes legal corporate entity name from Fashnear Technologies ahead of stock exchange listing",
-      "date": "2025-12-01",
+      "headline": "Meesho lists on NSE/BSE at a 46.4% premium over issue price following 79.02x subscription",
+      "date": "2025-12-10",
       "source": {
-        "name": "Medial",
-        "url": "https://medial.app/news/ipo-bound-meesho-to-change-indian-parent-entitys-name-from-fashnear-technologies-230119e4805e3"
+        "name": "Zero to IPO",
+        "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story"
       }
     },
     {
-      "headline": "Citi initiates Buy coverage on Meesho citing value-commerce market opportunities",
-      "date": "2026-06-23",
+      "headline": "Meesho completes acquisition of Kirana Club with 92.74% stake",
+      "date": "2026-11-01",
       "source": {
-        "name": "Univest",
-        "url": "https://univest.in/blogs/meesho-share-price-citi-buy-rating-june-23-2026"
+        "name": "Zero to IPO",
+        "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story"
       }
     }
   ]

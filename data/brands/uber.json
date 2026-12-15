@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a public standalone mobility and delivery platform providing ride-hailing, food delivery, and logistics services globally.",
-  "last_refreshed": "2026-12-13T18:19:32.874Z",
+  "description": "Uber Technologies Inc. is a publicly traded technology platform company providing ride-hailing, delivery, and mobility services worldwide.",
+  "last_refreshed": "2026-12-15T23:42:53.387Z",
   "stock": {
     "applicable": true,
-    "value": 60.37,
+    "value": 67.17,
     "currency": "USD",
-    "ticker": "UBER",
-    "as_of": "2026-12-11",
-    "note": "Closing price on NYSE",
+    "ticker": "NYSE:UBER",
+    "as_of": "2026-11-04",
+    "note": "Premarket share price reported on November 4, 2026",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 14770000000,
+    "value": 52000000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "StockStory",
-      "url": "https://stockstory.org/us/stocks/nyse/uber?partner=finviz",
-      "date": "2026-11-01"
+      "name": "Uber Net Worth 2026",
+      "url": "https://networth.com/companies/uber",
+      "date": "2026-00-00"
     }
   },
   "operating_profit": {
-    "value": 1447460000,
+    "value": 5570000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Trefis",
-      "url": "https://www.trefis.com/stock/uber/articles/625156/is-uber-stock-worth-more-than-its-competitors-after-its-fall/2026-11-16",
-      "date": "2026-11-16"
+      "name": "Uber Technologies (UBER) Earnings Analysis",
+      "url": "https://note.com/edger_signal/n/n22dc38583d39?hl=en",
+      "date": "2026-00-00"
     }
   },
   "expenses": {
@@ -42,23 +42,23 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 4520000000,
-    "value_high": 6780000000,
+    "value_low": 2600000000,
+    "value_high": 4160000000,
     "currency": "USD",
-    "period": "TTM 2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying a benchmark 8% to 12% sales and marketing spend ratio to Uber's reported trailing twelve-month revenue of $56.5 billion.",
-    "source": {
-      "name": "Walnut AI Investing App",
-      "url": "https://walnutinvest.com/stocks/uber",
-      "date": "2026-11-20"
-    }
+    "derivation": "Modeled by applying a platform/consumer tech category benchmark marketing ratio of 5% to 8% to Uber's reported FY2025 revenue of $52.0 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
       {
         "date": "2025-09-29",
         "value": 99.57
+      },
+      {
+        "date": "2025-10-01",
+        "value": 101
       },
       {
         "date": "2025-12-08",
@@ -75,6 +75,10 @@
       {
         "date": "2026-10-31",
         "value": 65.34
+      },
+      {
+        "date": "2026-11-04",
+        "value": 67.17
       },
       {
         "date": "2026-11-06",
@@ -148,7 +152,7 @@
       },
       {
         "period": "FY2025",
-        "value": 52020000000
+        "value": 52000000000
       },
       {
         "period": "Q1 2025",
@@ -172,7 +176,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 14770000000
+        "value": 14800000000
       },
       {
         "period": "Q4 2025",
@@ -182,19 +186,27 @@
   },
   "business_updates": [
     {
-      "headline": "Uber reports Q3 2026 gross bookings up 20% to $59.8 billion with record 215 million monthly active users",
-      "date": "2026-11-20",
+      "headline": "Uber reports Q3 2026 EPS of $0.88 on revenue of $14.8B, topping expectations",
+      "date": "2026-11-04",
       "source": {
-        "name": "Walnut AI Investing App",
-        "url": "https://walnutinvest.com/stocks/uber"
+        "name": "Investing.com",
+        "url": "https://www.investing.com/equities/uber-technologies-inc"
       }
     },
     {
-      "headline": "Uber shifts incentive dollars from riders to drivers to preserve driver supply",
-      "date": "2026-11-16",
+      "headline": "Uber advances platformer strategy for autonomous driving via partnerships with Waymo, WeRide, and Joby Aviation",
+      "date": "2026-00-00",
       "source": {
-        "name": "Trefis",
-        "url": "https://www.trefis.com/stock/uber/articles/625156/is-uber-stock-worth-more-than-its-competitors-after-its-fall/2026-11-16"
+        "name": "note.com",
+        "url": "https://note.com/edger_signal/n/n22dc38583d39?hl=en"
+      }
+    },
+    {
+      "headline": "Uber Q2 2026 gross bookings hit record high exceeding $58 billion",
+      "date": "2026-08-05",
+      "source": {
+        "name": "TickerBrief",
+        "url": "https://ticker-brief.com/stocks/uber/2026-08-05-earnings"
       }
     }
   ]

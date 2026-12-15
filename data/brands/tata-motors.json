@@ -1,29 +1,29 @@
 {
   "name": "Tata Motors",
   "slug": "tata-motors",
-  "parent": "Tata Group",
+  "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto",
-  "description": "Tata Motors Ltd. is a major Indian multinational automotive manufacturing company under the Tata Group, producing commercial and passenger vehicles.",
-  "last_refreshed": "2026-12-13T18:22:08.066Z",
+  "description": "Tata Motors Limited is a leading Indian multinational automotive manufacturing company producing commercial vehicles, passenger cars, and electric vehicles.",
+  "last_refreshed": "2026-12-15T23:45:19.669Z",
   "stock": {
     "applicable": true,
     "value": null,
     "currency": "INR",
     "ticker": "TATAMOTORS.NS",
     "as_of": "2026-12-12",
-    "note": "Listed on the National Stock Exchange of India (NSE).",
+    "note": "Listed on the National Stock Exchange of India (NSE) under TATAMOTORS.NS with a market capitalization of ₹98,208.39 crore as of December 2026.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 3500000000000,
+    "value": 3413690000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tata Motors Knowledge Base",
-      "url": "https://tavily.com/knowledge/company/aZ23s7vRWCxI",
-      "date": "2026"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022",
+      "date": "2026-12-12"
     }
   },
   "operating_profit": {
@@ -34,7 +34,7 @@
     "source": {
       "name": "Upstox",
       "url": "https://upstox.com/stocks/tata-motors-pass-veh-ltd-share-price/INE155A01022",
-      "date": "2026"
+      "date": "2026-12-12"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 35000000000,
-    "value_high": 70000000000,
+    "value_low": 34136900000,
+    "value_high": 68273800000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard 1.0% to 2.0% automotive OEM marketing-to-revenue ratio to Tata Motors' FY2026 consolidated revenue of ₹3.50 trillion INR.",
+    "derivation": "Modeled assuming standard automotive industry marketing intensity between 1.0% and 2.0% applied against Tata Motors' FY2026 consolidated revenue of ₹3,41,369 crore.",
     "source": null
   },
   "trend_history": {
@@ -168,11 +168,11 @@
       },
       {
         "period": "FY2025",
-        "value": 4370000000000
+        "value": 3715310000000
       },
       {
         "period": "FY2026",
-        "value": 3500000000000
+        "value": 3413690000000
       },
       {
         "period": "Mar 2025",
@@ -214,15 +214,15 @@
   },
   "business_updates": [
     {
-      "headline": "Tata Motors reported a standalone profit jump of 69.5% YoY to ₹2,406 crore in Q4 FY26",
-      "date": "2026",
+      "headline": "Tata Motors reported Q4 FY26 standalone profit jump of 69.56% YoY to ₹2,406 crore with total revenue from operations at ₹24,452 crore",
+      "date": "2026-05-15",
       "source": {
         "name": "Livemint",
         "url": "https://www.livemint.com/market/stock-market-news/tata-motors-q4-results-2026-tata-motors-cv-q4-results-profit-sales-dividend-key-takeaways-11778647224681.html"
       }
     },
     {
-      "headline": "Tata Motors reported revenue of ₹98,201 crore for Q2 FY2026–2027",
+      "headline": "Tata Motors Passenger Vehicles reported Q2 FY2026–2027 consolidated revenue of ₹98,201 crore",
       "date": "2026-12-12",
       "source": {
         "name": "Kotak Neo",

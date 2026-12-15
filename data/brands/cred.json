@@ -1,57 +1,68 @@
 {
   "name": "CRED",
   "slug": "cred",
-  "parent": "Dreamplug Technologies Pvt Ltd",
+  "parent": "Dreamplug Technologies Pvt. Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "CRED is an Indian fintech platform operated by Dreamplug Technologies Pvt. Ltd., offering credit card bill payment services, rewards, personal loans, and wealth management.",
-  "last_refreshed": "2026-12-12T18:53:43.001Z",
+  "description": "CRED is an Indian fintech platform offering credit card bill payments, rewards, personal lending, and wealth management, owned by Dreamplug Technologies Pvt. Ltd.",
+  "last_refreshed": "2026-12-15T23:41:22.666Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "CRED is an unlisted private company.",
+    "note": "CRED is an unlisted private company owned by Dreamplug Technologies Pvt. Ltd.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 27350000000,
+    "value": 2735,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "UnlistedCart",
-      "url": "https://unlistedcart.com/cred-dreamplug-technologies-unlisted-share-report",
-      "date": "unknown"
+      "name": "CapFinch",
+      "url": "https://www.capfinch.com/company-cred.html",
+      "date": "2026-10-23"
     }
   },
   "operating_profit": {
-    "value": -2980000000,
+    "value": -298,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
       "name": "UnlistedCart",
       "url": "https://unlistedcart.com/cred-dreamplug-technologies-unlisted-share-report",
-      "date": "unknown"
+      "date": "2026"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "FY25 Operating Loss",
+        "value": 298,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "FY25 Net Loss",
+        "value": 1457,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 400000000,
-    "value_high": 1200000000,
+    "value_low": 410,
+    "value_high": 684,
     "currency": "INR",
-    "period": "2020-2022",
-    "tier": "1_disclosed",
-    "derivation": "CRED committed ₹120 crore as an official IPL partner across three seasons from 2020 to 2022, averaging ₹40 crore per season.",
+    "period": "FY2025",
+    "tier": "3_modeled",
+    "derivation": "Modeled at 15-25% of FY25 operating revenue (₹2,735 crore), based on standard Indian fintech customer acquisition and brand marketing spend benchmarks.",
     "source": {
-      "name": "Nicodigital",
+      "name": "Nico Digital",
       "url": "https://www.nicodigital.com/marketing-strategy/cred-business-model",
-      "date": "unknown"
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -71,15 +82,15 @@
       },
       {
         "period": "FY2023",
-        "value": 14840000000
+        "value": 1484
       },
       {
         "period": "FY2024",
-        "value": 24730000000
+        "value": 2473
       },
       {
         "period": "FY2025",
-        "value": 27350000000
+        "value": 2735
       },
       {
         "period": "FY21",
@@ -93,27 +104,19 @@
   },
   "business_updates": [
     {
-      "headline": "Meta invests $900 million (₹8,550 crore) in Series H round at $4.5 billion valuation",
-      "date": "2026-06-01",
+      "headline": "Meta invests $900M in CRED at $4.5B valuation; founder Kunal Shah steps down to head WhatsApp",
+      "date": "2026-06",
       "source": {
         "name": "PrivoraCapital",
         "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
       }
     },
     {
-      "headline": "CRED founder Kunal Shah steps down to become global CEO of WhatsApp",
-      "date": "2026-06-01",
+      "headline": "CRED achieves first profitable quarter in Q4 FY26 (January-March 2026)",
+      "date": "2026-03",
       "source": {
         "name": "PrivoraCapital",
-        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
-      }
-    },
-    {
-      "headline": "CRED achieves first profitable quarter in January-March 2026",
-      "date": "2026-03-31",
-      "source": {
-        "name": "PrivoraCapital",
-        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
+        "url": "https://privoracapital.com/CRED-%28Dreamplug-Technologies-Private-Limited%29"
       }
     }
   ]

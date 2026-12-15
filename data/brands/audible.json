@@ -4,23 +4,27 @@
   "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "Audio Streaming",
-  "description": "Audible is an audio streaming and audiobook subscription service operating as a wholly owned subsidiary of Amazon.com, Inc.",
-  "last_refreshed": "2026-12-13T18:25:21.306Z",
+  "description": "Audible is an audiobook and spoken-word digital media service operating as a wholly owned subsidiary of Amazon.",
+  "last_refreshed": "2026-12-15T23:48:35.936Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
+    "ticker": null,
     "as_of": null,
-    "note": "Audible is a wholly owned subsidiary of Amazon.com, Inc. (NASDAQ: AMZN) and is not independently listed.",
+    "note": "Reflects parent company Amazon (NASDAQ: AMZN); Audible is not independently traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": null,
+    "value": 1500000000,
     "currency": "USD",
     "period": "FY2025",
-    "confidence": "not_found",
-    "source": null
+    "confidence": "press_estimate",
+    "source": {
+      "name": "Sig.ai",
+      "url": "https://geo.sig.ai/brands/audible",
+      "date": "2026"
+    }
   },
   "operating_profit": {
     "value": null,
@@ -34,41 +38,46 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 50000000,
-    "value_high": 150000000,
+    "value_low": 150000000,
+    "value_high": 225000000,
     "currency": "USD",
     "period": "FY2025",
-    "tier": "4_triangulated",
-    "derivation": "Audible's advertising spend is consolidated within parent company Amazon.com, Inc. and not disclosed separately. The annual ad spend is estimated at $50M–$150M based on audio streaming benchmark spend ratios and Audible's estimated 60%–65% share of the U.S. audiobook market.",
-    "source": null
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying a standard audio subscription industry benchmark of 10% to 15% marketing spend to Audible's estimated annual revenue of $1.5 billion.",
+    "source": {
+      "name": "FourWeekMBA",
+      "url": "https://fourweekmba.com/audible-business-model",
+      "date": "2026"
+    }
   },
   "trend_history": {
     "stock": [],
-    "revenue": []
+    "revenue": [
+      {
+        "period": "2020",
+        "value": 850000000
+      },
+      {
+        "period": "2025",
+        "value": 1500000000
+      }
+    ]
   },
   "business_updates": [
     {
-      "headline": "Amazon Ads launches Sponsored Products audiobook ads on Audible in open beta in the US",
-      "date": "2026-11-09",
+      "headline": "Amazon Subscription Services segment, containing Audible, posted Q3 2026 revenue of $14.006 billion (+11% YoY)",
+      "date": "2026",
       "source": {
-        "name": "PPC Land",
-        "url": "https://ppc.land/amazon-puts-sponsored-products-ads-inside-audible-free-during-beta"
+        "name": "Market.us",
+        "url": "https://market.us/press-release/top-8-audiobook-leaders-redefining-modern-storytelling"
       }
     },
     {
-      "headline": "Audible launches a new royalty model for publishers",
-      "date": "2026-10-01",
+      "headline": "Audible recorded nearly 6 billion listening hours in 2025 following a decade of rapid international member expansion",
+      "date": "2025",
       "source": {
-        "name": "Good e-Reader",
-        "url": "https://goodereader.com/blog/audiobooks/audible-is-launching-a-new-royalty-model-for-publishers"
-      }
-    },
-    {
-      "headline": "Amazon opens Audible Story House concept to showcase audio subscriptions",
-      "date": "2026-10-01",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-opens-audible-story-house-091556398.html"
+        "name": "Market.us",
+        "url": "https://market.us/press-release/top-8-audiobook-leaders-redefining-modern-storytelling"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a standalone public audio streaming provider offering music, podcasts, and audiobooks worldwide.",
-  "last_refreshed": "2026-12-13T18:23:03.144Z",
+  "description": "Spotify Technology S.A. is a global audio streaming platform offering music, podcasts, and audiobooks.",
+  "last_refreshed": "2026-12-15T23:46:12.394Z",
   "stock": {
     "applicable": true,
-    "value": 616.46,
+    "value": 590.23,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": "2026-11-25",
-    "note": "Reflects Spotify Technology S.A. share price on NYSE.",
+    "as_of": "2026-11-20",
+    "note": "Closing price on November 20, 2026",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "AKKA",
-      "url": "https://www.akka.app/post/spotify-stock",
-      "date": "2026-10-22"
+      "name": "TickerSpark",
+      "url": "https://tickerspark.ai/research/spot",
+      "date": "2026-11-20"
     }
   },
   "operating_profit": {
@@ -32,26 +32,47 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "AKKA",
-      "url": "https://www.akka.app/post/spotify-stock",
-      "date": "2026-10-22"
+      "name": "TickerSpark",
+      "url": "https://tickerspark.ai/research/spot",
+      "date": "2026-11-20"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Cost of revenue",
+        "value": 3038000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Sales and marketing",
+        "value": 342000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Research and development",
+        "value": 331000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "General and administrative",
+        "value": 107000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1881000000,
-    "value_high": 2257000000,
+    "value_low": 342000000,
+    "value_high": 342000000,
     "currency": "EUR",
-    "period": "TTM 2026",
-    "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard digital consumer subscription platform marketing-to-revenue benchmark of 10% to 12% against Spotify's reported trailing twelve-month revenue of €18.81 billion.",
+    "period": "Q1 2026",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed as Sales and marketing line-item expense of €342 million in Spotify Technology S.A. Form 6-K filing for Q1 2026.",
     "source": {
-      "name": "INDmoney",
-      "url": "https://www.indmoney.com/blog/us-stocks/spotify-wrapped-spot-stock-analysis",
-      "date": "2026-10-22"
+      "name": "StockTitan SPOT SEC Filing Form 6-K",
+      "url": "https://www.stocktitan.net/sec-filings/SPOT/6-k-spotify-technology-s-a-current-report-foreign-issuer-a1761adf2124.html",
+      "date": "2026-03-31"
     }
   },
   "trend_history": {
@@ -127,6 +148,10 @@
       {
         "date": "2026-11-12",
         "value": 598.51
+      },
+      {
+        "date": "2026-11-20",
+        "value": 590.23
       },
       {
         "date": "2026-11-21",
@@ -212,7 +237,7 @@
       },
       {
         "period": "FY2025",
-        "value": 17190000000
+        "value": 17186000000
       },
       {
         "period": "FY2025 S&M",
@@ -220,11 +245,11 @@
       },
       {
         "period": "Q1 2026",
-        "value": 4500000000
+        "value": 4533000000
       },
       {
         "period": "Q2 2026",
-        "value": 4777000000
+        "value": 4780000000
       },
       {
         "period": "Q3 2025",
@@ -242,19 +267,19 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify Reports Q3 2026 Revenue of €4.969 Billion and Operating Income of €672 Million",
-      "date": "2026-10-22",
+      "headline": "Spotify reports Q3 2026 revenue of €4.97 billion and operating profit of €672 million with 306 million premium subscribers",
+      "date": "2026-11-20",
       "source": {
-        "name": "AKKA",
-        "url": "https://www.akka.app/post/spotify-stock"
+        "name": "TickerSpark",
+        "url": "https://tickerspark.ai/research/spot"
       }
     },
     {
-      "headline": "Spotify Reaches Milestone of 300 Million Paying Premium Subscribers",
-      "date": "2026-07-01",
+      "headline": "Spotify expands audiobooks offering and renews podcast licensing agreement with Joe Rogan",
+      "date": "2026-10-15",
       "source": {
-        "name": "Charged Alpha / YouTube",
-        "url": "https://www.youtube.com/watch?v=sJzUsGn5k9M"
+        "name": "Walnut AI Investing App",
+        "url": "https://walnutinvest.com/stocks/spot"
       }
     }
   ]

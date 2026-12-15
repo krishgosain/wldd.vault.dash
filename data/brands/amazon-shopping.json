@@ -1,18 +1,18 @@
 {
   "name": "Amazon Shopping",
   "slug": "amazon-shopping",
-  "parent": "Amazon.com, Inc.",
+  "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the flagship e-commerce and retail marketplace brand operated by publicly listed Amazon.com, Inc.",
-  "last_refreshed": "2026-12-13T18:26:45.649Z",
+  "description": "Amazon Shopping is the retail e-commerce platform and online store division of parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-12-15T23:49:28.087Z",
   "stock": {
     "applicable": false,
-    "value": 252.29,
+    "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
-    "as_of": "2026-11-24",
-    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping as a distinct listing.",
+    "ticker": null,
+    "as_of": null,
+    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,21 +21,17 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Gotrade",
+      "name": "Gotrade / Amazon Form 10-Q",
       "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast",
       "date": "2026-10-29"
     }
   },
   "operating_profit": {
-    "value": 28100000000,
+    "value": null,
     "currency": "USD",
     "period": "Q3 2026",
-    "confidence": "disclosed",
-    "source": {
-      "name": "Admiral Markets",
-      "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest",
-      "date": "2026-10-29"
-    }
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [],
@@ -43,11 +39,11 @@
   },
   "marketing_spend": {
     "value_low": 3425000000,
-    "value_high": 4795000000,
+    "value_high": 5480000000,
     "currency": "USD",
     "period": "Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying a standard e-commerce marketing-to-sales ratio of 5% to 7% against Amazon's reported Q3 2026 online store sales of $68.5 billion.",
+    "derivation": "Modeled using an industry standard e-commerce marketing spend ratio of 5% to 8% applied to Amazon Shopping's Q3 2026 online store revenue of $68.5 billion.",
     "source": null
   },
   "trend_history": {
@@ -168,7 +164,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 201900000000
+        "value": 201940000000
       },
       {
         "period": "Q4 2025",
@@ -178,15 +174,15 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon Reports Q3 2026 Net Sales of $201.9 Billion and Record 13.9% Operating Margin",
+      "headline": "Amazon Reports Q3 2026 Net Sales of $201.9 Billion and Operating Income of $28.1 Billion",
       "date": "2026-10-29",
       "source": {
-        "name": "Admiral Markets",
-        "url": "https://admiralmarkets.com/education/articles/shares/ecommerce-stocks-invest"
+        "name": "Gotrade",
+        "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast"
       }
     },
     {
-      "headline": "Amazon Online Stores Net $68.5 Billion and Third-Party Seller Services Reach $46.5 Billion in Q3 2026",
+      "headline": "Amazon Online Stores Segment Revenue Reaches $68.5 Billion in Q3 2026",
       "date": "2026-10-29",
       "source": {
         "name": "Gotrade",

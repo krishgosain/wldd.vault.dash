@@ -4,15 +4,15 @@
   "parent": "Hector Beverages Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "F&B",
-  "description": "Paper Boat is an Indian beverage and food brand owned by Hector Beverages Pvt Ltd, known for its traditional Indian drinks and packaged snacks.",
-  "last_refreshed": "2026-12-14T19:57:58.071Z",
+  "description": "Paper Boat is an Indian non-alcoholic beverage brand specializing in traditional Indian drinks and juices, owned by Hector Beverages Pvt Ltd.",
+  "last_refreshed": "2026-12-15T23:51:24.363Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects a privately held entity registered in India; no standalone public ticker.",
+    "note": "Private unlisted entity (Hector Beverages Pvt Ltd)",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -73,7 +73,7 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed as advertising and promotional expenditure of ₹28 crore in Hector Beverages' annual financial statements filed with the Registrar of Companies (RoC) for FY26.",
+    "derivation": "Disclosed advertising and promotional expenditure of ₹28 crore in Hector Beverages' annual financial statements filed with the Registrar of Companies (RoC) for FY26.",
     "source": {
       "name": "Entrackr",
       "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
@@ -115,7 +115,7 @@
   },
   "business_updates": [
     {
-      "headline": "Hector Beverages posts ₹760 crore revenue in FY26 as net profit falls 96% to ₹2 crore amid rising cost pressures",
+      "headline": "Paper Boat parent Hector Beverages reports ₹760 crore revenue in FY26 as net profit falls 96%",
       "date": "2026-08-08",
       "source": {
         "name": "Entrackr",
@@ -123,11 +123,11 @@
       }
     },
     {
-      "headline": "Paper Boat mix shifts toward traded goods, accounting for 75% of FY26 revenue at ₹574 crore",
+      "headline": "Hector Beverages shifts toward traded goods model as spending on advertising jumps 55.6%",
       "date": "2026-08-08",
       "source": {
-        "name": "Zane Marketing",
-        "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline"
+        "name": "MitchelLake",
+        "url": "https://mitchellake.com/intelligence/wire/hector-beverages-restructuring-2026-08-08"
       }
     }
   ]
