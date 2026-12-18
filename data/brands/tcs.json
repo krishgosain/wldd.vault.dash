@@ -4,37 +4,37 @@
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is an Indian multinational IT services, consulting, and business solutions company operating as a major publicly traded subsidiary of the Tata Group.",
-  "last_refreshed": "2026-12-14T20:02:02.684Z",
+  "description": "Tata Consultancy Services (TCS) is an Indian multinational IT services and consulting company operating as a publicly listed flagship subsidiary of the Tata Group.",
+  "last_refreshed": "2026-12-18T10:08:11.703Z",
   "stock": {
     "applicable": true,
-    "value": null,
+    "value": 2562.1,
     "currency": "INR",
     "ticker": "TCS.NS",
-    "as_of": null,
-    "note": "Public standalone IT company listed on the National Stock Exchange of India (TCS.NS) and Bombay Stock Exchange (532540).",
+    "as_of": "2026-12-16",
+    "note": "Closing stock price on NSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 2670210000000,
+    "value": 2714230000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tata Consultancy Services (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
-      "date": "2026"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/tata-consultancy-serv-lt-share-price",
+      "date": "2026-12-16"
     }
   },
   "operating_profit": {
-    "value": 656110000000,
+    "value": 654870000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tata Consultancy Services (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
-      "date": "2026"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/tata-consultancy-serv-lt-share-price",
+      "date": "2026-12-16"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 13351050000,
-    "value_high": 26702100000,
+    "value_low": 13571150000,
+    "value_high": 27142300000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an industry-standard 0.5% to 1.0% marketing-to-revenue ratio for large enterprise B2B IT services exporters, applied to TCS's FY2026 total revenue of ₹267,021 crore.",
+    "derivation": "Modeled as 0.5%–1.0% of total FY26 revenue (₹2,71,423 crore), which represents the standard marketing-to-revenue expenditure ratio for large global IT services enterprises.",
     "source": null
   },
   "trend_history": {
@@ -55,6 +55,14 @@
       {
         "date": "2026",
         "value": 2075.25
+      },
+      {
+        "date": "2026-02-03",
+        "value": 3350
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1976.8
       },
       {
         "date": "2026-07-09",
@@ -147,6 +155,10 @@
       {
         "date": "2026-12-04",
         "value": 2075.25
+      },
+      {
+        "date": "2026-12-16",
+        "value": 2562.1
       }
     ],
     "revenue": [
@@ -180,11 +192,11 @@
       },
       {
         "period": "FY2025",
-        "value": 2553240000000
+        "value": 2592860000000
       },
       {
         "period": "FY2026",
-        "value": 2670210000000
+        "value": 2714230000000
       },
       {
         "period": "Jun 2026",
@@ -238,19 +250,19 @@
   },
   "business_updates": [
     {
-      "headline": "TCS Q4 FY26 Net Profit jumps 12% YoY to ₹13,718 crore, revenue up 9.6% to ₹70,698 crore",
-      "date": "2026-04-09",
+      "headline": "TCS Q2 FY27 AI revenue reaches $3.1 billion, exceeding 10% of total revenue for the first time",
+      "date": "2026-10-08",
       "source": {
-        "name": "Livemint",
-        "url": "https://www.livemint.com/market/stock-market-news/tcs-q4-results-2026-live-tcs-share-price-tcs-q4-earnings-tcs-revenue-tata-consultancy-services-q4-results-9-april-2026/amp-11775717018587.html"
+        "name": "Investing.com",
+        "url": "https://www.investing.com/equities/tata-consultancy-services"
       }
     },
     {
-      "headline": "TCS workforce reaches 593,798 employees following sequential net addition of over 9,200 professionals",
-      "date": "2026-07-01",
+      "headline": "TCS reports Q2 FY27 revenue of ₹73,188 crore, up 11.2% YoY",
+      "date": "2026-10-08",
       "source": {
-        "name": "LinkedIn",
-        "url": "https://www.linkedin.com/posts/fakhrealam01_tcs-tcsstock-tataconsultancyservices-activity-7514288262060888065-BcjO"
+        "name": "ShareBazarDaily",
+        "url": "https://sharebazardaily.com/tcs-share-price-target"
       }
     }
   ]

@@ -4,76 +4,65 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "E-commerce",
-  "description": "Meesho is an Indian e-commerce marketplace platform operating an asset-light online retail model.",
-  "last_refreshed": "2026-12-15T23:41:51.296Z",
+  "description": "Meesho is an Indian e-commerce marketplace targeting price-sensitive consumers in Tier 2-4 cities through a zero-commission model.",
+  "last_refreshed": "2026-12-18T10:26:01.707Z",
   "stock": {
     "applicable": true,
-    "value": 274.75,
+    "value": 275.75,
     "currency": "INR",
     "ticker": "MEESHO.NS",
-    "as_of": "2026-12-08",
-    "note": "Listed on NSE/BSE on December 10, 2025",
+    "as_of": "2026-12-07",
+    "note": "Listed on NSE/BSE following December 2025 IPO (formerly Fashnear Technologies Pvt Ltd)",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 126260000000,
-    "currency": "INR",
-    "period": "FY2026",
+    "value": 4259,
+    "currency": "INR Cr",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Zero to IPO",
-      "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story",
-      "date": "2026-12-08"
+      "name": "Kotak Neo",
+      "url": "http://www.kotakneo.com/stocks/meesho-share-price",
+      "date": "2026-12-07"
     }
   },
   "operating_profit": {
-    "value": -13580000000,
-    "currency": "INR",
-    "period": "FY2026",
+    "value": -132.45,
+    "currency": "INR Cr",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Zero to IPO",
-      "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story",
-      "date": "2026-12-08"
+      "name": "Kotak Neo",
+      "url": "http://www.kotakneo.com/stocks/meesho-share-price",
+      "date": "2026-12-07"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Logistics and Fulfilment Expenses (FY25)",
-        "value": 73520000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Advertisements And Sales Promotion Expenses (FY25)",
-        "value": 643500000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 6062100000,
-    "value_high": 6062100000,
-    "currency": "INR",
-    "period": "H1 FY2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed in IPO filings and interim statements: advertising and promotional expenses reached ₹606.21 crore in H1 FY26, representing 9.64% of total operating expenses.",
-    "source": {
-      "name": "Upstox",
-      "url": "https://upstox.com/ipo/meesho-limited-ipo",
-      "date": "2025-12-05"
-    }
+    "value_low": 638.85,
+    "value_high": 851.8,
+    "currency": "INR Cr",
+    "period": "Q2 FY2027",
+    "tier": "3_modeled",
+    "derivation": "Estimated marketing spend calculated by applying a typical e-commerce industry benchmark ratio of 15% to 20% of revenue to Meesho's Q2 FY2027 reported revenue of ₹4,259.00 crore.",
+    "source": null
   },
   "trend_history": {
     "stock": [
+      {
+        "date": "2025-12-05",
+        "value": 111
+      },
       {
         "date": "2025-12-09",
         "value": 111
       },
       {
         "date": "2025-12-10",
-        "value": 170.09
+        "value": 162.5
       },
       {
         "date": "2025-12-16",
@@ -144,12 +133,20 @@
         "value": 258.44
       },
       {
+        "date": "2026-11-30",
+        "value": 168.4
+      },
+      {
         "date": "2026-12-01",
         "value": 263.6
       },
       {
         "date": "2026-12-02",
         "value": 258.7
+      },
+      {
+        "date": "2026-12-07",
+        "value": 275.75
       },
       {
         "date": "2026-12-08",
@@ -163,15 +160,15 @@
       },
       {
         "period": "FY2023",
-        "value": 5733.73
+        "value": 5734.52
       },
       {
         "period": "FY2024",
-        "value": 76150000000
+        "value": 7614.95
       },
       {
         "period": "FY2025",
-        "value": 93899000000
+        "value": 9387.55
       },
       {
         "period": "FY2026",
@@ -199,7 +196,7 @@
       },
       {
         "period": "Q2 FY2027",
-        "value": 41315800000
+        "value": 4259
       },
       {
         "period": "Q2 FY27 (Sep 2026)",
@@ -225,19 +222,35 @@
   },
   "business_updates": [
     {
-      "headline": "Meesho lists on NSE/BSE at a 46.4% premium over issue price following 79.02x subscription",
-      "date": "2025-12-10",
+      "headline": "Meesho stock hits fresh record high of ₹275.75, gaining nearly 150% from IPO price",
+      "date": "2026-12-07",
       "source": {
-        "name": "Zero to IPO",
-        "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story"
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/stocks/meesho-share-price-hits-fresh-record-high-before-paring-gains-rises-nearly-150-percent-from-ipo-issue-price"
       }
     },
     {
-      "headline": "Meesho completes acquisition of Kirana Club with 92.74% stake",
-      "date": "2026-11-01",
+      "headline": "Fidelity sells ₹988 crore stake via block deal after lock-in expiry while Jefferies initiates Buy rating",
+      "date": "2026-11-30",
       "source": {
-        "name": "Zero to IPO",
-        "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story"
+        "name": "Univest",
+        "url": "https://univest.in/blogs/meesho-share-price-fidelity-block-deal-jefferies"
+      }
+    },
+    {
+      "headline": "Valmo Transportation Private Limited incorporated as wholly owned subsidiary",
+      "date": "2026-01-12",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "http://www.kotakneo.com/stocks/meesho-share-price"
+      }
+    },
+    {
+      "headline": "Meesho completes ₹5,421 crore IPO and lists on Indian exchanges",
+      "date": "2025-12-05",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "http://www.kotakneo.com/stocks/meesho-share-price"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": "Kiranakart Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Quick Commerce",
-  "description": "Zepto is an Indian quick commerce 10-minute grocery delivery platform owned by Kiranakart Technologies Pvt Ltd (renamed Zepto Ltd).",
-  "last_refreshed": "2026-12-14T20:04:41.340Z",
+  "description": "Zepto is an Indian quick-commerce company operating 10-minute grocery and essentials delivery, owned by Kiranakart Technologies Pvt Ltd (renamed Zepto Limited).",
+  "last_refreshed": "2026-12-18T10:12:36.298Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Zepto is an unlisted private company that has filed draft red herring prospectus (DRHP) papers for an upcoming IPO.",
+    "note": "Zepto is an unlisted private entity preparing for an IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Storyboard18",
-      "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm",
-      "date": ""
+      "name": "India Marketing",
+      "url": "https://india-marketing.jp/en/india-company/zepto",
+      "date": "2026-05-01"
     }
   },
   "operating_profit": {
@@ -32,32 +32,37 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "buyunlistedshares.com",
-      "url": "https://buyunlistedshares.com/unlisted-shares/zepto-unlisted-shares",
-      "date": ""
+      "name": "Inc42",
+      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
+      "date": "2026-06-10"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Advertising and promotional expenses",
-        "value": 1389.1,
+        "label": "Advertising Expense",
+        "value": 1389.12,
         "confidence": "disclosed"
+      },
+      {
+        "label": "Other Operating Expenditure",
+        "value": 27637.63,
+        "confidence": "modeled"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1389.1,
-    "value_high": 1389.1,
+    "value_low": 1389.12,
+    "value_high": 1389.12,
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in Zepto's Updated Draft Red Herring Prospectus (UDRHP) as advertising and promotional expenses of ₹1,389.1 crore in FY26.",
+    "derivation": "Disclosed advertising expense of ₹1,389.12 crore for FY2026 reported in updated DRHP filings.",
     "source": {
-      "name": "Storyboard18",
-      "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm",
-      "date": ""
+      "name": "Inc42",
+      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
+      "date": "2026-06-10"
     }
   },
   "trend_history": {
@@ -73,7 +78,7 @@
       },
       {
         "period": "FY2025",
-        "value": 11109.94
+        "value": 11110
       },
       {
         "period": "FY2026",
@@ -83,19 +88,19 @@
   },
   "business_updates": [
     {
-      "headline": "Zepto ad revenue surges 151% to ₹1,636 crore in FY26, surpassing its marketing spend",
-      "date": "2026",
+      "headline": "Zepto filed DRHP with SEBI targeting an ₹8,010 crore IPO",
+      "date": "2026-06-08",
       "source": {
-        "name": "Moneycontrol",
-        "url": "https://www.moneycontrol.com/news/business/startup/ipo-bound-zepto-s-ad-revenue-crosses-rs-1-600-crore-in-fy26-as-brands-ramp-up-quick-commerce-spending-13945110.html"
+        "name": "BuyUnlistedShares",
+        "url": "https://buyunlistedshares.com/unlisted-shares/zepto-unlisted-shares"
       }
     },
     {
-      "headline": "Zepto files updated IPO papers with SEBI targeting total issue size between ₹11,000 crore and ₹12,000 crore",
-      "date": "2026",
+      "headline": "Zepto received SEBI observation letter following confidential IPO filing",
+      "date": "2026-05-01",
       "source": {
-        "name": "Storyboard18",
-        "url": "https://www.storyboard18.com/brand-marketing/zepto-ad-revenue-surpasses-marketing-spend-as-ipo-bound-firm-doubles-sales-ws-l-101121.htm"
+        "name": "India Marketing",
+        "url": "https://india-marketing.jp/en/india-company/zepto"
       }
     }
   ]

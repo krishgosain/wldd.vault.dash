@@ -4,15 +4,15 @@
   "parent": "Imagine Marketing Ltd.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "boAt is an Indian consumer electronics brand specializing in audio products and wearables, owned by Imagine Marketing Limited.",
-  "last_refreshed": "2026-12-14T20:07:34.121Z",
+  "description": "boAt is an Indian consumer audio and wearables brand owned by pre-IPO entity Imagine Marketing Limited.",
+  "last_refreshed": "2026-12-18T10:17:35.512Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Imagine Marketing Limited is an unlisted private company preparing for an IPO.",
+    "note": "Imagine Marketing Limited is currently unlisted and has filed an Updated Draft Red Herring Prospectus (UDRHP) for a planned IPO.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -22,24 +22,30 @@
     "confidence": "disclosed",
     "source": {
       "name": "Business Standard",
-      "url": "https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html",
+      "url": "https://home.turangga.workers.dev/read-https-www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html",
       "date": "2026-08-26"
     }
   },
   "operating_profit": {
-    "value": 845000000,
+    "value": 1175000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Business Standard",
-      "url": "https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html",
-      "date": "2026-08-26"
+      "name": "unlistedcart.com",
+      "url": "https://unlistedcart.com/boat-imagine-marketing-limited",
+      "date": "2026-12-04"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Advertising and marketing spend (FY2023)",
+        "value": 4280000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
     "value_low": 4280000000,
@@ -47,9 +53,9 @@
     "currency": "INR",
     "period": "FY2023",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in company DRHP filings cited in research notes that advertising and marketing spending reached ₹428 crore in FY23 (up from ₹99 crore in FY22).",
+    "derivation": "Disclosed in parent Imagine Marketing Limited's financial disclosures reported by ShareSaathi, showing FY23 advertising and marketing spend at ₹428 crore.",
     "source": {
-      "name": "ShareSaathi Research",
+      "name": "ShareSaathi",
       "url": "https://sharesaathi.com/blogs/boat-ipo-2026-27-status-is-imagine-marketing-listed-when-will-boat-list",
       "date": "2026-12-04"
     }
@@ -85,19 +91,19 @@
   },
   "business_updates": [
     {
+      "headline": "boAt parent company Imagine Marketing files ₹1,500 Cr UDRHP for IPO",
+      "date": "2025-10-29",
+      "source": {
+        "name": "Indian Retailer",
+        "url": "https://indianretailer.com/news/boat-parent-company-imagine-marketing-files-rs-1500-cr-ipo-sebi"
+      }
+    },
+    {
       "headline": "boAt FY26 net profit rises 38% to ₹84.5 crore as wearables turn profitable",
       "date": "2026-08-26",
       "source": {
         "name": "Business Standard",
-        "url": "https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html"
-      }
-    },
-    {
-      "headline": "boAt parent Imagine Marketing files updated DRHP for IPO",
-      "date": "2025-10-01",
-      "source": {
-        "name": "Equity Unlisted",
-        "url": "https://equityunlisted.com/boat-pre-ipo-unlisted-shares-2026-profit-path-to-%E2%82%B92000-crore-listing"
+        "url": "https://home.turangga.workers.dev/read-https-www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html"
       }
     }
   ]

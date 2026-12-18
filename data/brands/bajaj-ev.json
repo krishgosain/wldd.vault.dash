@@ -4,57 +4,47 @@
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
   "category": "Auto / EV",
-  "description": "Bajaj EV is the electric vehicle division of public parent Bajaj Auto Ltd., manufacturing electric two-wheelers like the Chetak e-scooter and electric three-wheelers.",
-  "last_refreshed": "2026-12-14T19:58:27.287Z",
+  "description": "Bajaj EV is the electric vehicle division of listed two- and three-wheeler manufacturer Bajaj Auto Ltd., producing electric two-wheelers (Chetak) and commercial electric three-wheelers.",
+  "last_refreshed": "2026-12-18T10:00:29.152Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Bajaj EV is a division of Bajaj Auto Ltd. (NSE: BAJAJ-AUTO). Stock details reflect the parent company.",
+    "note": "Bajaj EV is a business unit of listed parent Bajaj Auto Ltd. (NSE: BAJAJ-AUTO).",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 47170000000,
+    "value": 55000000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "H1 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Zerodha / Reuters",
-      "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO",
-      "date": "2026-07-22"
+      "name": "Market News & Analysis",
+      "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse",
+      "date": "2026-12-11"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "H1 FY2027",
     "confidence": "not_found",
     "source": null
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "EV Capex and R&D Allocation",
-        "value": 7000000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 943400000,
-    "value_high": 1886800000,
+    "value_low": 3300000000,
+    "value_high": 5500000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2027 (Annualized)",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard 2% to 4% marketing-to-revenue ratio for the Indian auto/EV sector applied to Bajaj EV unit's FY2026 revenue of ₹47.17 billion (₹4,717 crore).",
-    "source": {
-      "name": "Zerodha / Reuters",
-      "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO",
-      "date": "2026-07-22"
-    }
+    "derivation": "Modeled by applying an auto category benchmark of 3% to 5% of revenue against Bajaj EV's estimated annualized revenue of ₹11,000 crore (extrapolated from reported H1 EV revenue of ₹5,500 crore).",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -161,6 +151,10 @@
         "value": 47170000000
       },
       {
+        "period": "H1 FY2027",
+        "value": 55000000000
+      },
+      {
         "period": "Jun 2026",
         "value": 223766900000
       },
@@ -176,19 +170,19 @@
   },
   "business_updates": [
     {
-      "headline": "Bajaj Auto plans to launch electric motorcycles in FY2028 and expand Chetak EV production",
-      "date": "2026-07-22",
+      "headline": "Bajaj Auto reports H1 EV revenue of ~₹5,500 crore, representing roughly 34% of domestic revenue",
+      "date": "2026-12-11",
       "source": {
-        "name": "Zerodha / Reuters",
-        "url": "https://zerodha.com/markets/stocks/NSE/BAJAJ-AUTO"
+        "name": "Market News & Analysis",
+        "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse"
       }
     },
     {
-      "headline": "Bajaj Auto allocates over 60% of FY2026 capex (approx. ₹700 crore) to EV R&D and new product launches",
-      "date": "2026-05-01",
+      "headline": "Combined EV two-wheeler and three-wheeler sales volume approaches 2 lakh units in Q2",
+      "date": "2026-12-11",
       "source": {
-        "name": "YouTube / Bajaj Auto Stock Analysis 2026",
-        "url": "https://www.youtube.com/watch?v=pCGXcJ5nOs8"
+        "name": "Market News & Analysis",
+        "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse"
       }
     }
   ]

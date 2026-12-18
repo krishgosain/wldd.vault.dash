@@ -1,33 +1,33 @@
 {
   "name": "CRED",
   "slug": "cred",
-  "parent": "Dreamplug Technologies Pvt. Ltd.",
+  "parent": "Dreamplug Technologies Private Limited",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "CRED is an Indian fintech platform offering credit card bill payments, rewards, personal lending, and wealth management, owned by Dreamplug Technologies Pvt. Ltd.",
-  "last_refreshed": "2026-12-15T23:41:22.666Z",
+  "description": "CRED is an Indian members-only fintech platform operated by Dreamplug Technologies Private Limited offering credit card bill payments, lending, rewards, and wealth management services.",
+  "last_refreshed": "2026-12-18T10:23:44.151Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "CRED is an unlisted private company owned by Dreamplug Technologies Pvt. Ltd.",
+    "note": "Unlisted private company",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 2735,
+    "value": 27350000000,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "CapFinch",
-      "url": "https://www.capfinch.com/company-cred.html",
-      "date": "2026-10-23"
+      "name": "UnlistedCart",
+      "url": "https://unlistedcart.com/cred-dreamplug-technologies-unlisted-share-report",
+      "date": "2026"
     }
   },
   "operating_profit": {
-    "value": -298,
+    "value": -2980000000,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
@@ -38,32 +38,17 @@
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "FY25 Operating Loss",
-        "value": 298,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "FY25 Net Loss",
-        "value": 1457,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 410,
-    "value_high": 684,
+    "value_low": 5470000000,
+    "value_high": 8200000000,
     "currency": "INR",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled at 15-25% of FY25 operating revenue (₹2,735 crore), based on standard Indian fintech customer acquisition and brand marketing spend benchmarks.",
-    "source": {
-      "name": "Nico Digital",
-      "url": "https://www.nicodigital.com/marketing-strategy/cred-business-model",
-      "date": "2026"
-    }
+    "derivation": "Modeled using a standard consumer fintech marketing-to-revenue ratio benchmark of 20% to 30% applied against CRED's reported FY25 operating revenue of ₹2,735 crore.",
+    "source": null
   },
   "trend_history": {
     "stock": [],
@@ -82,15 +67,15 @@
       },
       {
         "period": "FY2023",
-        "value": 1484
+        "value": 14840000000
       },
       {
         "period": "FY2024",
-        "value": 2473
+        "value": 24730000000
       },
       {
         "period": "FY2025",
-        "value": 2735
+        "value": 27350000000
       },
       {
         "period": "FY21",
@@ -104,7 +89,7 @@
   },
   "business_updates": [
     {
-      "headline": "Meta invests $900M in CRED at $4.5B valuation; founder Kunal Shah steps down to head WhatsApp",
+      "headline": "Meta led a $900 million Series H funding round in CRED, valuing the fintech firm at $4.5 billion.",
       "date": "2026-06",
       "source": {
         "name": "PrivoraCapital",
@@ -112,11 +97,11 @@
       }
     },
     {
-      "headline": "CRED achieves first profitable quarter in Q4 FY26 (January-March 2026)",
-      "date": "2026-03",
+      "headline": "Founder Kunal Shah stepped down as CEO of CRED to join WhatsApp as Global CEO.",
+      "date": "2026-06",
       "source": {
         "name": "PrivoraCapital",
-        "url": "https://privoracapital.com/CRED-%28Dreamplug-Technologies-Private-Limited%29"
+        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
       }
     }
   ]

@@ -4,15 +4,15 @@
   "parent": "FSN E-Commerce Ventures Ltd.",
   "entity_type": "public_standalone",
   "category": "E-commerce / Beauty",
-  "description": "Nykaa is an Indian beauty, personal care, and lifestyle e-commerce and retail platform operated by listed parent FSN E-Commerce Ventures Ltd.",
-  "last_refreshed": "2026-12-14T20:07:11.087Z",
+  "description": "Nykaa is an Indian e-commerce and omnichannel retail platform specializing in beauty, wellness, and fashion, operated by parent entity FSN E-Commerce Ventures Ltd.",
+  "last_refreshed": "2026-12-18T10:16:03.486Z",
   "stock": {
     "applicable": true,
-    "value": 265.2,
+    "value": 376.5,
     "currency": "INR",
     "ticker": "NYKAA.NS",
-    "as_of": "2026-11-10",
-    "note": "Reflects parent company FSN E-Commerce Ventures Ltd. stock price on the NSE",
+    "as_of": "2026-12-13",
+    "note": "Reflects ticker NYKAA on NSE for parent company FSN E-Commerce Ventures Ltd.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,26 +21,31 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "InvestyWise",
-      "url": "https://www.investywise.com/fsn-e-commerce-ventures-fy2026-financial-results",
-      "date": "2026-10-01"
+      "name": "BrandHistories / FSN E-Commerce Ventures Filing",
+      "url": "https://brandhistories.com/nykaa/revenue",
+      "date": "2026-12-07"
     }
   },
   "operating_profit": {
-    "value": 7520000000,
+    "value": 3302300000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "InvestyWise",
-      "url": "https://www.investywise.com/fsn-e-commerce-ventures-fy2026-financial-results",
-      "date": "2026-10-01"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/fsn-e-commerce-ventures-share-price",
+      "date": "2026-12-13"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Marketing Expenses (Q2 FY26)",
+        "label": "Marketing & S&D spend (Q1 FY27)",
+        "value": 4120000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Marketing expenses (Q2 FY26)",
         "value": 3680000000,
         "confidence": "disclosed"
       }
@@ -48,16 +53,16 @@
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 3680000000,
-    "value_high": 3680000000,
+    "value_low": 4120000000,
+    "value_high": 4120000000,
     "currency": "INR",
-    "period": "Q2 FY26",
+    "period": "Q1 FY27",
     "tier": "1_disclosed",
-    "derivation": "FSN E-Commerce Ventures Ltd disclosed marketing expenses of ₹368 crore for Q2 FY26 in its quarterly financial report.",
+    "derivation": "Disclosed marketing & S&D spend of ₹412 crore in Q1 FY27 earnings disclosures, accounting for 14.8% of quarterly revenue.",
     "source": {
-      "name": "Indian Startup News via LinkedIn",
-      "url": "https://www.linkedin.com/posts/indianstartupnews_nykaa-business-beauty-activity-7392898306613538816-Wn-B",
-      "date": "2026-11-10"
+      "name": "Storyboard18",
+      "url": "https://www.linkedin.com/posts/brandstoryboard_nykaa-q1fy27-earnings-activity-7490383583346614272-gI9C",
+      "date": "2026-12-13"
     }
   },
   "trend_history": {
@@ -121,6 +126,10 @@
       {
         "date": "2026-11-14",
         "value": 353.9
+      },
+      {
+        "date": "2026-12-13",
+        "value": 376.5
       },
       {
         "date": "Q2 FY26",
@@ -200,19 +209,19 @@
   },
   "business_updates": [
     {
-      "headline": "Nykaa FY26 Revenue Crosses $1 Billion Milestone",
-      "date": "2026-10-01",
+      "headline": "Nykaa Crosses $1B Revenue Milestone in FY26",
+      "date": "2026-03-31",
       "source": {
-        "name": "Entrepreneur News via LinkedIn",
-        "url": "https://www.linkedin.com/posts/entrepreneur-newsorg_entrepreneurnews-nykaa-fy26results-activity-7465609048923590660-Ccae"
+        "name": "IndianRetailer.com",
+        "url": "https://www.linkedin.com/posts/indianretailer_retail-businessnews-market-activity-7469342406002376719-jVPc"
       }
     },
     {
-      "headline": "Nykaa parent FSN E-Commerce Ventures reports 25% revenue jump in Q2 FY26",
-      "date": "2026-11-10",
+      "headline": "Nykaa Q1 FY27: 227% PAT Growth with Higher Marketing Spends",
+      "date": "2026-06-30",
       "source": {
-        "name": "Indian Startup News via LinkedIn",
-        "url": "https://www.linkedin.com/posts/indianstartupnews_nykaa-business-beauty-activity-7392898306613538816-Wn-B"
+        "name": "Storyboard18",
+        "url": "https://www.linkedin.com/posts/brandstoryboard_nykaa-q1fy27-earnings-activity-7490383583346614272-gI9C"
       }
     }
   ]

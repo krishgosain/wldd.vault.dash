@@ -4,15 +4,15 @@
   "parent": "The Coca-Cola Company",
   "entity_type": "public_parent",
   "category": "F&B",
-  "description": "Coca-Cola is a global non-alcoholic beverage brand owned and operated by the publicly traded entity The Coca-Cola Company.",
-  "last_refreshed": "2026-12-14T20:03:21.932Z",
+  "description": "Coca-Cola is a flagship non-alcoholic beverage brand owned and operated globally by parent entity The Coca-Cola Company.",
+  "last_refreshed": "2026-12-18T10:11:46.197Z",
   "stock": {
     "applicable": true,
-    "value": 94.18,
+    "value": 92.82,
     "currency": "USD",
     "ticker": "KO",
-    "as_of": "2026-12-14",
-    "note": "Reflects parent company (The Coca-Cola Company) stock price.",
+    "as_of": "2026-09-30",
+    "note": "Reflects parent company The Coca-Cola Company (NYSE: KO)",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "INDmoney",
-      "url": "https://www.indmoney.com/us-stocks/ko/coca-cola-co-share-price",
-      "date": "2026-10-27"
+      "name": "IndMoney",
+      "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko",
+      "date": "2026-09-30"
     }
   },
   "operating_profit": {
@@ -32,9 +32,9 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "INDmoney",
-      "url": "https://www.indmoney.com/us-stocks/ko/coca-cola-co-share-price",
-      "date": "2026-10-27"
+      "name": "IndMoney",
+      "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko",
+      "date": "2026-09-30"
     }
   },
   "expenses": {
@@ -42,16 +42,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1072000000,
-    "value_high": 1340000000,
+    "value_low": 4310000000,
+    "value_high": 4790000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard F&B sector marketing-to-revenue benchmark ratio of 8% to 10% applied to the reported Q3 2026 revenue of $13.4 billion USD.",
+    "derivation": "Calculated by applying a standard FMCG beverage industry marketing spend ratio of 9% to 10% against The Coca-Cola Company's annual revenue of $47.94 billion.",
     "source": {
-      "name": "INDmoney",
-      "url": "https://www.indmoney.com/us-stocks/ko/coca-cola-co-share-price",
-      "date": "2026-10-27"
+      "name": "The Coca-Cola Company Knowledge Base",
+      "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
+      "date": "unknown"
     }
   },
   "trend_history": {
@@ -66,7 +66,7 @@
       },
       {
         "date": "2026-09-30",
-        "value": 95.7
+        "value": 92.82
       },
       {
         "date": "2026-10-17",
@@ -144,7 +144,7 @@
       },
       {
         "period": "Q2 2025",
-        "value": 12.53
+        "value": 12540000000
       },
       {
         "period": "Q2 2026",
@@ -156,7 +156,7 @@
       },
       {
         "period": "Q3 2025",
-        "value": 12500000000
+        "value": 12460000000
       },
       {
         "period": "Q3 2026",
@@ -174,27 +174,27 @@
   },
   "business_updates": [
     {
-      "headline": "The Coca-Cola Company explores potential 2027 IPO listing in India for bottling parent entity HCCH",
+      "headline": "Hindustan Coca-Cola Holdings files DRHP with SEBI for 15% stake OFS IPO targeting 2027 listing",
+      "date": "2026-11-12",
+      "source": {
+        "name": "Positional Calls",
+        "url": "https://positionalcalls.com/hindustan-coca-cola-ipo"
+      }
+    },
+    {
+      "headline": "The Coca-Cola Company explores IPO for Indian bottling unit HCCH at estimated $10 billion valuation",
       "date": "2026-06-01",
       "source": {
-        "name": "Seeking Alpha",
-        "url": "https://seekingalpha.com/pr/20535869-the-coca-cola-company-exploring-potential-public-listing-in-india-for-hindustan-coca-cola"
+        "name": "Baiduwiki",
+        "url": "https://baike.baidu.com/en/item/Hindustan%20Coca-Cola%20Beverages%20Pvt.%20Ltd./3426661"
       }
     },
     {
-      "headline": "Coca-Cola Q3 2026 results exceed forecasts with revenue rising 7.4% YoY to $13.4 billion",
-      "date": "2026-10-27",
-      "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/equities/coca-cola-co"
-      }
-    },
-    {
-      "headline": "Jubilant Bhartia Group acquired a 40% stake in Hindustan Coca-Cola Holdings (HCCH)",
+      "headline": "Jubilant Bhartia Group acquires 40% stake in Coca-Cola India parent arm HCCH",
       "date": "2025-07-01",
       "source": {
-        "name": "The Coca-Cola Company Investor Relations",
-        "url": "http://investors.coca-colacompany.com/news-events/press-releases/detail/1161/the-coca-cola-company-exploring-potential-public-listing-in-india-for-hindustan-coca-cola-holdings-pvt-ltd-parent-company-of-its-largest-bottler-in-india"
+        "name": "IPO Scouter",
+        "url": "https://iposcouter.com/hindustan-coca-cola-beverages-ipo"
       }
     }
   ]
