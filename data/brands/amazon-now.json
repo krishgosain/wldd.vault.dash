@@ -4,28 +4,28 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Quick Commerce",
-  "description": "Amazon Now is the quick commerce delivery service operated by Amazon.com, Inc., a publicly traded e-commerce and technology conglomerate.",
-  "last_refreshed": "2026-12-15T23:49:52.995Z",
+  "description": "Amazon Now is a quick commerce delivery brand operated by parent company Amazon.com, Inc.",
+  "last_refreshed": "2026-12-24T11:00:40.784Z",
   "stock": {
     "applicable": false,
-    "value": 259.3,
+    "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
-    "as_of": "2026-11-06",
-    "note": "Reflects parent company Amazon.com, Inc. (AMZN), as Amazon Now does not trade independently.",
+    "ticker": null,
+    "as_of": null,
+    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Now specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "not_found",
     "source": null
   },
@@ -34,17 +34,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3425000000,
-    "value_high": 5480000000,
+    "value_low": 50000000,
+    "value_high": 150000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying an estimated 5% to 8% retail e-commerce marketing-to-revenue benchmark against Amazon's Q3 2026 Online Stores revenue of $68.5 billion.",
-    "source": {
-      "name": "Gotrade",
-      "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast",
-      "date": "2026-10-29"
-    }
+    "derivation": "Modeled using a standard quick commerce marketing-to-revenue ratio of 8% to 12% applied to regional quick commerce unit operations, as Amazon does not separately break out Amazon Now marketing expenses from its consolidated filings.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -123,6 +119,10 @@
       {
         "date": "2026-11-30",
         "value": 254.12
+      },
+      {
+        "date": "2026-12-21",
+        "value": 269.62
       }
     ],
     "revenue": [
@@ -168,29 +168,37 @@
       },
       {
         "period": "Q2 2026",
-        "value": 200600000000
+        "value": 200610000000
+      },
+      {
+        "period": "Q3 2025",
+        "value": 180170000000
       },
       {
         "period": "Q3 2026",
-        "value": 201900000000
+        "value": 201940000000
+      },
+      {
+        "period": "Q4 2025",
+        "value": 213390000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Amazon reports Q3 2026 net sales of $201.9 billion with operating margin reaching a record 13.9%",
-      "date": "2026-10-29",
+      "headline": "Amazon Reports Q3 2026 Revenue of $201.94 Billion Driven by AWS and Retail Growth",
+      "date": "2026-11-24",
       "source": {
-        "name": "Gotrade",
-        "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast"
+        "name": "Ticker & Price",
+        "url": "https://tickerandprice.com/stocks/amzn"
       }
     },
     {
-      "headline": "AWS revenue grows 39% YoY to $46.0 billion, driving $17.8 billion in Q3 2026 operating income",
-      "date": "2026-10-29",
+      "headline": "Amazon Reaches Trailing 12-Month Net Income of $134.78 Billion",
+      "date": "2026-12-22",
       "source": {
-        "name": "Aardko | Stock Updates",
-        "url": "https://www.instagram.com/p/Df_pGeRDLyY"
+        "name": "Frenzy Capital",
+        "url": "https://www.frenzycap.com/quote/AMZN"
       }
     }
   ]

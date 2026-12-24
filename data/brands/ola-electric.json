@@ -4,66 +4,51 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto / EV",
-  "description": "Ola Electric Mobility Limited is an Indian electric vehicle manufacturer specializing in electric scooters, battery technology, and EV components.",
-  "last_refreshed": "2026-12-15T23:42:12.010Z",
+  "description": "Ola Electric Mobility Limited is a publicly listed Indian electric vehicle company focused on manufacturing electric scooters and battery cell technology.",
+  "last_refreshed": "2026-12-24T10:49:47.759Z",
   "stock": {
     "applicable": true,
-    "value": 33.97,
+    "value": 29.44,
     "currency": "INR",
     "ticker": "OLAELEC.NS",
-    "as_of": "2026-12-09",
-    "note": "Closing price on the National Stock Exchange of India (NSE).",
+    "as_of": "2026-12-16",
+    "note": "Standalone listed equity on NSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 22530000000,
+    "value": 24600000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/OLAELEC",
-      "date": "2026-05-20"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/ola-electric-mobility-ltd-share-price",
+      "date": "2026-12-16"
     }
   },
   "operating_profit": {
-    "value": -105586000,
-    "currency": "USD",
+    "value": -12750000128,
+    "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "PitchBook",
-      "url": "https://pitchbook.com/profiles/company/265813-57",
-      "date": "2026-03-31"
+      "name": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/quote/OLAELEC.NS",
+      "date": "2026-12-16"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of materials consumed (Q2 FY27)",
-        "value": 3710000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Employee benefits expense (Q2 FY27)",
-        "value": 670000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 676000000,
-    "value_high": 1126000000,
+    "value_low": 984000000,
+    "value_high": 1476000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated using a standard EV/Automotive industry sales and marketing spend ratio of 3-5% applied to Ola Electric's FY2026 revenue of ₹2,253 crore.",
-    "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/OLAELEC",
-      "date": "2026-05-20"
-    }
+    "derivation": "Estimated using an automotive EV industry benchmark marketing-to-revenue ratio of 4% to 6% applied against FY26 revenue of ₹2,460 crore.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -136,12 +121,20 @@
         "value": 34.43
       },
       {
+        "date": "2026-12-01",
+        "value": 30.48
+      },
+      {
         "date": "2026-12-04",
         "value": 31.08
       },
       {
         "date": "2026-12-09",
         "value": 33.97
+      },
+      {
+        "date": "2026-12-16",
+        "value": 29.44
       }
     ],
     "revenue": [
@@ -163,11 +156,11 @@
       },
       {
         "period": "FY2025",
-        "value": 45140000000
+        "value": 49320000000
       },
       {
         "period": "FY2026",
-        "value": 22530000000
+        "value": 24600000000
       },
       {
         "period": "Mar 2026",
@@ -187,7 +180,7 @@
       },
       {
         "period": "Q2 FY2027",
-        "value": 4210000000
+        "value": 4480000000
       },
       {
         "period": "Q3 2026",
@@ -201,19 +194,19 @@
   },
   "business_updates": [
     {
-      "headline": "Ola Electric Mobility published Q2 FY27 results reporting ₹421 crore revenue and an adjusted EBITDA loss of ₹246 crore amid dealer network expansion.",
-      "date": "2026-11-12",
+      "headline": "Ola Electric reported Q2 FY27 revenue of ₹448 crore with net loss reduced to ₹362 crore",
+      "date": "2026-12-16",
       "source": {
-        "name": "Simply Wall St",
-        "url": "https://simplywall.st/stocks/in/automobiles/nse-olaelec/ola-electric-mobility-shares"
+        "name": "Kotak Securities",
+        "url": "https://www.kotaksecurities.com/stocks/ola-electric-mobility-ltd"
       }
     },
     {
-      "headline": "Ola Electric FY2026 revenue fell 50.09% YoY to ₹2,253 crore while operating losses narrowed by 19.46% to ₹1,833 crore.",
-      "date": "2026-05-20",
+      "headline": "Ola Electric added 255 dealers in two months while battery gigafactory billed ₹3 crore",
+      "date": "2026-11-17",
       "source": {
-        "name": "Tickertape",
-        "url": "https://www.tickertape.in/stocks/ola-electric-mobility-OLAE"
+        "name": "Eduinvesting",
+        "url": "https://terminal.eduinvesting.in/company/OLAELEC"
       }
     }
   ]

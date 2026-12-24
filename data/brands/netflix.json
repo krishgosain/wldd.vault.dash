@@ -4,51 +4,66 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "OTT",
-  "description": "Netflix is a global subscription streaming entertainment service offering TV series, films, live events, and mobile games.",
-  "last_refreshed": "2026-12-15T23:46:34.084Z",
+  "description": "Netflix, Inc. is a standalone publicly traded streaming service provider offering films, TV series, and ad-supported plans globally in over 190 countries.",
+  "last_refreshed": "2026-12-24T10:57:42.471Z",
   "stock": {
     "applicable": true,
-    "value": null,
+    "value": 63.26,
     "currency": "USD",
-    "ticker": "NFLX",
-    "as_of": null,
-    "note": "Exact share price is not stated in the sources, though context notes a recent buyback price of roughly $75 per share and trading multiples at a discount to historical averages.",
+    "ticker": "NASDAQ:NFLX",
+    "as_of": "2026-11-10",
+    "note": "Closing stock price on NASDAQ",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 12874000000,
+    "value": 45180000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "EveryTicker",
-      "url": "https://everyticker.com/quote/NFLX/news/netflix-reports-q3-2026-earnings-revenue-12874-b-eps-087-operating-margin-346",
-      "date": "unknown"
+      "name": "Ticker & Price",
+      "url": "https://tickerandprice.com/stocks/nflx",
+      "date": "2026-11-24"
     }
   },
   "operating_profit": {
-    "value": 4500000000,
+    "value": 13330000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "TradingView News",
-      "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock",
-      "date": "unknown"
+      "name": "Ticker & Price",
+      "url": "https://tickerandprice.com/stocks/nflx",
+      "date": "2026-11-24"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Cost of Revenue",
+        "value": 23270000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Operating Expenses (Marketing, Technology & General)",
+        "value": 8580000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 4088000000,
-    "value_high": 5110000000,
+    "value_low": 3614400000,
+    "value_high": 4518000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled based on standard global OTT platform marketing expense ratios of 8-10% applied to Netflix's projected full-year 2026 revenue of $51.1 billion.",
-    "source": null
+    "derivation": "Modeled using an industry-standard OTT revenue-ratio benchmark of 8% to 10% applied against Netflix's reported FY2025 revenue of $45.18 billion.",
+    "source": {
+      "name": "Ticker & Price",
+      "url": "https://tickerandprice.com/stocks/nflx",
+      "date": "2026-11-24"
+    }
   },
   "trend_history": {
     "stock": [
@@ -82,11 +97,19 @@
       },
       {
         "date": "2026-10-20",
-        "value": 68.46
+        "value": 68.69
+      },
+      {
+        "date": "2026-10-21",
+        "value": 65.04
       },
       {
         "date": "2026-10-26",
         "value": 63.55
+      },
+      {
+        "date": "2026-10-28",
+        "value": 61.99
       },
       {
         "date": "2026-10-30",
@@ -95,6 +118,14 @@
       {
         "date": "2026-11-05",
         "value": 65.56
+      },
+      {
+        "date": "2026-11-10",
+        "value": 63.26
+      },
+      {
+        "date": "2026-11-12",
+        "value": 62.68
       },
       {
         "date": "2026-11-15",
@@ -139,12 +170,20 @@
         "value": 29700000000
       },
       {
+        "period": "FY2022",
+        "value": 31620000000
+      },
+      {
+        "period": "FY2023",
+        "value": 33720000000
+      },
+      {
         "period": "FY2024",
         "value": 39000000000
       },
       {
         "period": "FY2025",
-        "value": 45200000000
+        "value": 45180000000
       },
       {
         "period": "FY2026 (Guidance)",
@@ -226,27 +265,27 @@
   },
   "business_updates": [
     {
-      "headline": "Netflix Lowers 2026 Ad Revenue Forecast to $2.7 Billion Due to Product Rollout Delays",
-      "date": "unknown",
+      "headline": "Netflix lowers 2026 ad revenue forecast to $2.7 billion due to slower rollout of ad capabilities",
+      "date": "2026-11-10",
       "source": {
-        "name": "Stock Titan",
-        "url": "https://www.stocktitan.net/news/NFLX/netflix-q3-2026-earnings-revenue-12-billion-35pct-margin.html"
+        "name": "TradingView News",
+        "url": "https://www.tradingview.com/news/zacks:84db3fe53094b:0-netflix-lowers-2026-ad-revenue-forecast-time-to-hold-the-stock"
       }
     },
     {
-      "headline": "Netflix Achieves 34.6% Operating Margin in Q3 2026 Driven by Structural Operating Leverage",
-      "date": "unknown",
+      "headline": "Netflix projects full-year 2026 revenue of $51.1 billion, representing 13% YoY growth",
+      "date": "2026-11-10",
       "source": {
-        "name": "EveryTicker",
-        "url": "https://everyticker.com/quote/NFLX/news/netflix-reports-q3-2026-earnings-revenue-12874-b-eps-087-operating-margin-346"
+        "name": "TradingNEWS",
+        "url": "https://www.tradingnews.com/news/nflx-65-usd-trades-at-19x-earnings-despite-a-34-percent-margin"
       }
     },
     {
-      "headline": "Netflix Repurchases Record $4.8 Billion of Stock in Q3 2026",
-      "date": "unknown",
+      "headline": "Netflix reports Q3 2026 revenue of $12.87 billion with operating margin expanding to 34.6%",
+      "date": "2026-10-20",
       "source": {
-        "name": "TIKR.com",
-        "url": "https://www.tikr.com/blog/netflix-spent-a-record-4-8-billion-on-its-own-stock-its-ad-forecast-just-shrank-by-300-million"
+        "name": "Bitget Academy",
+        "url": "https://www.bitget.com/academy/netflix-stock-outlook-2026-2027-how-to-trade-nflx-on-bitget"
       }
     }
   ]

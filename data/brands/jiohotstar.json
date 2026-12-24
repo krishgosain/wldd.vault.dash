@@ -4,15 +4,15 @@
   "parent": "JioStar",
   "entity_type": "india_private_registered",
   "category": "OTT",
-  "description": "JioHotstar is a major Indian OTT streaming platform operated by JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
-  "last_refreshed": "2026-12-15T23:49:03.613Z",
+  "description": "JioHotstar is an Indian digital video streaming platform operated by JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
+  "last_refreshed": "2026-12-24T10:59:38.502Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent joint venture entity JioStar (Reliance Industries holds 56%, Disney holds 37%); not individually listed.",
+    "note": "JioHotstar is a brand owned by unlisted joint venture JioStar; ultimate parent Reliance Industries is listed on NSE (RELIANCE.NS) and Disney on NYSE (DIS).",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Economic Times",
-      "url": "https://m.economictimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/articleshow/131296128.cms",
-      "date": "2026"
+      "name": "BharatFast",
+      "url": "https://bharatfast.com/english/business/jiohotstar-profit-fy26-results/32335",
+      "date": ""
     }
   },
   "operating_profit": {
@@ -32,28 +32,22 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Economic Times",
-      "url": "https://m.economictimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/articleshow/131296128.cms",
-      "date": "2026"
+      "name": "Indian Startup News on Instagram",
+      "url": "https://www.instagram.com/p/DXomOpqmPHh?hl=en",
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Provisions for expected losses on sports rights contracts (FY25)",
-        "value": 257600000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 31048000000,
-    "value_high": 46572000000,
+    "value_low": 37257600000,
+    "value_high": 55886400000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled assuming a standard OTT streaming industry marketing-to-revenue ratio of 10% to 15% applied to JioStar's full-year FY26 operating revenue of ₹31,048 crore.",
+    "derivation": "Estimated using an OTT industry typical marketing-to-revenue ratio of 12% to 18% applied against JioHotstar's FY26 operating revenue of ₹31,048 crore.",
     "source": null
   },
   "trend_history": {
@@ -81,7 +75,11 @@
       },
       {
         "period": "Q1 FY2026",
-        "value": 96010000000
+        "value": 99040000000
+      },
+      {
+        "period": "Q1 FY2027",
+        "value": 109460000000
       },
       {
         "period": "Q2 FY2026",
@@ -92,6 +90,10 @@
         "value": 72320000000
       },
       {
+        "period": "Q4 FY2026",
+        "value": 83720000000
+      },
+      {
         "period": "Q4 FY26",
         "value": 83720000000
       }
@@ -99,27 +101,27 @@
   },
   "business_updates": [
     {
-      "headline": "JioStar posts ₹3,210 crore profit for FY26 as streaming platform JioHotstar reaches 500 million monthly active users",
-      "date": "2026",
+      "headline": "JioHotstar reports ₹31,048 crore revenue and ₹3,228 crore profit in FY26 following Reliance-Disney merger",
+      "date": "",
       "source": {
-        "name": "The Economic Times",
-        "url": "https://m.economictimes.com/industry/media/entertainment/jiostar-losses-weigh-less-on-disney-as-india-jv-performance-improves/articleshow/131296128.cms"
+        "name": "BharatFast",
+        "url": "https://bharatfast.com/english/business/jiohotstar-profit-fy26-results/32335"
       }
     },
     {
-      "headline": "JioHotstar records global streaming peak concurrency benchmark of 72.5 million during ICC Men's T20 World Cup final",
-      "date": "2026",
+      "headline": "JioHotstar hits record global streaming peak concurrency of 72.5 million during ICC Men's T20 World Cup final",
+      "date": "",
       "source": {
-        "name": "Indian Startup News",
-        "url": "https://www.facebook.com/indianstartupnews/posts/jiohotstar-the-streaming-platform-under-reliance-industries-media-arm-jiostar-re/1591396372619922"
+        "name": "Indian Startup News on Instagram",
+        "url": "https://www.instagram.com/p/DXomOpqmPHh?hl=en"
       }
     },
     {
-      "headline": "Disney equity loss from India media JV narrows 22% to $158 million in FY26 following operational turnaround",
-      "date": "2026",
+      "headline": "JioHotstar monthly active users reach 530 million in Q1 FY27 on strong IPL streaming traction",
+      "date": "",
       "source": {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/topic/jiostar-reliance-disney"
+        "name": "Course Hero",
+        "url": "https://www.coursehero.com/file/255990988/Reliance-Disney-JioStar-Sections-F-G-Hdocx"
       }
     }
   ]

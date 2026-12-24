@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a global audio streaming platform offering music, podcasts, and audiobooks.",
-  "last_refreshed": "2026-12-15T23:46:12.394Z",
+  "description": "Spotify Technology S.A. is a standalone public audio streaming provider offering subscription-based and ad-supported audio services globally.",
+  "last_refreshed": "2026-12-24T10:57:02.239Z",
   "stock": {
     "applicable": true,
     "value": 590.23,
     "currency": "USD",
     "ticker": "SPOT",
     "as_of": "2026-11-20",
-    "note": "Closing price on November 20, 2026",
+    "note": "Closing price as of November 20, 2026.",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TickerSpark",
-      "url": "https://tickerspark.ai/research/spot",
-      "date": "2026-11-20"
+      "name": "Akka",
+      "url": "https://www.akka.app/post/spotify-stock",
+      "date": "2026-10-22"
     }
   },
   "operating_profit": {
@@ -32,48 +32,29 @@
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TickerSpark",
-      "url": "https://tickerspark.ai/research/spot",
-      "date": "2026-11-20"
+      "name": "Akka",
+      "url": "https://www.akka.app/post/spotify-stock",
+      "date": "2026-10-22"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Cost of revenue",
-        "value": 3038000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Sales and marketing",
-        "value": 342000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Research and development",
-        "value": 331000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "General and administrative",
-        "value": 107000000,
+        "label": "Marketing and AI operating expense investments",
+        "value": 200000000,
         "confidence": "disclosed"
       }
     ],
-    "confidence": "disclosed"
+    "confidence": "press_estimate"
   },
   "marketing_spend": {
-    "value_low": 342000000,
-    "value_high": 342000000,
+    "value_low": 1900000000,
+    "value_high": 2300000000,
     "currency": "EUR",
-    "period": "Q1 2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed as Sales and marketing line-item expense of €342 million in Spotify Technology S.A. Form 6-K filing for Q1 2026.",
-    "source": {
-      "name": "StockTitan SPOT SEC Filing Form 6-K",
-      "url": "https://www.stocktitan.net/sec-filings/SPOT/6-k-spotify-technology-s-a-current-report-foreign-issuer-a1761adf2124.html",
-      "date": "2026-03-31"
-    }
+    "period": "FY2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled by applying a standard audio streaming industry marketing ratio of 10% to 12% to Spotify's estimated annual revenue base of €19.88B (extrapolated from Q3 2026 revenue of €4.969B).",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -245,11 +226,11 @@
       },
       {
         "period": "Q1 2026",
-        "value": 4533000000
+        "value": 4500000000
       },
       {
         "period": "Q2 2026",
-        "value": 4780000000
+        "value": 4777000000
       },
       {
         "period": "Q3 2025",
@@ -267,15 +248,15 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify reports Q3 2026 revenue of €4.97 billion and operating profit of €672 million with 306 million premium subscribers",
-      "date": "2026-11-20",
+      "headline": "Spotify reports Q3 2026 revenue of €4.969 billion and operating income of €672 million",
+      "date": "2026-10-22",
       "source": {
-        "name": "TickerSpark",
-        "url": "https://tickerspark.ai/research/spot"
+        "name": "Akka",
+        "url": "https://www.akka.app/post/spotify-stock"
       }
     },
     {
-      "headline": "Spotify expands audiobooks offering and renews podcast licensing agreement with Joe Rogan",
+      "headline": "Spotify expands audiobooks offering and renews licensing deal with Joe Rogan",
       "date": "2026-10-15",
       "source": {
         "name": "Walnut AI Investing App",

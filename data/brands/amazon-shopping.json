@@ -1,49 +1,53 @@
 {
   "name": "Amazon Shopping",
   "slug": "amazon-shopping",
-  "parent": "Amazon",
+  "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the retail e-commerce platform and online store division of parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-12-15T23:49:28.087Z",
+  "description": "Amazon Shopping is the e-commerce retail platform operated by parent company Amazon.com, Inc., offering direct retail sales, third-party marketplace services, and subscription offerings.",
+  "last_refreshed": "2026-12-24T11:00:11.796Z",
   "stock": {
     "applicable": false,
-    "value": null,
+    "value": 264.38,
     "currency": "USD",
-    "ticker": null,
-    "as_of": null,
-    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping specifically.",
+    "ticker": "AMZN",
+    "as_of": "2026-12-18",
+    "note": "Reflects parent company Amazon.com, Inc. (AMZN), not this individual brand.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 68500000000,
+    "value": 797460000000,
+    "currency": "USD",
+    "period": "TTM Q3 2026",
+    "confidence": "disclosed",
+    "source": {
+      "name": "Ticker & Price",
+      "url": "https://tickerandprice.com/stocks/amzn",
+      "date": "2026-11-24"
+    }
+  },
+  "operating_profit": {
+    "value": 28100000000,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Gotrade / Amazon Form 10-Q",
+      "name": "Gotrade",
       "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast",
       "date": "2026-10-29"
     }
-  },
-  "operating_profit": {
-    "value": null,
-    "currency": "USD",
-    "period": "Q3 2026",
-    "confidence": "not_found",
-    "source": null
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3425000000,
-    "value_high": 5480000000,
+    "value_low": 39870000000,
+    "value_high": 55820000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "TTM Q3 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an industry standard e-commerce marketing spend ratio of 5% to 8% applied to Amazon Shopping's Q3 2026 online store revenue of $68.5 billion.",
+    "derivation": "Modeled at 5% to 7% of Amazon's TTM consolidated revenue of $797.46B, based on typical global tech and e-commerce enterprise sales and marketing expense ratios.",
     "source": null
   },
   "trend_history": {
@@ -111,6 +115,14 @@
       {
         "date": "2026-12-04",
         "value": 254.52
+      },
+      {
+        "date": "2026-12-18",
+        "value": 264.38
+      },
+      {
+        "date": "2026-12-21",
+        "value": 269.62
       }
     ],
     "revenue": [
@@ -131,20 +143,24 @@
         "value": 213386000000
       },
       {
+        "period": "FY2021",
+        "value": 469820000000
+      },
+      {
         "period": "FY2022",
-        "value": 513983000000
+        "value": 513980000000
       },
       {
         "period": "FY2023",
-        "value": 574800000000
+        "value": 574790000000
       },
       {
         "period": "FY2024",
-        "value": 638000000000
+        "value": 637960000000
       },
       {
         "period": "FY2025",
-        "value": 716900000000
+        "value": 716920000000
       },
       {
         "period": "Q1 2026",
@@ -164,7 +180,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 201940000000
+        "value": 201944000000
       },
       {
         "period": "Q4 2025",
@@ -174,7 +190,7 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon Reports Q3 2026 Net Sales of $201.9 Billion and Operating Income of $28.1 Billion",
+      "headline": "Amazon reports net sales of $201.9 billion in Q3 2026, up 12% YoY, with consolidated operating income reaching $28.1 billion.",
       "date": "2026-10-29",
       "source": {
         "name": "Gotrade",
@@ -182,11 +198,11 @@
       }
     },
     {
-      "headline": "Amazon Online Stores Segment Revenue Reaches $68.5 Billion in Q3 2026",
+      "headline": "Amazon third-party seller services generated $46.5 billion and advertising services reached $19.6 billion in Q3 2026.",
       "date": "2026-10-29",
       "source": {
-        "name": "Gotrade",
-        "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast"
+        "name": "Reading Amazon's Financial Statements the Buffett Way (AMZN Q3 2026)",
+        "url": "https://www.youtube.com/watch?v=fUWf3bb_6z0"
       }
     }
   ]
