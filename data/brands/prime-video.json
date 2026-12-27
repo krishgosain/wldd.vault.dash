@@ -4,40 +4,40 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is an over-the-top streaming video service operated as a subsidiary and brand of Amazon (AMZN).",
-  "last_refreshed": "2026-12-15T23:50:31.251Z",
+  "description": "Prime Video is a global video streaming and digital entertainment service owned by Amazon (AMZN).",
+  "last_refreshed": "2026-12-27T10:39:27.290Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Amazon (NASDAQ: AMZN); Prime Video does not have a separate stock ticker.",
+    "note": "Reflects parent company Amazon (AMZN), not Prime Video specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "not_found",
     "source": null
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Video and music content spending (Q3 2026)",
+        "label": "Video and music expense (Q3 2026)",
         "value": 5900000000,
         "confidence": "disclosed"
       },
       {
-        "label": "Video and music content spending (9M 2026)",
+        "label": "Video and music expense (Jan-Sep 2026)",
         "value": 18800000000,
         "confidence": "disclosed"
       }
@@ -45,17 +45,13 @@
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 2500000000,
-    "value_high": 4000000000,
+    "value_low": 2000000000,
+    "value_high": 4500000000,
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled based on Amazon's disclosed 9-month 2026 video and music expense of $18.8 billion ($5.9B in Q3 2026) and a reported annual revenue run rate in the tens of billions of dollars, applying an OTT industry benchmark allocation of ~10-15% of total content budget toward promotion and subscriber marketing.",
-    "source": {
-      "name": "DEG / Variety",
-      "url": "https://www.degonline.org/amazon-ceo-says-prime-video-is-profitable-and-generates-tens-of-billions-of-dollars-annually-content-spending-grew-7-in-q3-to-5-9-billion-variety",
-      "date": "2026-10-30"
-    }
+    "derivation": "Modeled by applying a standard 10% to 15% streaming industry marketing-to-revenue benchmark against Prime Video's disclosed annualized revenue run rate in the tens of billions ($20B-$30B range).",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -145,27 +141,27 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon CEO Andy Jassy confirms Prime Video is profitable with revenue run rate in tens of billions",
-      "date": "2026-10-30",
+      "headline": "Prime Video announced as profitable standalone business with annualized revenue in tens of billions of dollars",
+      "date": "2026-10-29",
       "source": {
-        "name": "DEG / Variety",
-        "url": "https://www.degonline.org/amazon-ceo-says-prime-video-is-profitable-and-generates-tens-of-billions-of-dollars-annually-content-spending-grew-7-in-q3-to-5-9-billion-variety"
+        "name": "FilmBunch",
+        "url": "https://www.filmbunch.com/2026/10/amazon-prime-video-profitable-q3-2026-content-spending-5-9bn"
       }
     },
     {
-      "headline": "Amazon's 9-month 2026 content spending reaches $18.8 billion, up 20%",
-      "date": "2026-10-30",
+      "headline": "Amazon MGM Studios surpasses $1.2 billion in global box office in 2026",
+      "date": "2026-10-29",
       "source": {
-        "name": "Neutral Perspectives",
-        "url": "https://neutralperspectives.com/content/article/a-amazon-ceo-says-prime-video-is-profitable-vdg45h?view=deep"
+        "name": "informitv",
+        "url": "https://informitv.com/2026/10/29/amazon-prime-video-now-profitable"
       }
     },
     {
-      "headline": "Prime Video ad venture projected to add over $6 billion in additional revenue",
+      "headline": "Thursday Night Football audience grows 16% to average 17.7 million viewers in 2026 season start",
       "date": "2026-10-30",
       "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/news/stock-market-news/amazons-prime-video-ad-venture-to-boost-revenue-by-over-6-billion--ubs-93CH-3189606"
+        "name": "tafs uz",
+        "url": "https://tafs.uz/en/2026/10/30/prime-video-named-a-business-with-tens-of-billions-of-dollars-in-revenue-for-the-first-time"
       }
     }
   ]

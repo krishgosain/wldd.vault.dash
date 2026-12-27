@@ -4,36 +4,36 @@
   "parent": "PhonePe Pvt Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "PhonePe is an Indian digital payments and financial services platform majority-owned by Walmart.",
-  "last_refreshed": "2026-12-18T10:14:31.073Z",
+  "description": "PhonePe is an Indian digital payments and financial technology platform majority-owned by retail giant Walmart.",
+  "last_refreshed": "2026-12-27T10:49:35.405Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Not separately listed; majority-owned by Walmart.",
+    "note": "PhonePe is a private entity preparing for an IPO; majority owner Walmart is publicly traded (NYSE: WMT).",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 48890000000,
     "currency": "INR",
-    "period": "H1 FY2027",
+    "period": "H1 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/business/Industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece?acp=v3",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html",
       "date": "2026-12-09"
     }
   },
   "operating_profit": {
-    "value": 201200000,
+    "value": 11200000000,
     "currency": "INR",
-    "period": "H1 FY2027",
+    "period": "H1 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/business/Industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece?acp=v3",
+      "name": "YourStory",
+      "url": "https://x.com/YourStoryCo/status/2130546899728142659",
       "date": "2026-12-09"
     }
   },
@@ -43,11 +43,11 @@
   },
   "marketing_spend": {
     "value_low": 4889000000,
-    "value_high": 9778000000,
+    "value_high": 7333500000,
     "currency": "INR",
-    "period": "H1 FY2027",
+    "period": "H1 FY27",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard Indian fintech ad-spend-to-revenue benchmark ratio of 10% to 20% against PhonePe's reported H1 FY2027 revenue of ₹4,889 crore.",
+    "derivation": "Modeled using a category-typical fintech marketing-to-revenue benchmark ratio of 10% to 15% applied to PhonePe's disclosed H1 FY27 operating revenue of ₹4,889 crore.",
     "source": null
   },
   "trend_history": {
@@ -96,24 +96,32 @@
       {
         "period": "H1 FY2027",
         "value": 48890000000
+      },
+      {
+        "period": "H1 FY26",
+        "value": 39140000000
+      },
+      {
+        "period": "H1 FY27",
+        "value": 48890000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "PhonePe reports first-ever group-level net profit of ₹201.2 crore for H1 FY27 ahead of proposed IPO",
-      "date": "2026-12-09",
-      "source": {
-        "name": "The Hindu",
-        "url": "https://www.thehindu.com/business/Industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece?acp=v3"
-      }
-    },
-    {
-      "headline": "Flipkart seeks RBI approval to transfer its NBFC license to PhonePe",
+      "headline": "PhonePe reports first consolidated net profit of ₹201.2 crore in H1 FY27 ahead of planned IPO",
       "date": "2026-12-09",
       "source": {
         "name": "Business Standard",
         "url": "https://www.business-standard.com/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html"
+      }
+    },
+    {
+      "headline": "Walmart revives PhonePe's $15 billion IPO targeting early 2027 market debut",
+      "date": "2026-12-09",
+      "source": {
+        "name": "CEOWORLD magazine",
+        "url": "https://ceoworld.biz/2026/12/09/phonepe-posts-first-consolidated-profit-as-walmart-revives-15-billion-ipo"
       }
     }
   ]

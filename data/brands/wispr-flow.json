@@ -1,35 +1,35 @@
 {
   "name": "Wispr Flow",
   "slug": "wispr-flow",
-  "parent": "Wispr AI, Inc.",
+  "parent": "Wispr AI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered voice dictation application developed by private software company Wispr AI, Inc.",
-  "last_refreshed": "2026-12-18T10:03:24.455Z",
+  "description": "Wispr Flow is an AI-powered voice dictation and speech-to-text application developed by private company Wispr AI, Inc.",
+  "last_refreshed": "2026-12-27T10:43:42.790Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Wispr AI, Inc. is a privately held company with no publicly traded stock ticker.",
+    "note": "Wispr AI is a privately held company.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 25000000,
+    "value": 3800000,
     "currency": "USD",
-    "period": "2026",
+    "period": "FY2025",
     "confidence": "press_estimate",
     "source": {
-      "name": "VoiceKeyboardPro",
-      "url": "https://voicekeyboardpro.com/blog/wispr-flow-funding.html",
-      "date": "2026-01-01"
+      "name": "Craft.co",
+      "url": "https://craft.co/wispr-ai",
+      "date": "2025"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -38,16 +38,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 6000000,
-    "value_high": 17500000,
+    "value_low": 1800000,
+    "value_high": 4350000,
     "currency": "USD",
     "period": "2026",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying a standard growth-stage SaaS sales and marketing expenditure ratio of 40% to 50% against Wispr Flow's estimated annual recurring revenue range of $15 million to $35 million.",
+    "derivation": "Modeled using a standard 30% to 50% marketing-to-revenue ratio typical for high-growth consumer AI SaaS products, applied to Specter's estimated annual revenue range of $6M to $8.7M.",
     "source": {
-      "name": "VoiceKeyboardPro",
-      "url": "https://voicekeyboardpro.com/blog/wispr-flow-funding.html",
-      "date": "2026-01-01"
+      "name": "Specter",
+      "url": "https://www.tryspecter.com/revenue-valuation/wispr-flow",
+      "date": "2026-11"
     }
   },
   "trend_history": {
@@ -79,7 +79,7 @@
       },
       {
         "period": "FY2025",
-        "value": 10000000
+        "value": 3800000
       },
       {
         "period": "FY2026",
@@ -105,7 +105,7 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr Flow Secures $280 Million in Series B Funding at $2 Billion Valuation",
+      "headline": "Wispr Flow raises $280 million Series B at $2 billion valuation led by Menlo Ventures",
       "date": "2026-08-17",
       "source": {
         "name": "MetaWhisp",
@@ -113,11 +113,19 @@
       }
     },
     {
-      "headline": "Wispr Flow Launches Canto Voice AI Model for Enhanced Accuracy",
-      "date": "2026-08-18",
+      "headline": "Wispr reports quarterly revenue growth exceeding 150% for four consecutive quarters",
+      "date": "2026-08-01",
       "source": {
-        "name": "PYMNTS.com",
-        "url": "https://www.preiporeview.com/stocks/wispr"
+        "name": "LeadWave",
+        "url": "https://getleadwave.io/dossier/wispr-flow"
+      }
+    },
+    {
+      "headline": "Wispr Flow reaches 60 billion words written across more than 10,000 enterprise teams",
+      "date": "2026-08-01",
+      "source": {
+        "name": "Silicon Valley Investclub",
+        "url": "https://siliconvalleyinvestclub.com/pl/companies/wispr-flow"
       }
     }
   ]

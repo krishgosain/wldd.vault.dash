@@ -4,26 +4,26 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Food Delivery / Quick Commerce",
-  "description": "Swiggy is an Indian hyper-local convenience platform offering on-demand food delivery, quick-commerce grocery fulfillment (Instamart), dining out services, and pick-up-and-drop logistics.",
-  "last_refreshed": "2026-12-18T10:13:45.810Z",
+  "description": "Swiggy is a public Indian technology company operating an on-demand food delivery and quick-commerce platform.",
+  "last_refreshed": "2026-12-27T10:47:53.810Z",
   "stock": {
     "applicable": true,
-    "value": 280.8,
+    "value": 209.04,
     "currency": "INR",
     "ticker": "SWIGGY.NS",
-    "as_of": "2026-12-10",
-    "note": "Listed on the National Stock Exchange of India (NSE: SWIGGY)",
+    "as_of": "2026-12-17",
+    "note": "Standalone stock listing on NSE under ticker SWIGGY",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 230530000000,
+    "value": 235610000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/SWIGGY",
-      "date": "2026-05-09"
+      "name": "LinkedIn / Storyboard18",
+      "url": "https://www.linkedin.com/posts/brandstoryboard_swiggys-fy26-advertising-spend-jumps-55-activity-7458471989368840192-1URI",
+      "date": "2026"
     }
   },
   "operating_profit": {
@@ -32,26 +32,32 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Analysis",
-      "url": "https://stockanalysis.com/quote/nse/SWIGGY",
-      "date": "2026-05-09"
+      "name": "LinkedIn / Storyboard18",
+      "url": "https://www.linkedin.com/posts/brandstoryboard_swiggys-fy26-advertising-spend-jumps-55-activity-7458471989368840192-1URI",
+      "date": "2026"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Advertising Expenses",
+        "value": 42070000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 23000000000,
-    "value_high": 28000000000,
+    "value_low": 42070000000,
+    "value_high": 42070000000,
     "currency": "INR",
     "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Modeled using an industry-standard 10% to 12% sales & marketing expense ratio against Swiggy's disclosed FY2026 annual revenue of ₹230.53 billion.",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed annual advertising spend of ₹4,207 crore for FY2026, marking a 55% YoY increase.",
     "source": {
-      "name": "CorpDigest",
-      "url": "https://corpdigest.com/company/swiggy",
-      "date": "2026-10-01"
+      "name": "LinkedIn / Storyboard18",
+      "url": "https://www.linkedin.com/posts/brandstoryboard_swiggys-fy26-advertising-spend-jumps-55-activity-7458471989368840192-1URI",
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -111,6 +117,10 @@
       {
         "date": "2026-12-10",
         "value": 280.8
+      },
+      {
+        "date": "2026-12-17",
+        "value": 209.04
       }
     ],
     "revenue": [
@@ -148,7 +158,7 @@
       },
       {
         "period": "FY26",
-        "value": 230530000000
+        "value": 235610000000
       },
       {
         "period": "Jun 2026",
@@ -167,6 +177,10 @@
         "value": 68120000000
       },
       {
+        "period": "Q1 FY26",
+        "value": 49610000000
+      },
+      {
         "period": "Q1 FY27",
         "value": 68120000000
       },
@@ -177,6 +191,10 @@
       {
         "period": "Q2 FY2027",
         "value": 75710000000
+      },
+      {
+        "period": "Q2 FY27",
+        "value": 77830000000
       },
       {
         "period": "Q3 2026",
@@ -195,6 +213,10 @@
         "value": 63830000000
       },
       {
+        "period": "Q4 FY26",
+        "value": 63830000000
+      },
+      {
         "period": "Sep 2026",
         "value": 7571
       }
@@ -202,27 +224,19 @@
   },
   "business_updates": [
     {
-      "headline": "Swiggy Q4 FY26 revenue from operations jumps 44.74% to ₹6,383 crore",
-      "date": "2026-05-09",
+      "headline": "Swiggy FY26 revenue surges 50.8% YoY to ₹23,561 crore as advertising spend grows 55%",
+      "date": "2026",
       "source": {
-        "name": "ET Now",
-        "url": "https://www.etnownews.com/markets/swiggy-share-price-brokerages-bullish-on-company-after-q4-show-maintain-buy-check-target-article-154285927/amp"
+        "name": "LinkedIn / Storyboard18",
+        "url": "https://www.linkedin.com/posts/brandstoryboard_swiggys-fy26-advertising-spend-jumps-55-activity-7458471989368840192-1URI"
       }
     },
     {
-      "headline": "Quick commerce posts over 100% GOV growth with contribution margin improving 200 bps to -2.6%",
-      "date": "2026-01-29",
+      "headline": "Swiggy reports Q2 FY27 revenue of ₹7,783 crore",
+      "date": "2026",
       "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/quote/nse/SWIGGY"
-      }
-    },
-    {
-      "headline": "Swiggy publishes Q3 2026 quarterly earnings report and shareholder letter",
-      "date": "2026-01-29",
-      "source": {
-        "name": "Stock Analysis",
-        "url": "https://stockanalysis.com/quote/nse/SWIGGY"
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/stocks/swiggy-share-price"
       }
     }
   ]

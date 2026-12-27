@@ -1,35 +1,35 @@
 {
   "name": "Agilitas",
   "slug": "agilitas",
-  "parent": "Agilitas Sports Pvt Ltd",
+  "parent": "Agilitas Sports Private Limited",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas Sports is an Indian sportswear platform and vertically integrated footwear manufacturer co-founded by Abhishek Ganguly.",
-  "last_refreshed": "2026-12-18T10:01:09.249Z",
+  "description": "Agilitas is an Indian footwear and sports brand operating under its parent entity Agilitas Sports Private Limited.",
+  "last_refreshed": "2026-12-27T10:43:12.295Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Unlisted private entity",
+    "note": "Agilitas Sports Private Limited is a privately held Indian entity and is not publicly listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 14000000000,
+    "value": 10151000000,
     "currency": "INR",
-    "period": "FY2026",
-    "confidence": "press_estimate",
+    "period": "FY2025",
+    "confidence": "disclosed",
     "source": {
-      "name": "AskFuzz / Economic Times",
-      "url": "https://askfuzz.ai/discover/news/startups/virat-kohli-becomes-agilitas-second-largest-shareholder",
-      "date": "2026"
+      "name": "Inc42",
+      "url": "https://inc42.com/company/agilitas-sports",
+      "date": "2026-01-01"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -38,17 +38,13 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1120000000,
-    "value_high": 1680000000,
+    "value_low": 1015100000,
+    "value_high": 1522650000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Estimated at 8%–12% of FY2026 reported revenue of ₹1,400 crore based on standard sportswear and footwear industry marketing-to-revenue benchmarks.",
-    "source": {
-      "name": "AskFuzz",
-      "url": "https://askfuzz.ai/discover/news/startups/virat-kohli-becomes-agilitas-second-largest-shareholder",
-      "date": "2026"
-    }
+    "derivation": "Estimated at 10% to 15% of FY2025 revenue (₹1,015.1 Crore), based on standard sports footwear and apparel sector marketing-to-revenue benchmarks.",
+    "source": null
   },
   "trend_history": {
     "stock": [],
@@ -69,27 +65,27 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas raises ₹225 Cr from Rainmatter and Nexus Venture Partners",
-      "date": "2026-06-18",
+      "headline": "Agilitas, backed by Virat Kohli, in advanced talks to acquire Yuvraj Singh-backed Sports365",
+      "date": "2026-07-01",
       "source": {
-        "name": "Tracxn / Startup Researcher",
-        "url": "https://tracxn.com/d/legal-entities/india/agilitas-sports-private-limited/__--eXRpv1ljriYRhElLZR3qYbvGa3fsYBwn5y1iAMBsE"
+        "name": "Moneycontrol",
+        "url": "https://tracxn.com/d/companies/agilitas/__JxocU9Bdh5tPo8EpwxzeDHVTClTHmLA4nzseQDLYvas"
       }
     },
     {
-      "headline": "Anushka Sharma acquires stake in Agilitas to co-create One8 Yoga brand",
+      "headline": "Agilitas Sports Secures Rs 225 Crore Funding from Nexus Venture Partners and Rainmatter",
+      "date": "2026-06-03",
+      "source": {
+        "name": "VCCircle",
+        "url": "https://tracxn.com/d/companies/agilitas/__JxocU9Bdh5tPo8EpwxzeDHVTClTHmLA4nzseQDLYvas"
+      }
+    },
+    {
+      "headline": "Anushka Sharma Acquires Stake in Agilitas, to Co-create One8 Yoga Brand",
       "date": "2026-05-29",
       "source": {
         "name": "Moneycontrol",
-        "url": "https://tracxn.com/d/legal-entities/india/agilitas-sports-private-limited/__--eXRpv1ljriYRhElLZR3qYbvGa3fsYBwn5y1iAMBsE"
-      }
-    },
-    {
-      "headline": "Agilitas plans 50 stores and brings HOKA footwear to India",
-      "date": "2026",
-      "source": {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/topic/agilitas-sports-revenue-growth"
+        "url": "https://tracxn.com/d/companies/agilitas/__JxocU9Bdh5tPo8EpwxzeDHVTClTHmLA4nzseQDLYvas"
       }
     }
   ]

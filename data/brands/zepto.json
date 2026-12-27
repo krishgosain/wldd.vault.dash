@@ -4,66 +4,51 @@
   "parent": "Kiranakart Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Quick Commerce",
-  "description": "Zepto is an Indian quick-commerce company operating 10-minute grocery and essentials delivery, owned by Kiranakart Technologies Pvt Ltd (renamed Zepto Limited).",
-  "last_refreshed": "2026-12-18T10:12:36.298Z",
+  "description": "Zepto is an Indian quick-commerce grocery delivery platform operated by Kiranakart Technologies Pvt Ltd.",
+  "last_refreshed": "2026-12-27T10:46:50.562Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Zepto is an unlisted private entity preparing for an IPO.",
+    "note": "Private entity; unlisted shares traded OTC around ₹26.5 in December 2026.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 22623.58,
-    "currency": "INR",
+    "currency": "INR Crore",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "India Marketing",
+      "name": "India Marketing - Zepto Company Profile",
       "url": "https://india-marketing.jp/en/india-company/zepto",
-      "date": "2026-05-01"
+      "date": "2026-12-17"
     }
   },
   "operating_profit": {
     "value": -5905.19,
-    "currency": "INR",
+    "currency": "INR Crore",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Inc42",
-      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
-      "date": "2026-06-10"
+      "name": "India Marketing - Zepto Company Profile",
+      "url": "https://india-marketing.jp/en/india-company/zepto",
+      "date": "2026-12-17"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertising Expense",
-        "value": 1389.12,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Other Operating Expenditure",
-        "value": 27637.63,
-        "confidence": "modeled"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1389.12,
-    "value_high": 1389.12,
-    "currency": "INR",
+    "value_low": 2262.36,
+    "value_high": 3393.54,
+    "currency": "INR Crore",
     "period": "FY2026",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed advertising expense of ₹1,389.12 crore for FY2026 reported in updated DRHP filings.",
-    "source": {
-      "name": "Inc42",
-      "url": "https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs",
-      "date": "2026-06-10"
-    }
+    "tier": "3_modeled",
+    "derivation": "Estimated at 10% to 15% of FY2026 operating revenue (₹22,623.58 crore), based on standard Indian quick-commerce industry benchmarks for sales and promotion intensity.",
+    "source": null
   },
   "trend_history": {
     "stock": [],
@@ -74,11 +59,11 @@
       },
       {
         "period": "FY2024",
-        "value": 4455
+        "value": 4454
       },
       {
         "period": "FY2025",
-        "value": 11110
+        "value": 11109.94
       },
       {
         "period": "FY2026",
@@ -88,16 +73,16 @@
   },
   "business_updates": [
     {
-      "headline": "Zepto filed DRHP with SEBI targeting an ₹8,010 crore IPO",
-      "date": "2026-06-08",
+      "headline": "Zepto IPO reportedly paused with discussions ongoing for ₹1,000 Cr pre-IPO placement",
+      "date": "2026-07-30",
       "source": {
-        "name": "BuyUnlistedShares",
-        "url": "https://buyunlistedshares.com/unlisted-shares/zepto-unlisted-shares"
+        "name": "Rupeia Independent Report",
+        "url": "https://www.rupeia.com/aif/independent-report/rupeia-deep-report-19-zepto"
       }
     },
     {
-      "headline": "Zepto received SEBI observation letter following confidential IPO filing",
-      "date": "2026-05-01",
+      "headline": "SEBI cleared Zepto DRHP with observation letter issued for ₹8,010 Cr IPO issue",
+      "date": "2026-05-08",
       "source": {
         "name": "India Marketing",
         "url": "https://india-marketing.jp/en/india-company/zepto"
