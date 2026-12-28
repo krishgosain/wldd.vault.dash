@@ -1,18 +1,18 @@
 {
   "name": "Audible",
   "slug": "audible",
-  "parent": "Amazon.com, Inc.",
+  "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Audio Streaming",
-  "description": "Audible is a digital audiobook and audio entertainment subscription service, operating as a wholly owned subsidiary of Amazon.com, Inc.",
-  "last_refreshed": "2026-12-24T10:59:11.319Z",
+  "description": "Audible is an audiobook and digital audio content subscription service owned as a wholly-owned subsidiary by Amazon.com, Inc.",
+  "last_refreshed": "2026-12-28T12:26:08.304Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Audible is a wholly owned subsidiary of Amazon (NASDAQ: AMZN) and has no separate ticker.",
+    "note": "Audible is a wholly-owned subsidiary of Amazon (NASDAQ: AMZN) and is not separately publicly traded.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -20,7 +20,11 @@
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "not_found",
-    "source": null
+    "source": {
+      "name": "FourWeekMBA",
+      "url": "https://fourweekmba.com/audible-business-model",
+      "date": "2026"
+    }
   },
   "operating_profit": {
     "value": null,
@@ -35,15 +39,15 @@
   },
   "marketing_spend": {
     "value_low": 40000000,
-    "value_high": 65000000,
+    "value_high": 60000000,
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying an estimated industry-standard marketing-to-revenue ratio of 15% to 25% for audio subscription platforms to Audible's third-party estimated annualized mobile app revenue of ~$264M-$312M ($22M-$26M/month).",
+    "derivation": "Calculated by applying an industry-standard 15%-20% digital content marketing-to-revenue ratio to Audible's estimated annualized net app revenue of $264M-$312M ($22M-$26M/month based on Airbridge data).",
     "source": {
       "name": "Airbridge",
       "url": "https://www.airbridge.io/en/app-revenue/audible",
-      "date": "2026-10"
+      "date": "2026"
     }
   },
   "trend_history": {
@@ -61,19 +65,19 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon Subscription Services segment revenue reaches $14.006 billion in Q3 2026",
-      "date": "2026-10",
+      "headline": "Audible opens month-long listening lounge in New York",
+      "date": "2026",
       "source": {
-        "name": "Market.us",
-        "url": "https://market.us/press-release/top-8-audiobook-leaders-redefining-modern-storytelling"
+        "name": "Investing.com",
+        "url": "https://www.investing.com/news/company-news/audible-opens-monthlong-listening-lounge-in-new-york-93CH-4649963"
       }
     },
     {
-      "headline": "Audible records double-digit year-over-year global listening time growth",
-      "date": "2026-10",
+      "headline": "Audible records nearly 6 billion listening hours in 2025 as global membership expands",
+      "date": "2026",
       "source": {
-        "name": "Tamtam",
-        "url": "https://www.tamtam.ai/c/audible/account-plan"
+        "name": "Market.us",
+        "url": "https://market.us/press-release/top-8-audiobook-leaders-redefining-modern-storytelling"
       }
     }
   ]

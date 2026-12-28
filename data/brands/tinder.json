@@ -4,15 +4,15 @@
   "parent": "Match Group",
   "entity_type": "public_parent",
   "category": "Social / Dating",
-  "description": "Tinder is a global location-based dating and social connection mobile application operated as the flagship brand of parent company Match Group, Inc. (NASDAQ: MTCH).",
-  "last_refreshed": "2026-12-24T10:58:18.479Z",
+  "description": "Tinder is a global online dating application operating as the flagship subsidiary and primary revenue generator of publicly listed parent company Match Group, Inc.",
+  "last_refreshed": "2026-12-28T12:23:36.445Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Tinder is a subsidiary brand of Match Group, Inc. and does not have a standalone stock ticker; parent trades as MTCH.",
+    "note": "Tinder does not trade under its own ticker; investment exposure is through parent company Match Group, Inc. (NASDAQ: MTCH).",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -23,7 +23,7 @@
     "source": {
       "name": "DCF Modeling",
       "url": "https://dcfmodeling.com/blogs/investors/mtch-investor-profile",
-      "date": "2026-05-06"
+      "date": "2026-01-01"
     }
   },
   "operating_profit": {
@@ -38,13 +38,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 70290000,
-    "value_high": 117150000,
+    "value_low": 70000000,
+    "value_high": 117000000,
     "currency": "USD",
     "period": "Q1 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a category-standard 15%-25% marketing-to-revenue ratio for digital dating platforms to Tinder's reported Q1 2026 direct revenue of $468.6 million.",
-    "source": null
+    "derivation": "Estimated by applying a standard consumer tech and dating app marketing-to-revenue ratio of 15%–25% to Tinder's disclosed Q1 2026 revenue of $468.6 million.",
+    "source": {
+      "name": "DCF Modeling",
+      "url": "https://dcfmodeling.com/blogs/investors/mtch-investor-profile",
+      "date": "2026-01-01"
+    }
   },
   "trend_history": {
     "stock": [
@@ -94,6 +98,10 @@
       },
       {
         "date": "2026-12-18",
+        "value": 42.43
+      },
+      {
+        "date": "2026-12-23",
         "value": 42.43
       }
     ],
@@ -159,6 +167,10 @@
         "value": 480000000
       },
       {
+        "period": "Q4",
+        "value": 463800000
+      },
+      {
         "period": "Q4 2023",
         "value": 493000000
       },
@@ -174,7 +186,7 @@
   },
   "business_updates": [
     {
-      "headline": "Colorado court denies Section 230 immunity for Match Group over algorithm-liability claims",
+      "headline": "Colorado court denies Section 230 immunity for Match Group in algorithm-liability lawsuit",
       "date": "2026-12-07",
       "source": {
         "name": "StockNews.AI",
@@ -182,19 +194,19 @@
       }
     },
     {
-      "headline": "Tinder daily active users return to year-over-year growth in Q3 2026",
+      "headline": "Tinder US Daily Active Users return to YoY growth after over three years of decline",
       "date": "2026-11-02",
       "source": {
-        "name": "24/7 Wall St.",
-        "url": "https://www.247wallst.com/companies/mtch/earnings"
+        "name": "Finsee",
+        "url": "https://finsee.ai/earnings/mtch/2026/q3/en"
       }
     },
     {
-      "headline": "Match Group revenue increases 9% in Q1 2026 supported by Tinder user growth",
-      "date": "2026-05-07",
+      "headline": "Match Group shifts strategy toward offline dating and social events to attract Gen Z users",
+      "date": "2026-05-06",
       "source": {
-        "name": "Ad-hoc News",
-        "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/match-group-stock-trades-steady-as-tinder-growth-supports-q1-2026-earnings/69814253"
+        "name": "StockNews.AI",
+        "url": "https://stocknews.ai/zh-tw/company-stock/tinder"
       }
     }
   ]

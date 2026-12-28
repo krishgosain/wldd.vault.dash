@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "EdTech",
-  "description": "Duolingo, Inc. is a standalone public language-learning platform offering digital language courses, subscription services, and online English proficiency testing.",
-  "last_refreshed": "2026-12-24T10:52:42.448Z",
+  "description": "Duolingo is a public EdTech platform offering language learning applications, digital subscriptions, and online English proficiency assessments.",
+  "last_refreshed": "2026-12-28T12:13:29.657Z",
   "stock": {
     "applicable": true,
     "value": 172.66,
     "currency": "USD",
-    "ticker": "DUOL",
+    "ticker": "NASDAQ:DUOL",
     "as_of": "2026-12-22",
-    "note": "Closing stock price on NASDAQ",
+    "note": "Closing price on NASDAQ",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -23,7 +23,7 @@
     "source": {
       "name": "celsmar.com",
       "url": "https://celsmar.com/en/stocks/duolingo",
-      "date": "2026-12-22"
+      "date": ""
     }
   },
   "operating_profit": {
@@ -34,26 +34,20 @@
     "source": {
       "name": "celsmar.com",
       "url": "https://celsmar.com/en/stocks/duolingo",
-      "date": "2026-12-22"
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Development costs (Q3 2026)",
-        "value": 107700000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 156000000,
-    "value_high": 208000000,
+    "value_low": 155700000,
+    "value_high": 207600000,
     "currency": "USD",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled using an industry-standard 15–20% marketing-to-revenue benchmark for B2C SaaS and consumer EdTech platforms against Duolingo's FY2025 revenue of $1.04B USD.",
+    "derivation": "Estimated at 15% to 20% of total revenue ($1.038B in FY2025) based on standard industry sales and marketing expenditure benchmarks for global EdTech and freemium subscription platforms.",
     "source": null
   },
   "trend_history": {
@@ -147,6 +141,10 @@
         "value": 166.38
       },
       {
+        "date": "2026-12-18",
+        "value": 176.68
+      },
+      {
         "date": "2026-12-22",
         "value": 172.66
       }
@@ -224,19 +222,19 @@
   },
   "business_updates": [
     {
-      "headline": "JPMorgan upgrades Duolingo to Overweight with a $200 price target based on daily active user growth",
+      "headline": "Duolingo reports Q3 2026 revenue of $309 million, beating consensus estimates",
+      "date": "2026-11-04",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/duolingo-nasdaq-duol-q3-2026-221902289.html"
+      }
+    },
+    {
+      "headline": "JPMorgan upgrades Duolingo stock to Overweight",
       "date": "2026-12-11",
       "source": {
         "name": "Longbridge",
         "url": "https://longbridge.com/en/quote/DUOL.US"
-      }
-    },
-    {
-      "headline": "Q3 2026 revenue rises 13.7% YoY to $309.0M while development costs expand to $107.7M",
-      "date": "2026-11-04",
-      "source": {
-        "name": "StockTitan",
-        "url": "https://www.stocktitan.net/overview/DUOL"
       }
     }
   ]

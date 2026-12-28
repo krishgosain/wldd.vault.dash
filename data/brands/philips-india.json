@@ -4,15 +4,15 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is the Indian subsidiary of Netherlands-based Koninklijke Philips N.V., operating across health systems, personal health, software innovation services, and consumer lifestyle products.",
-  "last_refreshed": "2026-12-24T10:56:22.640Z",
+  "description": "Philips India Limited is an Indian health technology and consumer lifestyle company operating as a majority-owned subsidiary of Netherlands-based Koninklijke Philips N.V.",
+  "last_refreshed": "2026-12-28T12:20:46.712Z",
   "stock": {
     "applicable": false,
     "value": null,
-    "currency": "INR",
+    "currency": "EUR",
     "ticker": null,
     "as_of": null,
-    "note": "Philips India is an unlisted entity in India; parent company Koninklijke Philips N.V. is publicly traded under ticker PHIA.AS on Euronext Amsterdam.",
+    "note": "Philips India is an unlisted entity; ultimate parent Koninklijke Philips N.V. trades on Euronext Amsterdam under ticker PHIA.AS.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -23,18 +23,18 @@
     "source": {
       "name": "ETBrandEquity",
       "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980",
-      "date": "2026-12-11"
+      "date": "2026-03-31"
     }
   },
   "operating_profit": {
-    "value": 364.8,
+    "value": 689.9,
     "currency": "INR Cr",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "The Hindu BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/philips-india-fy26-revenue-rises-97-to-7169-cr-profit-up-18-to-3648-cr/article71803422.ece",
-      "date": "2026-12-11"
+      "name": "Stockify",
+      "url": "https://stockify.net.in/companies/philips-india-ltd-unlisted-share",
+      "date": "2026-03-31"
     }
   },
   "expenses": {
@@ -58,11 +58,11 @@
     "currency": "INR Cr",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed as 'advertising promotional expenses' of ₹179.7 crore in Philips India's FY26 regulatory filings with the Registrar of Companies (accessed via Tofler).",
+    "derivation": "Disclosed directly in RoC financial filings as advertising and promotional expenses of ₹179.7 crore for FY26 (up 22.5% YoY).",
     "source": {
       "name": "ETBrandEquity",
       "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980",
-      "date": "2026-12-11"
+      "date": "2026-03-31"
     }
   },
   "trend_history": {
@@ -161,16 +161,16 @@
   },
   "business_updates": [
     {
-      "headline": "Philips India FY26 revenue rises 9.7% to ₹7,169 cr; profit up 18% to ₹364.8 cr",
-      "date": "2026-12-11",
+      "headline": "Philips India FY26 revenue rises 9.7% to ₹7,169 crore; net profit grows 18% to ₹364.8 crore",
+      "date": "2026-03-31",
       "source": {
-        "name": "The Hindu BusinessLine",
-        "url": "https://www.thehindubusinessline.com/companies/philips-india-fy26-revenue-rises-97-to-7169-cr-profit-up-18-to-3648-cr/article71803422.ece"
+        "name": "ETBrandEquity",
+        "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980"
       }
     },
     {
-      "headline": "Health Systems leads FY26 vertical growth contributing ₹3,539.2 crore while Innovation Services reaches ₹2,607.9 crore",
-      "date": "2026-12-11",
+      "headline": "Health Systems vertical leads Philips India growth, contributing ₹3,539.2 crore in FY26",
+      "date": "2026-03-31",
       "source": {
         "name": "Business Standard",
         "url": "https://www.business-standard.com/companies/news/philips-india-fy26-revenue-rises-9-7-to-7-169-crore-profit-up-18-126121100583_1.html"

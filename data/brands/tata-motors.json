@@ -4,26 +4,26 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto",
-  "description": "Tata Motors Limited is an Indian public automotive manufacturing enterprise that produces passenger vehicles, commercial vehicles, and electric vehicles.",
-  "last_refreshed": "2026-12-24T10:55:43.934Z",
+  "description": "Tata Motors Limited is a leading Indian multinational automotive manufacturing company producing commercial vehicles, passenger vehicles, and electric vehicles.",
+  "last_refreshed": "2026-12-28T12:15:16.995Z",
   "stock": {
     "applicable": true,
-    "value": 253,
+    "value": 283.8,
     "currency": "INR",
     "ticker": "TATAMOTORS.NS",
-    "as_of": "2026-12-23",
-    "note": "Closing stock price on the National Stock Exchange (NSE) as of December 23, 2026.",
+    "as_of": "2026-10-14",
+    "note": "Reflects Tata Motors share price on the NSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 98201,
+    "value": 84979,
     "currency": "INR",
-    "period": "Q2 FY2026-2027",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Kotak Neo",
-      "url": "https://www.kotakneo.com/stocks/tata-motors-passenger-vehicles-share-price",
-      "date": "2026-12-23"
+      "name": "Upstox",
+      "url": "https://upstox.com/stocks/tata-motors-limited-share-price/INE1TAE01010",
+      "date": "2026-12-01"
     }
   },
   "operating_profit": {
@@ -34,20 +34,36 @@
     "source": {
       "name": "Upstox",
       "url": "https://upstox.com/stocks/tata-motors-limited-share-price/INE1TAE01010",
-      "date": "2026-12-23"
+      "date": "2026-12-01"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Materials cost",
+        "value": 57021.4,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Employee cost",
+        "value": 5786,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "Other expenses",
+        "value": 13416.8,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1700,
-    "value_high": 2550,
+    "value_low": 1274.68,
+    "value_high": 2549.37,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated using an automotive industry marketing-to-revenue ratio of 2.0% to 3.0% applied against Tata Motors reported FY2026 revenue of ₹84,979 crore.",
+    "derivation": "Modeled using an auto OEM benchmark of 1.5% to 3.0% marketing expenditure as a proportion of total revenue, applied to Tata Motors' FY2026 reported revenue of ₹84,979 crore.",
     "source": null
   },
   "trend_history": {
@@ -200,7 +216,7 @@
       },
       {
         "period": "Q1 FY2027",
-        "value": 193290000000
+        "value": 20667
       },
       {
         "period": "Q1 FY26",
@@ -219,6 +235,10 @@
         "value": 98201
       },
       {
+        "period": "Q2 FY2027",
+        "value": 25338
+      },
+      {
         "period": "Q3 2026",
         "value": 696050000000
       }
@@ -226,15 +246,15 @@
   },
   "business_updates": [
     {
-      "headline": "Tata Motors reports consolidated Q2 FY2026-2027 revenue of ₹98,201 crore",
-      "date": "2026-12-23",
+      "headline": "Tata Motors reported Q2 FY27 standalone revenue of ₹23,900 crore with EBITDA margin at 11.7%",
+      "date": "2026-10-23",
       "source": {
-        "name": "Kotak Neo",
-        "url": "https://www.kotakneo.com/stocks/tata-motors-passenger-vehicles-share-price"
+        "name": "Rupeezy",
+        "url": "https://rupeezy.in/stocks/tata-motors-ltd?exchange=nse"
       }
     },
     {
-      "headline": "Tata Motors holds analyst and institutional investor group meetings with 33+ firms",
+      "headline": "Domestic VAHAN market share reached 36.2% in H1 FY27, led by 55.7% share in heavy commercial vehicles",
       "date": "2026-11-16",
       "source": {
         "name": "Zerodha",

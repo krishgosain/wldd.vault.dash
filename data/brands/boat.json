@@ -4,15 +4,15 @@
   "parent": "Imagine Marketing Ltd.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "boAt is an Indian consumer audio and wearables brand owned by pre-IPO entity Imagine Marketing Limited.",
-  "last_refreshed": "2026-12-18T10:17:35.512Z",
+  "description": "boAt is an Indian consumer electronics brand focusing on audio equipment and wearables, owned by Imagine Marketing Ltd.",
+  "last_refreshed": "2026-12-28T12:09:24.084Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Imagine Marketing Limited is currently unlisted and has filed an Updated Draft Red Herring Prospectus (UDRHP) for a planned IPO.",
+    "note": "Imagine Marketing Ltd. (boAt) is a private unlisted entity in India.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -27,25 +27,19 @@
     }
   },
   "operating_profit": {
-    "value": 1175000000,
+    "value": 1425000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "unlistedcart.com",
-      "url": "https://unlistedcart.com/boat-imagine-marketing-limited",
-      "date": "2026-12-04"
+      "name": "ETRetail",
+      "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/accessories/boat-posts-rs-142-crore-ebitda-revenue-at-rs-3097-8-crore/124336035",
+      "date": "2025-09-05"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertising and marketing spend (FY2023)",
-        "value": 4280000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
     "value_low": 4280000000,
@@ -53,7 +47,7 @@
     "currency": "INR",
     "period": "FY2023",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in parent Imagine Marketing Limited's financial disclosures reported by ShareSaathi, showing FY23 advertising and marketing spend at ₹428 crore.",
+    "derivation": "Disclosed advertising and marketing expense reported for Imagine Marketing Ltd. in FY23 financial disclosures (ballooned from ₹99 crore in FY22 to ₹428 crore in FY23 before rationalization).",
     "source": {
       "name": "ShareSaathi",
       "url": "https://sharesaathi.com/blogs/boat-ipo-2026-27-status-is-imagine-marketing-listed-when-will-boat-list",
@@ -91,19 +85,19 @@
   },
   "business_updates": [
     {
-      "headline": "boAt parent company Imagine Marketing files ₹1,500 Cr UDRHP for IPO",
-      "date": "2025-10-29",
-      "source": {
-        "name": "Indian Retailer",
-        "url": "https://indianretailer.com/news/boat-parent-company-imagine-marketing-files-rs-1500-cr-ipo-sebi"
-      }
-    },
-    {
-      "headline": "boAt FY26 net profit rises 38% to ₹84.5 crore as wearables turn profitable",
+      "headline": "boAt FY26 net profit rises 38% to ₹84.5 crore, wearables turn profitable",
       "date": "2026-08-26",
       "source": {
         "name": "Business Standard",
         "url": "https://home.turangga.workers.dev/read-https-www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html"
+      }
+    },
+    {
+      "headline": "Imagine Marketing files updated DRHP for ₹1,500 Cr IPO",
+      "date": "2025-10-29",
+      "source": {
+        "name": "Ensual",
+        "url": "https://ensual.in/case-studies/boat"
       }
     }
   ]

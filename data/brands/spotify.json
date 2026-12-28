@@ -4,57 +4,55 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a standalone public audio streaming provider offering subscription-based and ad-supported audio services globally.",
-  "last_refreshed": "2026-12-24T10:57:02.239Z",
+  "description": "Spotify Technology S.A. is a public standalone audio streaming platform offering music, podcasts, and audiobooks via subscription and ad-supported tiers.",
+  "last_refreshed": "2026-12-28T12:21:32.933Z",
   "stock": {
     "applicable": true,
-    "value": 590.23,
+    "value": 621.6,
     "currency": "USD",
     "ticker": "SPOT",
-    "as_of": "2026-11-20",
-    "note": "Closing price as of November 20, 2026.",
+    "as_of": "2026-12-24",
+    "note": "Closing stock price on NYSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 4969000000,
-    "currency": "EUR",
-    "period": "Q3 2026",
+    "value": 21110000000,
+    "currency": "USD",
+    "period": "TTM 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Akka",
-      "url": "https://www.akka.app/post/spotify-stock",
-      "date": "2026-10-22"
+      "name": "WallStreetZen",
+      "url": "https://www.wallstreetzen.com/stocks/us/nyse/spot",
+      "date": "2026-12-23"
     }
   },
   "operating_profit": {
-    "value": 672000000,
-    "currency": "EUR",
-    "period": "Q3 2026",
+    "value": 2600000000,
+    "currency": "USD",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Akka",
-      "url": "https://www.akka.app/post/spotify-stock",
-      "date": "2026-10-22"
+      "name": "Stock Titan",
+      "url": "https://www.stocktitan.net/overview/SPOT",
+      "date": "2026-12-24"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Marketing and AI operating expense investments",
-        "value": 200000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "press_estimate"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1900000000,
-    "value_high": 2300000000,
-    "currency": "EUR",
-    "period": "FY2026",
+    "value_low": 1688800000,
+    "value_high": 2533200000,
+    "currency": "USD",
+    "period": "TTM 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard audio streaming industry marketing ratio of 10% to 12% to Spotify's estimated annual revenue base of €19.88B (extrapolated from Q3 2026 revenue of €4.969B).",
-    "source": null
+    "derivation": "Calculated by applying a standard audio streaming industry sales and marketing benchmark of 8-12% of total revenue to Spotify's TTM revenue of $21.11 billion.",
+    "source": {
+      "name": "WallStreetZen",
+      "url": "https://www.wallstreetzen.com/stocks/us/nyse/spot",
+      "date": "2026-12-23"
+    }
   },
   "trend_history": {
     "stock": [
@@ -153,6 +151,18 @@
       {
         "date": "2026-12-02",
         "value": 625.1
+      },
+      {
+        "date": "2026-12-17",
+        "value": 582.15
+      },
+      {
+        "date": "2026-12-23",
+        "value": 612.74
+      },
+      {
+        "date": "2026-12-24",
+        "value": 621.6
       }
     ],
     "revenue": [
@@ -218,7 +228,7 @@
       },
       {
         "period": "FY2025",
-        "value": 17186000000
+        "value": 20200000000
       },
       {
         "period": "FY2025 S&M",
@@ -243,16 +253,20 @@
       {
         "period": "Q4 2025",
         "value": 4531000000
+      },
+      {
+        "period": "TTM 2026",
+        "value": 21110000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Spotify reports Q3 2026 revenue of €4.969 billion and operating income of €672 million",
-      "date": "2026-10-22",
+      "headline": "Spotify reaches milestone of 300 million paying Premium subscribers",
+      "date": "2026-07-01",
       "source": {
-        "name": "Akka",
-        "url": "https://www.akka.app/post/spotify-stock"
+        "name": "Charged Alpha",
+        "url": "https://www.youtube.com/watch?v=sJzUsGn5k9M"
       }
     },
     {
@@ -261,6 +275,14 @@
       "source": {
         "name": "Walnut AI Investing App",
         "url": "https://walnutinvest.com/stocks/spot"
+      }
+    },
+    {
+      "headline": "Spotify ad revenue growth accelerates to 9% in Q3",
+      "date": "2026-11-01",
+      "source": {
+        "name": "AOL",
+        "url": "https://www.aol.com/articles/spotify-stock-tuning-next-big-140302000.html"
       }
     }
   ]

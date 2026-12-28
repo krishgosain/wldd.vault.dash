@@ -4,66 +4,50 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. operates a global ride-hailing, food delivery (Uber Eats), and freight logistics platform.",
-  "last_refreshed": "2026-12-24T10:50:07.474Z",
+  "description": "Uber Technologies, Inc. is a publicly traded technology company providing ride-hailing, food delivery, and mobility marketplace services globally.",
+  "last_refreshed": "2026-12-28T12:12:45.392Z",
   "stock": {
     "applicable": true,
-    "value": 59.83,
+    "value": 60.86,
     "currency": "USD",
     "ticker": "UBER",
-    "as_of": "2026-12-18",
-    "note": "Reflects Uber Technologies, Inc. share price on the NYSE.",
+    "as_of": "2026-12-28",
+    "note": "Reflects NYSE:UBER closing stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 14766000000,
+    "value": 52020000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "UBER SEC Filings - Uber Technologies, Inc 10-K, 10-Q, 8-K Forms",
-      "url": "https://www.stocktitan.net/sec-filings/UBER",
-      "date": "2026-11-01"
+      "name": "Tavily Knowledge",
+      "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
+      "date": "2026-12-28"
     }
   },
   "operating_profit": {
-    "value": 1447000000,
+    "value": 2300000000,
     "currency": "USD",
     "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "UBER SEC Filings - Uber Technologies, Inc 10-K, 10-Q, 8-K Forms",
-      "url": "https://www.stocktitan.net/sec-filings/UBER",
-      "date": "2026-11-01"
+      "name": "TradingNEWS",
+      "url": "https://www.tradingnews.com/news/uber-stock-uber-at-60-86-eyes-70-usd-target-fifth-day-gain-after-record-slide-robotaxi-fears",
+      "date": "2026-12-28"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Cost of Sales",
-        "value": 9440000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Selling and Administration Expenses",
-        "value": 2610000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Operating Expenses",
-        "value": 13320000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1180000000,
-    "value_high": 1770000000,
+    "value_low": 4161600000,
+    "value_high": 5202000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 8% to 12% of Q3 2026 total revenue ($14.77B), representing the category benchmark range for sales and marketing intensity in consumer technology and marketplace platforms.",
+    "derivation": "Estimated at 8%-10% of reported annual revenue ($52.02B) based on industry-standard sales and marketing intensity ratios for global consumer tech marketplace platforms.",
     "source": null
   },
   "trend_history": {
@@ -110,7 +94,7 @@
       },
       {
         "date": "2026-11-20",
-        "value": 65.45
+        "value": 63.47
       },
       {
         "date": "2026-11-26",
@@ -121,6 +105,10 @@
         "value": 66.12
       },
       {
+        "date": "2026-12-03",
+        "value": 65.34
+      },
+      {
         "date": "2026-12-08",
         "value": 62.38
       },
@@ -129,8 +117,16 @@
         "value": 60.37
       },
       {
+        "date": "2026-12-15",
+        "value": 57.61
+      },
+      {
         "date": "2026-12-18",
         "value": 59.83
+      },
+      {
+        "date": "2026-12-28",
+        "value": 60.86
       }
     ],
     "revenue": [
@@ -196,7 +192,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 14766000000
+        "value": 14770000000
       },
       {
         "period": "Q4 2025",
@@ -206,19 +202,19 @@
   },
   "business_updates": [
     {
-      "headline": "Uber Q3 2026 gross bookings rise 20% to $59.8 billion with monthly active platform consumers reaching 215 million",
-      "date": "2026-11-20",
+      "headline": "Uber Q3 2026 Gross Bookings grew 20% to $59.8B with Non-GAAP operating income reaching $2.3B",
+      "date": "2026-11-04",
       "source": {
-        "name": "Walnut AI Investing App",
-        "url": "https://walnutinvest.com/stocks/uber"
+        "name": "Quantisnow",
+        "url": "https://app.quantisnow.com/ticker/UBER"
       }
     },
     {
-      "headline": "Uber reports Q3 2026 revenue of $14.77 billion and GAAP operating income of $1.45 billion",
-      "date": "2026-11-01",
+      "headline": "Goldman Sachs sets USD 110.00 price target for Uber Technologies stock",
+      "date": "2026-12-15",
       "source": {
-        "name": "Stock Titan",
-        "url": "https://www.stocktitan.net/sec-filings/UBER"
+        "name": "Ad-hoc-news",
+        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/uber-technologies-stock-goldman-sachs-sets-usd-110-00-target-for-uber/70375119"
       }
     }
   ]

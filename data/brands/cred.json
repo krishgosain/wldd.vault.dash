@@ -1,18 +1,18 @@
 {
   "name": "CRED",
   "slug": "cred",
-  "parent": "Dreamplug Technologies Private Limited",
+  "parent": "Dreamplug Technologies Pvt Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "CRED is an Indian members-only fintech platform operated by Dreamplug Technologies Private Limited offering credit card bill payments, lending, rewards, and wealth management services.",
-  "last_refreshed": "2026-12-18T10:23:44.151Z",
+  "description": "CRED is an Indian members-only fintech platform operated by Dreamplug Technologies Pvt Ltd. that offers credit card bill payments, rewards, lending, and wealth management services.",
+  "last_refreshed": "2026-12-28T12:10:53.074Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Unlisted private company",
+    "note": "CRED is a privately held unlisted company.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -23,7 +23,7 @@
     "source": {
       "name": "UnlistedCart",
       "url": "https://unlistedcart.com/cred-dreamplug-technologies-unlisted-share-report",
-      "date": "2026"
+      "date": ""
     }
   },
   "operating_profit": {
@@ -34,7 +34,7 @@
     "source": {
       "name": "UnlistedCart",
       "url": "https://unlistedcart.com/cred-dreamplug-technologies-unlisted-share-report",
-      "date": "2026"
+      "date": ""
     }
   },
   "expenses": {
@@ -42,13 +42,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 5470000000,
-    "value_high": 8200000000,
+    "value_low": 4180000000,
+    "value_high": 4180000000,
     "currency": "INR",
-    "period": "FY2025",
-    "tier": "3_modeled",
-    "derivation": "Modeled using a standard consumer fintech marketing-to-revenue ratio benchmark of 20% to 30% applied against CRED's reported FY25 operating revenue of ₹2,735 crore.",
-    "source": null
+    "period": "FY2021",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed marketing and other expenses reached Rs 418 crore in FY21, driven primarily by IPL-related campaigns.",
+    "source": {
+      "name": "Multiples VC",
+      "url": "https://multiples.vc/private-comps/cred",
+      "date": ""
+    }
   },
   "trend_history": {
     "stock": [],
@@ -63,7 +67,7 @@
       },
       {
         "period": "FY2021",
-        "value": 880000000
+        "value": 955000000
       },
       {
         "period": "FY2023",
@@ -78,6 +82,10 @@
         "value": 27350000000
       },
       {
+        "period": "FY2026",
+        "value": 28460000000
+      },
+      {
         "period": "FY21",
         "value": 955300000
       },
@@ -89,19 +97,19 @@
   },
   "business_updates": [
     {
-      "headline": "Meta led a $900 million Series H funding round in CRED, valuing the fintech firm at $4.5 billion.",
+      "headline": "Meta leads $900M Series H round at $4.5B valuation; Founder Kunal Shah steps down as CEO",
       "date": "2026-06",
       "source": {
-        "name": "PrivoraCapital",
-        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
+        "name": "Akta.pro",
+        "url": "https://akta.pro/company-profiles/0000nie/cred"
       }
     },
     {
-      "headline": "Founder Kunal Shah stepped down as CEO of CRED to join WhatsApp as Global CEO.",
-      "date": "2026-06",
+      "headline": "RBI clears parent company Dreamplug's buyout to take 100% ownership of Newtap Finance",
+      "date": "2026",
       "source": {
-        "name": "PrivoraCapital",
-        "url": "https://www.privoracapital.com/demo2/CRED-%28Dreamplug-Technologies-Private-Limited%29"
+        "name": "Deal Announcements",
+        "url": "https://dealannouncements.com/articles/rbi-clears-cred-parent-s-buyout-of-74-78-in-newtap-finance"
       }
     }
   ]
