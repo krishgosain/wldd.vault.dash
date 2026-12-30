@@ -4,15 +4,15 @@
   "parent": "Hector Beverages Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "F&B",
-  "description": "Paper Boat is an Indian traditional beverage and juice brand operated by Hector Beverages Pvt Ltd.",
-  "last_refreshed": "2026-12-27T10:42:13.946Z",
+  "description": "Paper Boat is an Indian beverage brand owned by Hector Beverages Pvt Ltd, known for traditional and fruit-based drinks.",
+  "last_refreshed": "2026-12-30T11:12:25.357Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Paper Boat is a private brand under Hector Beverages Pvt Ltd and is not publicly traded.",
+    "note": "Not applicable as Hector Beverages Pvt Ltd is a privately held Indian company.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,8 +21,8 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Entrackr",
-      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "name": "Zane Marketing",
+      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
       "date": "2026-08-08"
     }
   },
@@ -32,30 +32,25 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Entrackr",
-      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "name": "Zane Marketing",
+      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
       "date": "2026-08-08"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Material costs",
-        "value": 4850000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Selling and distribution expenses",
+        "label": "Selling and Distribution Expenses",
         "value": 670000000,
         "confidence": "disclosed"
       },
       {
-        "label": "Advertising and promotional expenditure",
+        "label": "Advertising and Promotional Expenditure",
         "value": 280000000,
         "confidence": "disclosed"
       },
       {
-        "label": "Job work charges",
+        "label": "Job Work Charges",
         "value": 250000000,
         "confidence": "disclosed"
       }
@@ -68,10 +63,10 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed as ₹28 crore for advertising and promotional expenditure in Hector Beverages Pvt Ltd's FY26 financial statements filed with the Registrar of Companies (RoC).",
+    "derivation": "Disclosed in annual financial filings with the Registrar of Companies (RoC) as advertising and promotional expenditure of ₹28 crore for FY26.",
     "source": {
-      "name": "Entrackr",
-      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "name": "StartUp Now Daily",
+      "url": "https://startupnowdaily.com/paper-boat-parent-hector-beverages-reports-%E2%82%B9760-crore-revenue-in-fy26-profit-drops-96",
       "date": "2026-08-08"
     }
   },
@@ -110,19 +105,11 @@
   },
   "business_updates": [
     {
-      "headline": "Hector Beverages FY26 revenue rises 13.8% to ₹760 Cr while net profit drops 96% to ₹2 Cr",
+      "headline": "Hector Beverages Reports ₹760 Crore Revenue in FY26 as Operating Expenses Surges 22%",
       "date": "2026-08-08",
       "source": {
-        "name": "Entrackr",
-        "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163"
-      }
-    },
-    {
-      "headline": "Paper Boat shifts operational strategy towards traded goods, representing 75% of FY26 revenue",
-      "date": "2026-08-08",
-      "source": {
-        "name": "Zane Marketing",
-        "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline"
+        "name": "MitchelLake",
+        "url": "https://mitchellake.com/intelligence/wire/hector-beverages-restructuring-2026-08-08"
       }
     }
   ]

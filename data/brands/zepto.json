@@ -4,15 +4,15 @@
   "parent": "Kiranakart Technologies Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Quick Commerce",
-  "description": "Zepto is an Indian quick-commerce grocery delivery platform operated by Kiranakart Technologies Pvt Ltd.",
-  "last_refreshed": "2026-12-27T10:46:50.562Z",
+  "description": "Zepto is an Indian 10-minute quick-commerce delivery platform operated by Kiranakart Technologies Pvt Ltd (renamed Zepto Ltd).",
+  "last_refreshed": "2026-12-30T11:16:52.950Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Private entity; unlisted shares traded OTC around ₹26.5 in December 2026.",
+    "note": "Unlisted private entity preparing for IPO",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "India Marketing - Zepto Company Profile",
+      "name": "Zepto | The 10-Minute Delivery Player That Doubled Revenue in FY2026",
       "url": "https://india-marketing.jp/en/india-company/zepto",
-      "date": "2026-12-17"
+      "date": "2026-05-01"
     }
   },
   "operating_profit": {
@@ -32,9 +32,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "India Marketing - Zepto Company Profile",
+      "name": "Zepto | The 10-Minute Delivery Player That Doubled Revenue in FY2026",
       "url": "https://india-marketing.jp/en/india-company/zepto",
-      "date": "2026-12-17"
+      "date": "2026-05-01"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 2262.36,
-    "value_high": 3393.54,
+    "value_low": 1131,
+    "value_high": 1810,
     "currency": "INR Crore",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 10% to 15% of FY2026 operating revenue (₹22,623.58 crore), based on standard Indian quick-commerce industry benchmarks for sales and promotion intensity.",
+    "derivation": "Modeled at 5% to 8% of FY2026 operating revenue (₹22,623.58 crore) based on category-typical marketing-to-revenue ratios for quick-commerce platforms.",
     "source": null
   },
   "trend_history": {
@@ -73,7 +73,7 @@
   },
   "business_updates": [
     {
-      "headline": "Zepto IPO reportedly paused with discussions ongoing for ₹1,000 Cr pre-IPO placement",
+      "headline": "Zepto IPO reportedly paused with pre-IPO placement discussed at $4.5B valuation",
       "date": "2026-07-30",
       "source": {
         "name": "Rupeia Independent Report",
@@ -81,11 +81,19 @@
       }
     },
     {
-      "headline": "SEBI cleared Zepto DRHP with observation letter issued for ₹8,010 Cr IPO issue",
+      "headline": "Zepto receives observation letter from SEBI following confidential IPO DRHP filing",
       "date": "2026-05-08",
       "source": {
-        "name": "India Marketing",
+        "name": "Zepto | The 10-Minute Delivery Player That Doubled Revenue in FY2026",
         "url": "https://india-marketing.jp/en/india-company/zepto"
+      }
+    },
+    {
+      "headline": "Kiranakart Technologies Private Limited officially renamed Zepto Ltd ahead of public listing",
+      "date": "2025-04-01",
+      "source": {
+        "name": "IPOVista",
+        "url": "https://ipovista.com/ipo/zepto"
       }
     }
   ]

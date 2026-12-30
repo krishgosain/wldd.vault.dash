@@ -4,28 +4,28 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is a global video streaming and digital entertainment service owned by Amazon (AMZN).",
-  "last_refreshed": "2026-12-27T10:39:27.290Z",
+  "description": "Prime Video is an over-the-top (OTT) video streaming platform operated by Amazon.com Inc., offering movies, TV series, original content, and live sports.",
+  "last_refreshed": "2026-12-30T11:09:45.843Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Amazon (AMZN), not Prime Video specifically.",
+    "note": "Reflects parent company Amazon (NASDAQ: AMZN), not Prime Video specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "Q3 2026",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "Q3 2026",
     "confidence": "not_found",
     "source": null
   },
@@ -37,7 +37,7 @@
         "confidence": "disclosed"
       },
       {
-        "label": "Video and music expense (Jan-Sep 2026)",
+        "label": "Video and music expense (9M 2026)",
         "value": 18800000000,
         "confidence": "disclosed"
       }
@@ -50,8 +50,12 @@
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard 10% to 15% streaming industry marketing-to-revenue benchmark against Prime Video's disclosed annualized revenue run rate in the tens of billions ($20B-$30B range).",
-    "source": null
+    "derivation": "Modeled using an estimated 10% to 15% marketing-to-revenue benchmark for major streaming services applied against Prime Video's disclosed annual revenue run rate in the tens of billions of dollars ($20B–$30B+).",
+    "source": {
+      "name": "FilmBunch",
+      "url": "https://www.filmbunch.com/2026/10/amazon-prime-video-profitable-q3-2026-content-spending-5-9bn",
+      "date": "2026-10-29"
+    }
   },
   "trend_history": {
     "stock": [
@@ -141,7 +145,7 @@
   },
   "business_updates": [
     {
-      "headline": "Prime Video announced as profitable standalone business with annualized revenue in tens of billions of dollars",
+      "headline": "Amazon CEO Andy Jassy discloses Prime Video is profitable in its own right with revenue run rate in tens of billions",
       "date": "2026-10-29",
       "source": {
         "name": "FilmBunch",
@@ -149,19 +153,11 @@
       }
     },
     {
-      "headline": "Amazon MGM Studios surpasses $1.2 billion in global box office in 2026",
+      "headline": "Amazon reports Q3 2026 video and music expense of $5.9 billion",
       "date": "2026-10-29",
       "source": {
-        "name": "informitv",
-        "url": "https://informitv.com/2026/10/29/amazon-prime-video-now-profitable"
-      }
-    },
-    {
-      "headline": "Thursday Night Football audience grows 16% to average 17.7 million viewers in 2026 season start",
-      "date": "2026-10-30",
-      "source": {
-        "name": "tafs uz",
-        "url": "https://tafs.uz/en/2026/10/30/prime-video-named-a-business-with-tens-of-billions-of-dollars-in-revenue-for-the-first-time"
+        "name": "FilmBunch",
+        "url": "https://www.filmbunch.com/2026/10/amazon-prime-video-profitable-q3-2026-content-spending-5-9bn"
       }
     }
   ]

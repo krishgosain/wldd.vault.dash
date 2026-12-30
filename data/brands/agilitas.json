@@ -4,15 +4,15 @@
   "parent": "Agilitas Sports Private Limited",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian footwear and sports brand operating under its parent entity Agilitas Sports Private Limited.",
-  "last_refreshed": "2026-12-27T10:43:12.295Z",
+  "description": "Agilitas is an Indian sportswear and performance footwear company operated by parent entity Agilitas Sports Private Limited.",
+  "last_refreshed": "2026-12-30T11:14:13.479Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Agilitas Sports Private Limited is a privately held Indian entity and is not publicly listed.",
+    "note": "Agilitas Sports Private Limited is a privately registered company and is not publicly listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -27,23 +27,27 @@
     }
   },
   "operating_profit": {
-    "value": null,
+    "value": -861000000,
     "currency": "INR",
     "period": "FY2025",
-    "confidence": "not_found",
-    "source": null
+    "confidence": "press_estimate",
+    "source": {
+      "name": "ETTextile",
+      "url": "https://textile.economictimes.indiatimes.com/news/manufacturing-retailing/agilitas-plans-50-new-stores-as-hoka-enters-india/136765104",
+      "date": "2026-01-01"
+    }
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1015100000,
-    "value_high": 1522650000,
+    "value_low": 812000000,
+    "value_high": 1218000000,
     "currency": "INR",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Estimated at 10% to 15% of FY2025 revenue (₹1,015.1 Crore), based on standard sports footwear and apparel sector marketing-to-revenue benchmarks.",
+    "derivation": "Modeled assuming a standard marketing-to-revenue benchmark of 8% to 12% for fast-growing sportswear and performance footwear brands in India, applied to Agilitas Sports' FY25 revenue of ₹1,015.1 Cr.",
     "source": null
   },
   "trend_history": {
@@ -65,27 +69,19 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas, backed by Virat Kohli, in advanced talks to acquire Yuvraj Singh-backed Sports365",
-      "date": "2026-07-01",
+      "headline": "Agilitas Plans 50 New Stores and Retail Push for HOKA Shoes in India",
+      "date": "2026-01-01",
       "source": {
-        "name": "Moneycontrol",
-        "url": "https://tracxn.com/d/companies/agilitas/__JxocU9Bdh5tPo8EpwxzeDHVTClTHmLA4nzseQDLYvas"
+        "name": "ETTextile",
+        "url": "https://textile.economictimes.indiatimes.com/news/manufacturing-retailing/agilitas-plans-50-new-stores-as-hoka-enters-india/136765104"
       }
     },
     {
-      "headline": "Agilitas Sports Secures Rs 225 Crore Funding from Nexus Venture Partners and Rainmatter",
+      "headline": "Agilitas Sports Secures ₹225 Crore Funding from Nexus Venture Partners and Rainmatter",
       "date": "2026-06-03",
       "source": {
         "name": "VCCircle",
-        "url": "https://tracxn.com/d/companies/agilitas/__JxocU9Bdh5tPo8EpwxzeDHVTClTHmLA4nzseQDLYvas"
-      }
-    },
-    {
-      "headline": "Anushka Sharma Acquires Stake in Agilitas, to Co-create One8 Yoga Brand",
-      "date": "2026-05-29",
-      "source": {
-        "name": "Moneycontrol",
-        "url": "https://tracxn.com/d/companies/agilitas/__JxocU9Bdh5tPo8EpwxzeDHVTClTHmLA4nzseQDLYvas"
+        "url": "https://tracxn.com/d/companies/agilitas/__TSw7AGSFziiaFwBTtn9eb_qA2C_UcO1FMp0tD8E5a2Y"
       }
     }
   ]

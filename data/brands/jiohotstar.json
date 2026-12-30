@@ -1,18 +1,18 @@
 {
   "name": "JioHotstar",
   "slug": "jiohotstar",
-  "parent": "JioStar",
+  "parent": "JioStar (Reliance Industries / The Walt Disney Company JV)",
   "entity_type": "india_private_registered",
   "category": "OTT",
-  "description": "JioHotstar is an Indian digital video streaming platform operated by JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
-  "last_refreshed": "2026-12-24T10:59:38.502Z",
+  "description": "JioHotstar is a leading Indian subscription video-on-demand OTT streaming platform owned by JioStar, a joint venture between Reliance Industries and The Walt Disney Company.",
+  "last_refreshed": "2026-12-30T11:07:00.503Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "JioHotstar is a brand owned by unlisted joint venture JioStar; ultimate parent Reliance Industries is listed on NSE (RELIANCE.NS) and Disney on NYSE (DIS).",
+    "note": "JioHotstar is an unlisted brand under JioStar JV; ultimate parent Reliance Industries trades publicly as RELIANCE.NS.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,20 +21,20 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "BharatFast",
-      "url": "https://bharatfast.com/english/business/jiohotstar-profit-fy26-results/32335",
-      "date": ""
+      "name": "Top 10 OTT Platforms in India 2026",
+      "url": "https://www.teluguvaaditv.com/2026/12/top-10-ott-platforms-in-india-2026.html",
+      "date": "2026-12"
     }
   },
   "operating_profit": {
-    "value": 48850000000,
+    "value": 32100000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Indian Startup News on Instagram",
-      "url": "https://www.instagram.com/p/DXomOpqmPHh?hl=en",
-      "date": ""
+      "name": "Top 10 OTT Platforms in India 2026",
+      "url": "https://www.teluguvaaditv.com/2026/12/top-10-ott-platforms-in-india-2026.html",
+      "date": "2026-12"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 37257600000,
-    "value_high": 55886400000,
+    "value_low": 46572000000,
+    "value_high": 77620000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated using an OTT industry typical marketing-to-revenue ratio of 12% to 18% applied against JioHotstar's FY26 operating revenue of ₹31,048 crore.",
+    "derivation": "Modeled by applying an OTT industry-standard marketing-to-revenue ratio benchmark of 15% to 25% against JioStar/JioHotstar's disclosed FY26 revenue of ₹31,048 crore.",
     "source": null
   },
   "trend_history": {
@@ -86,6 +86,10 @@
         "value": 72320000000
       },
       {
+        "period": "Q2 FY2027",
+        "value": 68060000000
+      },
+      {
         "period": "Q2 FY26",
         "value": 72320000000
       },
@@ -101,27 +105,27 @@
   },
   "business_updates": [
     {
-      "headline": "JioHotstar reports ₹31,048 crore revenue and ₹3,228 crore profit in FY26 following Reliance-Disney merger",
-      "date": "",
+      "headline": "JioStar revenue rises 10.1% to ₹6,806 crore in Q2 FY27 with 440 million monthly active users",
+      "date": "2026-10",
       "source": {
-        "name": "BharatFast",
+        "name": "FilmBunch",
+        "url": "https://www.filmbunch.com/2026/10/jiostar-q2-fy27-results-revenue-6806-crore-jiohotstar-440m-users"
+      }
+    },
+    {
+      "headline": "JioHotstar reports ₹31,048 crore revenue and ₹3,228 crore profit in FY26 results",
+      "date": "2026-04",
+      "source": {
+        "name": "Bharat Fast",
         "url": "https://bharatfast.com/english/business/jiohotstar-profit-fy26-results/32335"
       }
     },
     {
-      "headline": "JioHotstar hits record global streaming peak concurrency of 72.5 million during ICC Men's T20 World Cup final",
-      "date": "",
+      "headline": "JioHotstar crosses 100 million paid users driven by IPL and ICC Champions Trophy",
+      "date": "2025-04",
       "source": {
-        "name": "Indian Startup News on Instagram",
-        "url": "https://www.instagram.com/p/DXomOpqmPHh?hl=en"
-      }
-    },
-    {
-      "headline": "JioHotstar monthly active users reach 530 million in Q1 FY27 on strong IPL streaming traction",
-      "date": "",
-      "source": {
-        "name": "Course Hero",
-        "url": "https://www.coursehero.com/file/255990988/Reliance-Disney-JioStar-Sections-F-G-Hdocx"
+        "name": "Rediff Moneynews",
+        "url": "https://money.rediff.com/news/market/jiostar-revenue-hits-rs-10-006-cr-jiohotstar-crosses-100-million-paid-users/25840420250425"
       }
     }
   ]

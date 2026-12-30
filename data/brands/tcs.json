@@ -4,15 +4,15 @@
   "parent": "Tata Group",
   "entity_type": "public_standalone",
   "category": "IT Services",
-  "description": "Tata Consultancy Services (TCS) is a global information technology services, consulting, and business solutions provider, operating as a subsidiary of the Tata Group.",
-  "last_refreshed": "2026-12-27T10:45:06.171Z",
+  "description": "Tata Consultancy Services (TCS) is a global IT services, consulting, and business solutions organization and a subsidiary of Tata Sons Private Limited (Tata Group).",
+  "last_refreshed": "2026-12-30T11:15:46.403Z",
   "stock": {
     "applicable": true,
     "value": 2468.2,
     "currency": "INR",
     "ticker": "TCS.NS",
     "as_of": "2026-12-24",
-    "note": "Standalone stock listing for Tata Consultancy Services Ltd on the National Stock Exchange of India.",
+    "note": "Reflects TCS standalone stock price on the National Stock Exchange (NSE).",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -21,7 +21,7 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "MARKET PULSE",
+      "name": "LinkedIn Pulse",
       "url": "https://www.linkedin.com/pulse/market-pulse-tcs-profit-machine-behind-tata-group-yatharth-sharma-a3bkc",
       "date": "2026-12-24"
     }
@@ -32,28 +32,22 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "MARKET PULSE",
+      "name": "LinkedIn Pulse",
       "url": "https://www.linkedin.com/pulse/market-pulse-tcs-profit-machine-behind-tata-group-yatharth-sharma-a3bkc",
       "date": "2026-12-24"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Operating Expenses (Sep 2026 Quarter)",
-        "value": 543730000000,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 13351050000,
-    "value_high": 26702100000,
+    "value_low": 20000000000,
+    "value_high": 32000000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard enterprise IT services category benchmark of 0.5% to 1.0% marketing spend against TCS's reported FY2026 revenue of ₹2,67,021 crore.",
+    "derivation": "Modeled using a standard IT services sector benchmark ratio of 0.75% to 1.2% of total sales applied to TCS's FY2026 annual revenue of ₹2,67,021 crore, as dedicated marketing and advertising expenditures are not separately disclosed in the sources.",
     "source": null
   },
   "trend_history": {
@@ -260,18 +254,10 @@
   },
   "business_updates": [
     {
-      "headline": "TCS reports Q1 FY27 revenue of ₹72,275 crore with annualized AI revenue reaching $2.6 billion",
-      "date": "2026-07-09",
+      "headline": "TCS reports quarterly revenue of ₹73,188 crore for Q2 FY2027 with annualized AI services revenue reaching $3.1 billion",
+      "date": "2026-09-30",
       "source": {
-        "name": "Stockfin",
-        "url": "https://www.stockfin.ai/news/TCS/2026-07-09/financial-results"
-      }
-    },
-    {
-      "headline": "Annualized AI services revenue jumps to $3.1 billion despite quarterly deal pipeline dropping 4% YoY",
-      "date": "2026-12-24",
-      "source": {
-        "name": "Zerodha Markets",
+        "name": "Zerodha",
         "url": "https://zerodha.com/markets/stocks/NSE/TCS"
       }
     }

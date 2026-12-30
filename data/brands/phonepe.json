@@ -1,39 +1,39 @@
 {
   "name": "PhonePe",
   "slug": "phonepe",
-  "parent": "PhonePe Pvt Ltd.",
+  "parent": "PhonePe Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "PhonePe is an Indian digital payments and financial technology platform majority-owned by retail giant Walmart.",
-  "last_refreshed": "2026-12-27T10:49:35.405Z",
+  "description": "PhonePe is an Indian digital payments and financial services platform majority-owned by Walmart.",
+  "last_refreshed": "2026-12-30T11:18:12.187Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "PhonePe is a private entity preparing for an IPO; majority owner Walmart is publicly traded (NYSE: WMT).",
+    "note": "Privately held and majority-owned by Walmart; currently preparing for an IPO in Q1 2027.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 48890000000,
     "currency": "INR",
-    "period": "H1 FY27",
+    "period": "H1 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Business Standard",
-      "url": "https://www.business-standard.com/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html",
+      "name": "CEOWORLD magazine",
+      "url": "https://ceoworld.biz/2026/12/09/phonepe-posts-first-consolidated-profit-as-walmart-revives-15-billion-ipo",
       "date": "2026-12-09"
     }
   },
   "operating_profit": {
-    "value": 11200000000,
+    "value": 201200000,
     "currency": "INR",
-    "period": "H1 FY27",
+    "period": "H1 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "YourStory",
-      "url": "https://x.com/YourStoryCo/status/2130546899728142659",
+      "name": "CEOWORLD magazine",
+      "url": "https://ceoworld.biz/2026/12/09/phonepe-posts-first-consolidated-profit-as-walmart-revives-15-billion-ipo",
       "date": "2026-12-09"
     }
   },
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 4889000000,
-    "value_high": 7333500000,
+    "value_low": 7333500000,
+    "value_high": 9778000000,
     "currency": "INR",
-    "period": "H1 FY27",
+    "period": "H1 FY2027",
     "tier": "3_modeled",
-    "derivation": "Modeled using a category-typical fintech marketing-to-revenue benchmark ratio of 10% to 15% applied to PhonePe's disclosed H1 FY27 operating revenue of ₹4,889 crore.",
+    "derivation": "Modeled as 15% to 20% of reported H1 FY2027 revenue (₹4,889 crore), aligned with standard marketing-to-revenue expense ratios for major Indian fintech platforms.",
     "source": null
   },
   "trend_history": {
@@ -109,19 +109,27 @@
   },
   "business_updates": [
     {
-      "headline": "PhonePe reports first consolidated net profit of ₹201.2 crore in H1 FY27 ahead of planned IPO",
-      "date": "2026-12-09",
-      "source": {
-        "name": "Business Standard",
-        "url": "https://www.business-standard.com/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html"
-      }
-    },
-    {
-      "headline": "Walmart revives PhonePe's $15 billion IPO targeting early 2027 market debut",
+      "headline": "PhonePe reports first-ever consolidated net profit of ₹201.2 crore in H1 FY27",
       "date": "2026-12-09",
       "source": {
         "name": "CEOWORLD magazine",
         "url": "https://ceoworld.biz/2026/12/09/phonepe-posts-first-consolidated-profit-as-walmart-revives-15-billion-ipo"
+      }
+    },
+    {
+      "headline": "PhonePe revives IPO plans targeting $12–15 billion valuation ahead of Q1 2027 market debut",
+      "date": "2026-12-09",
+      "source": {
+        "name": "Orissa POST Live",
+        "url": "https://x.com/OrissaPOSTLive/status/2130541225489150428"
+      }
+    },
+    {
+      "headline": "PhonePe lending revenue grows 143% to ₹902 crore as merchant services drive H1 FY27 growth",
+      "date": "2026-12-09",
+      "source": {
+        "name": "YourStory",
+        "url": "https://x.com/YourStoryCo/status/2130546899728142659"
       }
     }
   ]

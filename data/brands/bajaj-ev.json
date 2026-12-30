@@ -4,32 +4,32 @@
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
   "category": "Auto / EV",
-  "description": "Bajaj EV is the electric vehicle division of Bajaj Auto Ltd., manufacturing electric two-wheelers and three-wheelers.",
-  "last_refreshed": "2026-12-27T10:42:37.191Z",
+  "description": "Bajaj EV is the electric vehicle business unit of listed Indian vehicle manufacturer Bajaj Auto Ltd., producing electric two-wheelers such as the Chetak electric scooter and electric three-wheelers.",
+  "last_refreshed": "2026-12-30T11:12:52.725Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": "BAJAJ-AUTO.NS",
-    "as_of": "2026-12-16",
-    "note": "Ticker reflects parent company Bajaj Auto Ltd., not the EV division specifically.",
+    "as_of": null,
+    "note": "Reflects parent company Bajaj Auto Ltd (BAJAJ-AUTO.NS), not Bajaj EV specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 55000000000,
     "currency": "INR",
-    "period": "H1 FY27",
+    "period": "H1 FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Multibagg",
+      "name": "Multibagg.ai",
       "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse",
-      "date": "2026-12-11"
+      "date": "unknown"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "INR",
-    "period": "H1 FY27",
+    "period": "H1 FY2026",
     "confidence": "not_found",
     "source": null
   },
@@ -38,12 +38,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 825000000,
+    "value_low": 1100000000,
     "value_high": 1650000000,
     "currency": "INR",
-    "period": "H1 FY27",
+    "period": "H1 FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using reported H1 FY27 EV revenue of ~Rs 5,500 crore and applying an automotive sector benchmark marketing-to-revenue ratio of 1.5% to 3.0%.",
+    "derivation": "Estimated at 2.0% to 3.0% of Bajaj EV's reported H1 FY2026 revenue of Rs 5,500 crore (INR 55,000,000,000), reflecting standard automotive industry marketing-to-revenue benchmarks for electric vehicle product lines.",
     "source": null
   },
   "trend_history": {
@@ -151,6 +151,10 @@
         "value": 47170000000
       },
       {
+        "period": "H1 FY2026",
+        "value": 55000000000
+      },
+      {
         "period": "H1 FY2027",
         "value": 55000000000
       },
@@ -174,27 +178,19 @@
   },
   "business_updates": [
     {
-      "headline": "Bajaj Auto reports H1 EV revenue of ~Rs 5,500 crore, making up 34% of domestic revenue",
-      "date": "2026-12-11",
+      "headline": "Bajaj Auto reports EV H1 revenue of ~Rs 5,500 crore with EV margins lifting domestic business profit",
+      "date": "2025-11-07",
       "source": {
-        "name": "Multibagg",
-        "url": "https://www.multibagg.ai/market-profit-concall-cmvzn0nea003k2vpefxn6mlse"
-      }
-    },
-    {
-      "headline": "Combined EV 2-wheeler and 3-wheeler volume approaches 2 lakh units in Q2 FY27",
-      "date": "2026-12-11",
-      "source": {
-        "name": "Multibagg",
+        "name": "Multibagg.ai",
         "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse"
       }
     },
     {
-      "headline": "Rapid expansion of EV portfolio drives standalone revenue past Rs 20,000 crore in Q2 FY27",
-      "date": "2026-10-27",
+      "headline": "Bajaj Auto EV business contributes nearly 35% of domestic revenue; plans Chetak production expansion to 80,000 units by Q4",
+      "date": "2026-10-28",
       "source": {
-        "name": "Finology Ticker",
-        "url": "https://ticker.finology.in/discover/market-update/bajaj-auto-q2-fy27-results-analysis"
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/bajaj-auto-shares-rise-3-after-q2-beat-estimates-jpmorgan-upgrades-to-overweight-clsa-sees-29-upside-14062097.html/amp"
       }
     }
   ]

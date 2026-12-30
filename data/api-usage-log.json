@@ -2,34 +2,6 @@
   "entries": [
     {
       "source": "daily_refresh",
-      "brand": "Amazon Now",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-30T09:56:30.908Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Prime Video",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-30T09:56:50.408Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "BGMI",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-30T09:57:16.701Z"
-    },
-    {
-      "source": "daily_refresh",
-      "brand": "Paper Boat",
-      "tavily_credits": 1,
-      "gemini_requests": 1,
-      "timestamp": "2026-09-30T09:57:35.129Z"
-    },
-    {
-      "source": "daily_refresh",
       "brand": "Bajaj EV",
       "tavily_credits": 1,
       "gemini_requests": 1,
@@ -3569,6 +3541,125 @@
       "tavily_credits": 1,
       "gemini_requests": 1,
       "timestamp": "2026-12-28T12:26:08.305Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "JioHotstar",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:07:00.509Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Amazon Shopping",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:07:48.373Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Amazon Now",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:08:22.281Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Prime Video",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:09:45.844Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "BGMI",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:10:30.560Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Paper Boat",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:12:25.357Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Bajaj EV",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:12:52.726Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Agilitas",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:14:13.480Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Wispr Flow",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:14:39.377Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Rapido",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:15:19.311Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "TCS",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:15:46.404Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Coca-Cola",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:16:15.188Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Zepto",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:16:52.951Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Swiggy",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:17:34.346Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "PhonePe",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:18:12.187Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "Nykaa",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:18:42.766Z"
+    },
+    {
+      "source": "daily_refresh",
+      "brand": "boAt",
+      "tavily_credits": 1,
+      "gemini_requests": 1,
+      "timestamp": "2026-12-30T11:19:17.507Z"
     }
   ]
 }

@@ -4,37 +4,37 @@
   "parent": "Amazon.com, Inc.",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the e-commerce retail platform operated by parent company Amazon.com, Inc., offering direct retail sales, third-party marketplace services, and subscription offerings.",
-  "last_refreshed": "2026-12-24T11:00:11.796Z",
+  "description": "Amazon Shopping is the flagship online retail and third-party marketplace brand operated by Amazon.com, Inc.",
+  "last_refreshed": "2026-12-30T11:07:48.372Z",
   "stock": {
     "applicable": false,
-    "value": 264.38,
+    "value": 274.21,
     "currency": "USD",
     "ticker": "AMZN",
-    "as_of": "2026-12-18",
-    "note": "Reflects parent company Amazon.com, Inc. (AMZN), not this individual brand.",
+    "as_of": "2026-12-24",
+    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 797460000000,
+    "value": 716920000000,
     "currency": "USD",
-    "period": "TTM Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Ticker & Price",
-      "url": "https://tickerandprice.com/stocks/amzn",
-      "date": "2026-11-24"
+      "name": "TickerStat",
+      "url": "https://tickerstat.com/AMZN",
+      "date": "2026-12-27"
     }
   },
   "operating_profit": {
-    "value": 28100000000,
+    "value": 79980000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Gotrade",
-      "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast",
-      "date": "2026-10-29"
+      "name": "Stock Titan",
+      "url": "https://www.stocktitan.net/sitemap/news/AMZN",
+      "date": "2026-12-24"
     }
   },
   "expenses": {
@@ -42,19 +42,27 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 39870000000,
-    "value_high": 55820000000,
+    "value_low": 35846000000,
+    "value_high": 57353600000,
     "currency": "USD",
-    "period": "TTM Q3 2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled at 5% to 7% of Amazon's TTM consolidated revenue of $797.46B, based on typical global tech and e-commerce enterprise sales and marketing expense ratios.",
+    "derivation": "Modeled using a standard global e-commerce industry benchmark of 5% to 8% applied to Amazon's FY2025 consolidated revenue of $716.92 billion.",
     "source": null
   },
   "trend_history": {
     "stock": [
       {
+        "date": "2025-12-24",
+        "value": 232.38
+      },
+      {
         "date": "2025-12-31",
         "value": 249.02
+      },
+      {
+        "date": "2026-02-09",
+        "value": 208.72
       },
       {
         "date": "2026-04-01",
@@ -123,6 +131,10 @@
       {
         "date": "2026-12-21",
         "value": 269.62
+      },
+      {
+        "date": "2026-12-24",
+        "value": 274.21
       }
     ],
     "revenue": [
@@ -190,19 +202,19 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon reports net sales of $201.9 billion in Q3 2026, up 12% YoY, with consolidated operating income reaching $28.1 billion.",
+      "headline": "Amazon Reports Record Q3 2026 Operating Margin of 13.9% with $28.1 Billion Operating Income",
       "date": "2026-10-29",
       "source": {
-        "name": "Gotrade",
-        "url": "https://www.heygotrade.com/en/market-outlook/amazon-stock-forecast"
+        "name": "SEC.gov",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm"
       }
     },
     {
-      "headline": "Amazon third-party seller services generated $46.5 billion and advertising services reached $19.6 billion in Q3 2026.",
-      "date": "2026-10-29",
+      "headline": "Amazon Trailing 12-Month Net Sales Reach $797.5 Billion through Q3 2026",
+      "date": "2026-11-24",
       "source": {
-        "name": "Reading Amazon's Financial Statements the Buffett Way (AMZN Q3 2026)",
-        "url": "https://www.youtube.com/watch?v=fUWf3bb_6z0"
+        "name": "Ticker & Price",
+        "url": "https://tickerandprice.com/stocks/amzn"
       }
     }
   ]
