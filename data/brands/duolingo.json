@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "EdTech",
-  "description": "Duolingo is a public EdTech platform offering language learning applications, digital subscriptions, and online English proficiency assessments.",
-  "last_refreshed": "2026-12-28T12:13:29.657Z",
+  "description": "Duolingo is a publicly traded language-learning software platform and educational technology company.",
+  "last_refreshed": "2026-12-31T11:34:40.104Z",
   "stock": {
     "applicable": true,
-    "value": 172.66,
+    "value": 172.68,
     "currency": "USD",
     "ticker": "NASDAQ:DUOL",
-    "as_of": "2026-12-22",
-    "note": "Closing price on NASDAQ",
+    "as_of": "2026-12-28",
+    "note": "Reflects closing stock price for NASDAQ: DUOL.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 1038000000,
+    "value": 1040000000,
     "currency": "USD",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "celsmar.com",
-      "url": "https://celsmar.com/en/stocks/duolingo",
-      "date": ""
+      "name": "Stoq Terminal",
+      "url": "https://stoqterminal.com/stock/DUOL",
+      "date": "2026-12-23"
     }
   },
   "operating_profit": {
-    "value": 135600000,
+    "value": 146100000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "12M ended Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "celsmar.com",
-      "url": "https://celsmar.com/en/stocks/duolingo",
-      "date": ""
+      "name": "Convexity",
+      "url": "https://convexityos.com/fundamentals/DUOL",
+      "date": "2026-12-18"
     }
   },
   "expenses": {
@@ -42,13 +42,17 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 155700000,
-    "value_high": 207600000,
+    "value_low": 100000000,
+    "value_high": 110000000,
     "currency": "USD",
-    "period": "FY2025",
-    "tier": "3_modeled",
-    "derivation": "Estimated at 15% to 20% of total revenue ($1.038B in FY2025) based on standard industry sales and marketing expenditure benchmarks for global EdTech and freemium subscription platforms.",
-    "source": null
+    "period": "Q3 2026",
+    "tier": "1_disclosed",
+    "derivation": "Disclosed in the Q3 2026 earnings call summary that non-compensation marketing spend was a bit over $100 million, with paid marketing representing about 60% of that spend.",
+    "source": {
+      "name": "TipRanks",
+      "url": "https://www.tipranks.com/stocks/mx:duol/earnings/q3-2026-report",
+      "date": "2026-11-03"
+    }
   },
   "trend_history": {
     "stock": [
@@ -147,6 +151,18 @@
       {
         "date": "2026-12-22",
         "value": 172.66
+      },
+      {
+        "date": "2026-12-23",
+        "value": 168.79
+      },
+      {
+        "date": "2026-12-24",
+        "value": 169
+      },
+      {
+        "date": "2026-12-28",
+        "value": 172.68
       }
     ],
     "revenue": [
@@ -188,7 +204,7 @@
       },
       {
         "period": "FY2025",
-        "value": 1038000000
+        "value": 1040000000
       },
       {
         "period": "Q1 2025",
@@ -222,19 +238,11 @@
   },
   "business_updates": [
     {
-      "headline": "Duolingo reports Q3 2026 revenue of $309 million, beating consensus estimates",
-      "date": "2026-11-04",
+      "headline": "Duolingo Q3 2026 revenue beats expectations up 13.7% YoY to $309M with 29% DAU growth acceleration",
+      "date": "2026-11-03",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/duolingo-nasdaq-duol-q3-2026-221902289.html"
-      }
-    },
-    {
-      "headline": "JPMorgan upgrades Duolingo stock to Overweight",
-      "date": "2026-12-11",
-      "source": {
-        "name": "Longbridge",
-        "url": "https://longbridge.com/en/quote/DUOL.US"
       }
     }
   ]

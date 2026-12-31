@@ -4,61 +4,62 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "E-commerce",
-  "description": "Meesho is an Indian e-commerce marketplace platform providing direct-to-consumer and social commerce services across value retail segments.",
-  "last_refreshed": "2026-12-28T12:11:29.475Z",
+  "description": "Meesho is an Indian e-commerce marketplace platform operating on a zero-commission model targeting price-sensitive consumers in smaller towns.",
+  "last_refreshed": "2026-12-31T11:32:11.827Z",
   "stock": {
     "applicable": true,
     "value": 274.75,
     "currency": "INR",
     "ticker": "MEESHO.NS",
     "as_of": "2026-12-08",
-    "note": "Listed on NSE and BSE on December 10, 2025 at an issue price of ₹111 per share.",
+    "note": "Listed on NSE and BSE on December 10, 2025 (formerly Fashnear Technologies Pvt Ltd)",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 12626,
+    "value": 126260000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zero to IPO | IPO List",
+      "name": "Zero to IPO",
       "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story",
       "date": "2026-12-08"
     }
   },
   "operating_profit": {
-    "value": -229,
+    "value": -2290000000,
     "currency": "INR",
     "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Zerodha Markets",
+      "name": "Zerodha",
       "url": "https://zerodha.com/markets/stocks/NSE/MEESHO",
-      "date": "2026-09-30"
+      "date": "2026-12-01"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Operating Expenses (Q2 FY27)",
-        "value": 4361,
+        "label": "Cloud Infrastructure (IPO Allocation)",
+        "value": 13900000000,
+        "confidence": "disclosed"
+      },
+      {
+        "label": "AI and Machine Learning Talent (IPO Allocation)",
+        "value": 4800000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 2579,
-    "value_high": 2579,
+    "value_low": 18939000000,
+    "value_high": 25252000000,
     "currency": "INR",
-    "period": "FY2025",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed in statutory filings as ₹2,579 crore for FY25, down from a historical peak of ₹3,883 crore in FY22.",
-    "source": {
-      "name": "UnpopularVoice",
-      "url": "https://unpopularvoice.com/articles",
-      "date": "2026-11-21"
-    }
+    "period": "FY2026",
+    "tier": "3_modeled",
+    "derivation": "Modeled assuming marketing and user creation expense represents 15% to 20% of total revenue (₹12,626 crore in FY26), typical for scale e-commerce platforms in India.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -72,7 +73,7 @@
       },
       {
         "date": "2025-12-10",
-        "value": 162.5
+        "value": 170.09
       },
       {
         "date": "2025-12-16",
@@ -178,15 +179,15 @@
       },
       {
         "period": "FY2024",
-        "value": 7615
+        "value": 76150000000
       },
       {
         "period": "FY2025",
-        "value": 9388
+        "value": 93900000000
       },
       {
         "period": "FY2026",
-        "value": 12626
+        "value": 126260000000
       },
       {
         "period": "FY25",
@@ -210,7 +211,7 @@
       },
       {
         "period": "Q2 FY2027",
-        "value": 4259
+        "value": 41315800000
       },
       {
         "period": "Q2 FY27 (Sep 2026)",
@@ -236,18 +237,18 @@
   },
   "business_updates": [
     {
-      "headline": "Meesho lists on NSE and BSE at ₹162.50, a 46.4% premium over the ₹111 issue price",
-      "date": "2025-12-10",
+      "headline": "Meesho reported 152% YoY NMV growth through its content commerce ecosystem",
+      "date": "2026-12-01",
       "source": {
-        "name": "Positional Calls",
-        "url": "https://positionalcalls.com/meesho-ipo-2025-complete-investment-guide"
+        "name": "Zerodha",
+        "url": "https://zerodha.com/markets/stocks/NSE/MEESHO"
       }
     },
     {
-      "headline": "Meesho reports Q2 FY27 revenue from operations of ₹4,131.58 crore, net loss narrows 67.8% YoY",
-      "date": "2026-11-22",
+      "headline": "Meesho completed market debut on NSE and BSE after Rs 5,421 crore IPO",
+      "date": "2025-12-10",
       "source": {
-        "name": "Zero to IPO | IPO List",
+        "name": "Zero to IPO",
         "url": "https://www.ipolist.in/blog/zero-to-ipo-meesho-story"
       }
     }

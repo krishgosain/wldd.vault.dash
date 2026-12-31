@@ -4,15 +4,15 @@
   "parent": "Koninklijke Philips N.V.",
   "entity_type": "india_private_registered",
   "category": "Consumer Electronics",
-  "description": "Philips India Limited is an Indian health technology and consumer lifestyle company operating as a majority-owned subsidiary of Netherlands-based Koninklijke Philips N.V.",
-  "last_refreshed": "2026-12-28T12:20:46.712Z",
+  "description": "Philips India is an unlisted Indian subsidiary of Netherlands-based health technology giant Koninklijke Philips N.V., operating across Health Systems, Personal Health, and Innovation Services.",
+  "last_refreshed": "2026-12-31T11:41:26.512Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "EUR",
     "ticker": null,
     "as_of": null,
-    "note": "Philips India is an unlisted entity; ultimate parent Koninklijke Philips N.V. trades on Euronext Amsterdam under ticker PHIA.AS.",
+    "note": "Philips India is an unlisted Indian entity; parent company Koninklijke Philips N.V. trades on Euronext Amsterdam under ticker PHIA.AS.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,20 +21,20 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "ETBrandEquity",
-      "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980",
-      "date": "2026-03-31"
+      "name": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/philips-india-fy26-revenue-rises-97-to-7169-cr-profit-up-18-to-3648-cr/article71803422.ece",
+      "date": "2026-12-11"
     }
   },
   "operating_profit": {
-    "value": 689.9,
+    "value": 364.8,
     "currency": "INR Cr",
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stockify",
-      "url": "https://stockify.net.in/companies/philips-india-ltd-unlisted-share",
-      "date": "2026-03-31"
+      "name": "ETBrandEquity",
+      "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980",
+      "date": "2026-12-11"
     }
   },
   "expenses": {
@@ -45,7 +45,7 @@
         "confidence": "disclosed"
       },
       {
-        "label": "Cost royalty",
+        "label": "Cost royalty paid to parent",
         "value": 42.8,
         "confidence": "disclosed"
       }
@@ -58,11 +58,11 @@
     "currency": "INR Cr",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed directly in RoC financial filings as advertising and promotional expenses of ₹179.7 crore for FY26 (up 22.5% YoY).",
+    "derivation": "Philips India reported advertising and promotional expenses of Rs 179.7 crore in its FY26 RoC filings.",
     "source": {
       "name": "ETBrandEquity",
       "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980",
-      "date": "2026-03-31"
+      "date": "2026-12-11"
     }
   },
   "trend_history": {
@@ -161,19 +161,11 @@
   },
   "business_updates": [
     {
-      "headline": "Philips India FY26 revenue rises 9.7% to ₹7,169 crore; net profit grows 18% to ₹364.8 crore",
-      "date": "2026-03-31",
+      "headline": "Philips India FY26 revenue rises 9.7% to Rs 7,169 cr; profit up 18% to Rs 364.8 cr",
+      "date": "2026-12-11",
       "source": {
-        "name": "ETBrandEquity",
-        "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/philips-india-fy26-revenue-rises-9-7-to-rs-7169-cr-profit-up-18-to-rs-364-8cr/136648980"
-      }
-    },
-    {
-      "headline": "Health Systems vertical leads Philips India growth, contributing ₹3,539.2 crore in FY26",
-      "date": "2026-03-31",
-      "source": {
-        "name": "Business Standard",
-        "url": "https://www.business-standard.com/companies/news/philips-india-fy26-revenue-rises-9-7-to-7-169-crore-profit-up-18-126121100583_1.html"
+        "name": "The Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/companies/philips-india-fy26-revenue-rises-97-to-7169-cr-profit-up-18-to-3648-cr/article71803422.ece"
       }
     }
   ]

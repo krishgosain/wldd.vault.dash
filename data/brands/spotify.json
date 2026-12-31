@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Audio Streaming",
-  "description": "Spotify Technology S.A. is a public standalone audio streaming platform offering music, podcasts, and audiobooks via subscription and ad-supported tiers.",
-  "last_refreshed": "2026-12-28T12:21:32.933Z",
+  "description": "Spotify Technology S.A. is a Luxembourg-based global audio streaming subscription service offering music, podcasts, and audiobooks.",
+  "last_refreshed": "2026-12-31T11:43:21.244Z",
   "stock": {
     "applicable": true,
     "value": 621.6,
     "currency": "USD",
     "ticker": "SPOT",
     "as_of": "2026-12-24",
-    "note": "Closing stock price on NYSE",
+    "note": "Reflects Spotify Technology S.A. (NYSE: SPOT) stock price.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 21110000000,
+    "value": 4970000000,
     "currency": "USD",
-    "period": "TTM 2026",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "WallStreetZen",
-      "url": "https://www.wallstreetzen.com/stocks/us/nyse/spot",
-      "date": "2026-12-23"
+      "name": "Whisone",
+      "url": "https://whisone.app/stocks/SPOT?view=financials",
+      "date": "2026-09-30"
     }
   },
   "operating_profit": {
-    "value": 2600000000,
+    "value": 672000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "Q3 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Titan",
-      "url": "https://www.stocktitan.net/overview/SPOT",
-      "date": "2026-12-24"
+      "name": "Whisone",
+      "url": "https://whisone.app/stocks/SPOT?view=financials",
+      "date": "2026-09-30"
     }
   },
   "expenses": {
@@ -42,16 +42,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1688800000,
-    "value_high": 2533200000,
+    "value_low": 1690000000,
+    "value_high": 2110000000,
     "currency": "USD",
-    "period": "TTM 2026",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Calculated by applying a standard audio streaming industry sales and marketing benchmark of 8-12% of total revenue to Spotify's TTM revenue of $21.11 billion.",
+    "derivation": "Estimated by applying an industry-standard 8-10% marketing-to-revenue ratio for global audio streaming platforms against Spotify's TTM revenue of $21.11 billion.",
     "source": {
       "name": "WallStreetZen",
       "url": "https://www.wallstreetzen.com/stocks/us/nyse/spot",
-      "date": "2026-12-23"
+      "date": "2026-12-28"
     }
   },
   "trend_history": {
@@ -163,6 +163,10 @@
       {
         "date": "2026-12-24",
         "value": 621.6
+      },
+      {
+        "date": "2026-12-28",
+        "value": 619.51
       }
     ],
     "revenue": [
@@ -248,7 +252,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 4969000000
+        "value": 4970000000
       },
       {
         "period": "Q4 2025",
@@ -262,15 +266,7 @@
   },
   "business_updates": [
     {
-      "headline": "Spotify reaches milestone of 300 million paying Premium subscribers",
-      "date": "2026-07-01",
-      "source": {
-        "name": "Charged Alpha",
-        "url": "https://www.youtube.com/watch?v=sJzUsGn5k9M"
-      }
-    },
-    {
-      "headline": "Spotify expands audiobooks offering and renews licensing deal with Joe Rogan",
+      "headline": "Spotify expands audiobooks offering and renews licensing agreement with Joe Rogan",
       "date": "2026-10-15",
       "source": {
         "name": "Walnut AI Investing App",
@@ -278,11 +274,19 @@
       }
     },
     {
-      "headline": "Spotify ad revenue growth accelerates to 9% in Q3",
-      "date": "2026-11-01",
+      "headline": "Spotify posts strong Q3 2026 financial results with revenue reaching €4.97B",
+      "date": "2026-09-30",
       "source": {
-        "name": "AOL",
-        "url": "https://www.aol.com/articles/spotify-stock-tuning-next-big-140302000.html"
+        "name": "TipRanks",
+        "url": "https://www.tipranks.com/news/company-announcements/spotify-posts-strong-revenue-and-operating-profit-growth-in-q3-2026-filing"
+      }
+    },
+    {
+      "headline": "Spotify monthly active users reach 788 million with 306 million premium subscribers",
+      "date": "2026-12-01",
+      "source": {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/watch?v=PkVRVcoFg3U"
       }
     }
   ]

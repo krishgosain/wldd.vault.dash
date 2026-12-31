@@ -4,37 +4,37 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Ride-hailing",
-  "description": "Uber Technologies, Inc. is a publicly traded technology company providing ride-hailing, food delivery, and mobility marketplace services globally.",
-  "last_refreshed": "2026-12-28T12:12:45.392Z",
+  "description": "Uber Technologies, Inc. operates a global platform powering ride-hailing services, Uber Eats delivery, and freight booking.",
+  "last_refreshed": "2026-12-31T11:34:16.497Z",
   "stock": {
     "applicable": true,
-    "value": 60.86,
+    "value": 61.67,
     "currency": "USD",
     "ticker": "UBER",
-    "as_of": "2026-12-28",
-    "note": "Reflects NYSE:UBER closing stock price.",
+    "as_of": "2026-12-24",
+    "note": "Reflects UBER stock closing price on NYSE",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 52020000000,
+    "value": 56500000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "TTM 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Tavily Knowledge",
-      "url": "https://tavily.com/knowledge/company/tU4a44V7jqK3",
-      "date": "2026-12-28"
+      "name": "Hindsight Media",
+      "url": "https://hindsight.media/markets/companies/uber",
+      "date": "2026-11-12"
     }
   },
   "operating_profit": {
-    "value": 2300000000,
+    "value": 7000000000,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "TTM 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TradingNEWS",
-      "url": "https://www.tradingnews.com/news/uber-stock-uber-at-60-86-eyes-70-usd-target-fifth-day-gain-after-record-slide-robotaxi-fears",
-      "date": "2026-12-28"
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-worth-more-rivals-182611478.html",
+      "date": "2026-12-22"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 4161600000,
-    "value_high": 5202000000,
+    "value_low": 4520000000,
+    "value_high": 6780000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "TTM 2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 8%-10% of reported annual revenue ($52.02B) based on industry-standard sales and marketing intensity ratios for global consumer tech marketplace platforms.",
+    "derivation": "Modeled at 8% to 12% of LTM revenue ($56.5 billion), reflecting typical marketing-to-revenue benchmarks for global tech marketplace platforms.",
     "source": null
   },
   "trend_history": {
@@ -94,7 +94,7 @@
       },
       {
         "date": "2026-11-20",
-        "value": 63.47
+        "value": 65.45
       },
       {
         "date": "2026-11-26",
@@ -123,6 +123,10 @@
       {
         "date": "2026-12-18",
         "value": 59.83
+      },
+      {
+        "date": "2026-12-24",
+        "value": 61.67
       },
       {
         "date": "2026-12-28",
@@ -192,7 +196,7 @@
       },
       {
         "period": "Q3 2026",
-        "value": 14770000000
+        "value": 14766000000
       },
       {
         "period": "Q4 2025",
@@ -202,19 +206,19 @@
   },
   "business_updates": [
     {
-      "headline": "Uber Q3 2026 Gross Bookings grew 20% to $59.8B with Non-GAAP operating income reaching $2.3B",
+      "headline": "Uber reported Q3 2026 gross bookings of $59.8B (up 20% YoY) and revenue of $14.77B",
       "date": "2026-11-04",
       "source": {
-        "name": "Quantisnow",
-        "url": "https://app.quantisnow.com/ticker/UBER"
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/sec-filings/UBER"
       }
     },
     {
-      "headline": "Goldman Sachs sets USD 110.00 price target for Uber Technologies stock",
-      "date": "2026-12-15",
+      "headline": "Uber Mobility segment generated $2.36B operating profit on $29.5B gross bookings in Q3 2026",
+      "date": "2026-11-01",
       "source": {
-        "name": "Ad-hoc-news",
-        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/uber-technologies-stock-goldman-sachs-sets-usd-110-00-target-for-uber/70375119"
+        "name": "FourWeekMBA",
+        "url": "https://fourweekmba.com/uber-new-years-eve-rides-8-operating-profit-per-100-booked"
       }
     }
   ]

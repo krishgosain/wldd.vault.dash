@@ -4,32 +4,32 @@
   "parent": "Match Group",
   "entity_type": "public_parent",
   "category": "Social / Dating",
-  "description": "Tinder is a global online dating application operating as the flagship subsidiary and primary revenue generator of publicly listed parent company Match Group, Inc.",
-  "last_refreshed": "2026-12-28T12:23:36.445Z",
+  "description": "Tinder is a social and dating application that operates as the flagship subsidiary and primary direct revenue driver of Match Group, Inc. (NASDAQ: MTCH).",
+  "last_refreshed": "2026-12-31T11:44:17.104Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Tinder does not trade under its own ticker; investment exposure is through parent company Match Group, Inc. (NASDAQ: MTCH).",
+    "note": "Tinder does not have its own stock ticker; its parent company Match Group, Inc. trades as MTCH.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 468600000,
+    "value": 1862900000,
     "currency": "USD",
-    "period": "Q1 2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "DCF Modeling",
-      "url": "https://dcfmodeling.com/blogs/investors/mtch-investor-profile",
-      "date": "2026-01-01"
+      "name": "FourWeekMBA",
+      "url": "https://fourweekmba.com/who-owns-tinder",
+      "date": "2026-04-17"
     }
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Q1 2026",
+    "period": "FY2025",
     "confidence": "not_found",
     "source": null
   },
@@ -38,16 +38,16 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 70000000,
-    "value_high": 117000000,
+    "value_low": 279435000,
+    "value_high": 465725000,
     "currency": "USD",
-    "period": "Q1 2026",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying a standard consumer tech and dating app marketing-to-revenue ratio of 15%–25% to Tinder's disclosed Q1 2026 revenue of $468.6 million.",
+    "derivation": "Modeled by applying an industry benchmark marketing-to-revenue ratio of 15% to 25% for consumer technology and dating services to Tinder's disclosed FY2025 direct revenue of $1.8629 billion.",
     "source": {
-      "name": "DCF Modeling",
-      "url": "https://dcfmodeling.com/blogs/investors/mtch-investor-profile",
-      "date": "2026-01-01"
+      "name": "FourWeekMBA",
+      "url": "https://fourweekmba.com/who-owns-tinder",
+      "date": "2026-04-17"
     }
   },
   "trend_history": {
@@ -140,11 +140,11 @@
       },
       {
         "period": "9M 2026",
-        "value": 1431600000
+        "value": 1392000000
       },
       {
         "period": "FY2025",
-        "value": 1920000000
+        "value": 1862900000
       },
       {
         "period": "Q1 2025",
@@ -186,7 +186,7 @@
   },
   "business_updates": [
     {
-      "headline": "Colorado court denies Section 230 immunity for Match Group in algorithm-liability lawsuit",
+      "headline": "Colorado court denies Section 230 immunity for Match Group, allowing algorithm-liability claims to proceed",
       "date": "2026-12-07",
       "source": {
         "name": "StockNews.AI",
@@ -194,7 +194,7 @@
       }
     },
     {
-      "headline": "Tinder US Daily Active Users return to YoY growth after over three years of decline",
+      "headline": "Tinder US daily active users return to year-over-year growth in September after three years of decline",
       "date": "2026-11-02",
       "source": {
         "name": "Finsee",
@@ -202,7 +202,7 @@
       }
     },
     {
-      "headline": "Match Group shifts strategy toward offline dating and social events to attract Gen Z users",
+      "headline": "Match Group focuses on offline dating and events to attract Gen Z users",
       "date": "2026-05-06",
       "source": {
         "name": "StockNews.AI",

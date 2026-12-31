@@ -4,42 +4,48 @@
   "parent": "Zerodha Broking Ltd.",
   "entity_type": "india_private_registered",
   "category": "Fintech / Broking",
-  "description": "Zerodha is an Indian online stockbroking and discount brokerage platform operated by Zerodha Broking Ltd.",
-  "last_refreshed": "2026-12-28T12:10:07.366Z",
+  "description": "Zerodha is an Indian online discount stockbroker providing equity, commodity, and derivatives trading services, operated by Zerodha Broking Ltd.",
+  "last_refreshed": "2026-12-31T11:27:36.383Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Zerodha is a bootstrapped privately held company and is not publicly traded.",
+    "note": "Zerodha is a privately held, bootstrapped entity and is not publicly listed.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 88470000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "BW Disrupt",
-      "url": "https://www.bwdisrupt.com/article/zerodha-fy26-profit-rises-1-2-to-rs-4-283-cr-revenue-flat-at-rs-8-847-cr-621010",
-      "date": "2026-08-26"
+      "name": "upgrowth",
+      "url": "https://upgrowth.in/how-zerodha-disrupted-indian-broking-gtm-strategy-teardown",
+      "date": "2025-11-01"
     }
   },
   "operating_profit": {
-    "value": 42830000000,
+    "value": 42370000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "BW Disrupt",
-      "url": "https://www.bwdisrupt.com/article/zerodha-fy26-profit-rises-1-2-to-rs-4-283-cr-revenue-flat-at-rs-8-847-cr-621010",
-      "date": "2026-08-26"
+      "name": "Capfinch",
+      "url": "https://capfinch.com/company-zerodha.html",
+      "date": "2025-10-01"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Advertising and marketing spend",
+        "value": 470000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
     "value_low": 470000000,
@@ -47,11 +53,11 @@
     "currency": "INR",
     "period": "FY2025",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in RoC filings for FY25 as reported by financial news sources, showing an advertising spend of approximately Rs 47 crore (representing ~0.5% of operating revenue).",
+    "derivation": "Reported in Zerodha's FY 2024-25 RoC filings, showing ₹47 crore of advertising spend against ₹8,847 crore of operating revenue.",
     "source": {
-      "name": "upgrowth.in",
+      "name": "upgrowth",
       "url": "https://upgrowth.in/how-zerodha-disrupted-indian-broking-gtm-strategy-teardown",
-      "date": "2026-01-01"
+      "date": "2025-11-01"
     }
   },
   "trend_history": {
@@ -75,25 +81,25 @@
       },
       {
         "period": "FY2026",
-        "value": 88470000000
+        "value": 85000000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Zerodha FY26 profit rises 1.2% to Rs 4,283 Cr while revenue stays flat at Rs 8,847 Cr",
+      "headline": "Zerodha reports FY26 net profit of ₹4,283 crore on revenue of around ₹8,500 crore",
       "date": "2026-08-26",
       "source": {
-        "name": "BW Disrupt",
-        "url": "https://www.bwdisrupt.com/article/zerodha-fy26-profit-rises-1-2-to-rs-4-283-cr-revenue-flat-at-rs-8-847-cr-621010"
+        "name": "Inc42 / YouTube",
+        "url": "https://www.youtube.com/watch?v=RdWiT9dLR70"
       }
     },
     {
-      "headline": "Zerodha marks 16 years in operation with steady profits despite regulatory headwinds impacting brokerage income",
-      "date": "2026-08-01",
+      "headline": "Zerodha receives SEBI merchant banking license",
+      "date": "2026-10-01",
       "source": {
-        "name": "YourStory",
-        "url": "https://yourstory.com/2026/08/zerodha-marks-16-years-with-steady-profits"
+        "name": "Capfinch",
+        "url": "https://capfinch.com/company-zerodha.html"
       }
     }
   ]

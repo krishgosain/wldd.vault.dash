@@ -4,15 +4,15 @@
   "parent": "OpenAI",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "ChatGPT is an artificial intelligence chatbot and conversational platform developed by private AI research and deployment company OpenAI.",
-  "last_refreshed": "2026-12-28T12:14:48.126Z",
+  "description": "ChatGPT is an artificial intelligence chatbot and generative AI platform developed by private entity OpenAI.",
+  "last_refreshed": "2026-12-31T11:37:05.194Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "ChatGPT is a brand/product of OpenAI, which is a private company and not publicly traded.",
+    "note": "OpenAI is a private company and ChatGPT has no separate stock ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "Q3 2026",
     "confidence": "press_estimate",
     "source": {
-      "name": "Market.us / WSJ / FT",
-      "url": "https://market.us/press-release/top-12-chatbot-companies-every-enterprise-should-know",
-      "date": "2026-12-28"
+      "name": "fatjoe",
+      "url": "https://www.fatjoe.com/blog/chatgpt-stats",
+      "date": "2026-12-02"
     }
   },
   "operating_profit": {
@@ -32,37 +32,26 @@
     "period": "Q3 2026",
     "confidence": "press_estimate",
     "source": {
-      "name": "fatjoe / WSJ / FT",
+      "name": "fatjoe",
       "url": "https://www.fatjoe.com/blog/chatgpt-stats",
       "date": "2026-12-02"
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Adjusted Operating Loss",
-        "value": 10900000000,
-        "confidence": "modeled"
-      },
-      {
-        "label": "Stock-Based Compensation Expense",
-        "value": 2600000000,
-        "confidence": "modeled"
-      }
-    ],
-    "confidence": "press_estimate"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 3500000000,
-    "value_high": 5250000000,
+    "value_low": 2500000000,
+    "value_high": 5000000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "2026",
     "tier": "3_modeled",
-    "derivation": "Estimated as 10% to 15% of OpenAI's projected FY2026 revenue ($35 billion), reflecting standard sales and marketing reinvestment rates for high-growth software and AI platforms.",
+    "derivation": "Modeled using OpenAI's reported $50 billion annualized revenue run-rate in late 2026 multiplied by a standard 5-10% marketing ratio for high-growth tech platforms.",
     "source": {
-      "name": "Market.us",
-      "url": "https://market.us/press-release/top-12-chatbot-companies-every-enterprise-should-know",
-      "date": "2026-12-28"
+      "name": "fatjoe",
+      "url": "https://www.fatjoe.com/blog/chatgpt-stats",
+      "date": "2026-12-02"
     }
   },
   "trend_history": {
@@ -128,27 +117,27 @@
   },
   "business_updates": [
     {
-      "headline": "ChatGPT's ad business reaches a $3 billion annualized revenue run rate",
+      "headline": "ChatGPT advertising business reaches $3 billion annualized run-rate",
       "date": "2026-12-02",
       "source": {
-        "name": "fatjoe / OpenAI CFO Sarah Friar",
+        "name": "fatjoe",
         "url": "https://www.fatjoe.com/blog/chatgpt-stats"
       }
     },
     {
-      "headline": "OpenAI annualized revenue run rate reaches $50 billion as Q3 revenue surges 50% to $10 billion",
-      "date": "2026-11-30",
+      "headline": "ChatGPT active users hit 1.2 billion weekly with over 100 million paying subscribers",
+      "date": "2026-12-02",
       "source": {
-        "name": "Market.us",
-        "url": "https://market.us/press-release/top-12-chatbot-companies-every-enterprise-should-know"
+        "name": "fatjoe",
+        "url": "https://www.fatjoe.com/blog/chatgpt-stats"
       }
     },
     {
-      "headline": "Enterprise product segment grows to account for more than half of OpenAI revenue",
-      "date": "2026-09-30",
+      "headline": "OpenAI annualized revenue run-rate flattens at approximately $50 billion",
+      "date": "2026-12-02",
       "source": {
-        "name": "Admiral Markets / Sacra",
-        "url": "https://admiralmarkets.com/education/articles/shares/openai-stock"
+        "name": "fatjoe",
+        "url": "https://www.fatjoe.com/blog/chatgpt-stats"
       }
     }
   ]

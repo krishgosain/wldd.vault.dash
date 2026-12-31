@@ -4,19 +4,19 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto",
-  "description": "Tata Motors Limited is a leading Indian multinational automotive manufacturing company producing commercial vehicles, passenger vehicles, and electric vehicles.",
-  "last_refreshed": "2026-12-28T12:15:16.995Z",
+  "description": "Tata Motors Limited is a leading Indian automotive manufacturer producing commercial, passenger, and electric vehicles globally.",
+  "last_refreshed": "2026-12-31T11:39:37.580Z",
   "stock": {
     "applicable": true,
     "value": 283.8,
     "currency": "INR",
     "ticker": "TATAMOTORS.NS",
     "as_of": "2026-10-14",
-    "note": "Reflects Tata Motors share price on the NSE",
+    "note": "Stock price traded on NSE.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 84979,
+    "value": 849790000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
@@ -27,7 +27,7 @@
     }
   },
   "operating_profit": {
-    "value": 4663,
+    "value": 46630000000,
     "currency": "INR",
     "period": "FY2026",
     "confidence": "disclosed",
@@ -40,30 +40,25 @@
   "expenses": {
     "breakdown": [
       {
-        "label": "Materials cost",
-        "value": 57021.4,
-        "confidence": "disclosed"
+        "label": "Materials (% of sales)",
+        "value": 570214000000,
+        "confidence": "modeled"
       },
       {
-        "label": "Employee cost",
-        "value": 5786,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Other expenses",
-        "value": 13416.8,
-        "confidence": "disclosed"
+        "label": "Employee cost (% of sales)",
+        "value": 57871700000,
+        "confidence": "modeled"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 1274.68,
-    "value_high": 2549.37,
+    "value_low": 12740000000,
+    "value_high": 21240000000,
     "currency": "INR",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an auto OEM benchmark of 1.5% to 3.0% marketing expenditure as a proportion of total revenue, applied to Tata Motors' FY2026 reported revenue of ₹84,979 crore.",
+    "derivation": "Estimated at 1.5% to 2.5% of reported FY2026 standalone revenue of ₹84,979 crore using automotive sector marketing-to-revenue benchmarks.",
     "source": null
   },
   "trend_history": {
@@ -192,11 +187,11 @@
       },
       {
         "period": "FY2025",
-        "value": 59094
+        "value": 590940000000
       },
       {
         "period": "FY2026",
-        "value": 84979
+        "value": 849790000000
       },
       {
         "period": "Mar 2025",
@@ -246,19 +241,19 @@
   },
   "business_updates": [
     {
-      "headline": "Tata Motors reported Q2 FY27 standalone revenue of ₹23,900 crore with EBITDA margin at 11.7%",
-      "date": "2026-10-23",
-      "source": {
-        "name": "Rupeezy",
-        "url": "https://rupeezy.in/stocks/tata-motors-ltd?exchange=nse"
-      }
-    },
-    {
-      "headline": "Domestic VAHAN market share reached 36.2% in H1 FY27, led by 55.7% share in heavy commercial vehicles",
+      "headline": "Tata Motors scheduled institutional analyst group meetings across multiple funds",
       "date": "2026-11-16",
       "source": {
         "name": "Zerodha",
         "url": "https://zerodha.com/markets/stocks/NSE/TMCV"
+      }
+    },
+    {
+      "headline": "Tata Motors reported Q2 FY27 standalone revenue of ₹23,900 crore with 11.7% EBITDA margin",
+      "date": "2026-10-23",
+      "source": {
+        "name": "Rupeezy",
+        "url": "https://rupeezy.in/stocks/tata-motors-ltd?exchange=nse"
       }
     }
   ]

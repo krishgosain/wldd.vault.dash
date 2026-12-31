@@ -4,15 +4,15 @@
   "parent": "Eternal Ltd",
   "entity_type": "public_parent",
   "category": "Events / Ticketing",
-  "description": "District is a going-out and ticketing app owned by Eternal Ltd (formerly Zomato) that integrates dining-out discovery with movie, sports, and live event bookings.",
-  "last_refreshed": "2026-12-28T12:24:41.142Z",
+  "description": "District is a going-out, dining, movie, and event ticketing platform owned by Eternal Ltd (formerly Zomato).",
+  "last_refreshed": "2026-12-31T11:44:54.266Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Eternal Ltd (ETERNAL.NS), not this specific brand entity.",
+    "note": "Reflects parent company Eternal Ltd (ETERNAL.NS), not District specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -23,7 +23,7 @@
     "source": {
       "name": "Nico Digital",
       "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10"
+      "date": "2026-10-21"
     }
   },
   "operating_profit": {
@@ -34,7 +34,7 @@
     "source": {
       "name": "Nico Digital",
       "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model",
-      "date": "2026-10"
+      "date": "2026-10-21"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1800000000,
-    "value_high": 3000000000,
+    "value_low": 456000000,
+    "value_high": 760000000,
     "currency": "INR",
-    "period": "FY2027 (Annualized)",
+    "period": "Q2 FY2027",
     "tier": "3_modeled",
-    "derivation": "Estimated by applying an industry-standard 15%-25% marketing-to-revenue ratio for high-growth ticketing/going-out consumer platforms to District's annualized Q2 FY27 revenue of ₹1,216 crore (based on ₹304 crore quarterly revenue).",
+    "derivation": "Modeled as 15% to 25% of District's reported Q2 FY2027 revenue of ₹304 crore, based on standard high-growth consumer ticketing and going-out platform benchmarks.",
     "source": null
   },
   "trend_history": {
@@ -162,19 +162,19 @@
   },
   "business_updates": [
     {
-      "headline": "District reports ₹304 crore in Q2 FY27 revenue on net order value of ₹3,259 crore, targeting breakeven by June 2027",
-      "date": "2026-10",
+      "headline": "District reports revenue of ₹304 crore in Q2 FY27 with operating loss held flat at ₹55 crore",
+      "date": "2026-10-21",
       "source": {
         "name": "Nico Digital",
         "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
       }
     },
     {
-      "headline": "Eternal Ltd consolidated Q2 FY27 revenue reaches ₹24,138 crore, up 77.6% YoY",
+      "headline": "Eternal management projects District going-out segment to break even by June 2027",
       "date": "2026-10-21",
       "source": {
-        "name": "EduInvesting Terminal",
-        "url": "https://terminal.eduinvesting.in/company/ETERNAL"
+        "name": "Inc42 via Nico Digital",
+        "url": "https://www.nicodigital.com/marketing-strategy/zomato-business-model"
       }
     }
   ]

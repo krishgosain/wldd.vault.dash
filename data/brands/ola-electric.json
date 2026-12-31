@@ -4,15 +4,15 @@
   "parent": null,
   "entity_type": "public_standalone",
   "category": "Auto / EV",
-  "description": "Ola Electric Mobility Limited is an Indian electric vehicle manufacturer focused on producing electric two-wheelers and advanced battery cells.",
-  "last_refreshed": "2026-12-28T12:12:15.281Z",
+  "description": "Ola Electric Mobility Limited is an Indian electric vehicle company that manufactures electric two-wheelers, battery cells, and EV components.",
+  "last_refreshed": "2026-12-31T11:32:41.292Z",
   "stock": {
     "applicable": true,
-    "value": 30.66,
+    "value": 29.98,
     "currency": "INR",
     "ticker": "OLAELEC.NS",
-    "as_of": "2026-12-16",
-    "note": "Closing stock price on the National Stock Exchange of India",
+    "as_of": "2026-12-18",
+    "note": "Closing price for Ola Electric Mobility Limited on NSE",
     "confidence": "disclosed"
   },
   "revenue": {
@@ -32,22 +32,28 @@
     "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "TradingView",
-      "url": "https://www.tradingview.com/news/moodys:14519bf59af8e:0-ola-electric-struggles-to-stem-declining-revenue-worsening-unit-economics",
-      "date": "2026-11-12"
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/stocks/ola-electric-mobility-share-price",
+      "date": "2026-12-27"
     }
   },
   "expenses": {
-    "breakdown": [],
-    "confidence": "not_found"
+    "breakdown": [
+      {
+        "label": "Operating & Other Expenses",
+        "value": 6390000000,
+        "confidence": "disclosed"
+      }
+    ],
+    "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 900000000,
-    "value_high": 1350000000,
+    "value_low": 644000000,
+    "value_high": 966000000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "TTM Sep 2026",
     "tier": "3_modeled",
-    "derivation": "Calculated by applying an EV industry revenue-ratio benchmark of 4% to 6% against Ola Electric's disclosed FY2026 revenue of ₹2,253 crore.",
+    "derivation": "Estimated at 4% to 6% of trailing 12-month revenue (₹1,610 crore) based on standard EV and automotive industry marketing spend benchmarks.",
     "source": null
   },
   "trend_history": {
@@ -135,6 +141,10 @@
       {
         "date": "2026-12-16",
         "value": 30.66
+      },
+      {
+        "date": "2026-12-18",
+        "value": 29.98
       }
     ],
     "revenue": [
@@ -172,7 +182,7 @@
       },
       {
         "period": "Q1 FY2027",
-        "value": 4550000000
+        "value": 4840000000
       },
       {
         "period": "Q2 2027",
@@ -187,23 +197,31 @@
         "value": 4700000000
       },
       {
+        "period": "Q3 FY2026",
+        "value": 5040000000
+      },
+      {
         "period": "Q4 2026",
         "value": 2650000000
+      },
+      {
+        "period": "Q4 FY2026",
+        "value": 3040000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Ola Electric struggles to stem declining revenue as Q2 FY27 revenue falls 39% YoY to ₹421 crore with an operating loss of ₹362 crore",
-      "date": "2026-11-12",
+      "headline": "Ola Electric Q2 FY27 revenue stands at ₹448 crore with net loss of ₹362 crore",
+      "date": "2026-12-27",
       "source": {
-        "name": "TradingView",
-        "url": "https://www.tradingview.com/news/moodys:14519bf59af8e:0-ola-electric-struggles-to-stem-declining-revenue-worsening-unit-economics"
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/stocks/ola-electric-mobility-share-price"
       }
     },
     {
-      "headline": "Ola Electric expands dealership network by 255 stores in two months and reports initial billing of ₹3 crore from its Gigafactory",
-      "date": "2026-11-12",
+      "headline": "Ola Electric expands dealer footprint with 255 new stores and battery cell gigafactory billing",
+      "date": "2026-11-17",
       "source": {
         "name": "Eduinvesting Terminal",
         "url": "https://terminal.eduinvesting.in/company/OLAELEC"
