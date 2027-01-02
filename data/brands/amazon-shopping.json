@@ -1,29 +1,29 @@
 {
   "name": "Amazon Shopping",
   "slug": "amazon-shopping",
-  "parent": "Amazon.com, Inc.",
+  "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "E-commerce",
-  "description": "Amazon Shopping is the flagship online retail and third-party marketplace brand operated by Amazon.com, Inc.",
-  "last_refreshed": "2026-12-30T11:07:48.372Z",
+  "description": "Amazon Shopping is the primary global e-commerce marketplace platform operated by parent company Amazon.com, Inc.",
+  "last_refreshed": "2027-01-02T10:50:44.566Z",
   "stock": {
     "applicable": false,
-    "value": 274.21,
+    "value": 271.84,
     "currency": "USD",
     "ticker": "AMZN",
-    "as_of": "2026-12-24",
-    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping specifically.",
+    "as_of": "2027-01-02",
+    "note": "Reflects parent entity Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Shopping specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 716920000000,
+    "value": 797460000000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "TTM Sep 2026",
     "confidence": "disclosed",
     "source": {
-      "name": "TickerStat",
-      "url": "https://tickerstat.com/AMZN",
-      "date": "2026-12-27"
+      "name": "Ticker & Price",
+      "url": "https://tickerandprice.com/stocks/amzn",
+      "date": "2026-11-24"
     }
   },
   "operating_profit": {
@@ -32,9 +32,9 @@
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Stock Titan",
-      "url": "https://www.stocktitan.net/sitemap/news/AMZN",
-      "date": "2026-12-24"
+      "name": "Ticker & Price",
+      "url": "https://tickerandprice.com/stocks/amzn",
+      "date": "2026-11-24"
     }
   },
   "expenses": {
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 35846000000,
-    "value_high": 57353600000,
+    "value_low": 31898400000,
+    "value_high": 47847600000,
     "currency": "USD",
-    "period": "FY2025",
+    "period": "TTM Sep 2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using a standard global e-commerce industry benchmark of 5% to 8% applied to Amazon's FY2025 consolidated revenue of $716.92 billion.",
+    "derivation": "Modeled as 4% to 6% of consolidated reported TTM revenue ($797.46B), based on standard marketing-to-revenue allocation ratios for major global e-commerce platforms.",
     "source": null
   },
   "trend_history": {
@@ -135,6 +135,10 @@
       {
         "date": "2026-12-24",
         "value": 274.21
+      },
+      {
+        "date": "2027-01-02",
+        "value": 271.84
       }
     ],
     "revenue": [
@@ -197,24 +201,20 @@
       {
         "period": "Q4 2025",
         "value": 213380000000
+      },
+      {
+        "period": "TTM Sep 2026",
+        "value": 797460000000
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "Amazon Reports Record Q3 2026 Operating Margin of 13.9% with $28.1 Billion Operating Income",
+      "headline": "Amazon Q3 revenue rose 12% to $201.9B as operating income surged 61% to $28.1B",
       "date": "2026-10-29",
       "source": {
-        "name": "SEC.gov",
-        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm"
-      }
-    },
-    {
-      "headline": "Amazon Trailing 12-Month Net Sales Reach $797.5 Billion through Q3 2026",
-      "date": "2026-11-24",
-      "source": {
-        "name": "Ticker & Price",
-        "url": "https://tickerandprice.com/stocks/amzn"
+        "name": "Investing.com",
+        "url": "https://www.investing.com/equities/amazon-com-inc?__cf_chl_rt_tk=8SiUjaoZN.jWZ1.RaUaVaRaCAUJQEBE1_eSnU0LKAxA-1796043257-1.0.1.1-p1infotPu2jyKjfJKsVj.wfxRmpZBIH90gbs3XRn8J0"
       }
     }
   ]

@@ -4,21 +4,21 @@
   "parent": "Wispr AI, Inc.",
   "entity_type": "foreign_private",
   "category": "Consumer Tech / AI",
-  "description": "Wispr Flow is an AI-powered voice dictation application created by Wispr AI, Inc. that transcribes and cleans up speech into text across desktop and mobile apps.",
-  "last_refreshed": "2026-12-30T11:14:39.376Z",
+  "description": "Wispr Flow is an AI-powered voice dictation and speech-to-text software developed by San Francisco-based startup Wispr AI, Inc.",
+  "last_refreshed": "2027-01-02T10:55:37.858Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Wispr AI is a privately held company with no public stock ticker.",
+    "note": "Wispr AI, Inc. is a privately held company and has no public ticker.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": 7350000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "2026",
     "confidence": "press_estimate",
     "source": {
       "name": "Specter",
@@ -29,7 +29,7 @@
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "2026",
     "confidence": "not_found",
     "source": null
   },
@@ -41,13 +41,13 @@
     "value_low": 48000000,
     "value_high": 60000000,
     "currency": "USD",
-    "period": "FY2026",
+    "period": "2026",
     "tier": "3_modeled",
-    "derivation": "Calculated by annualizing the $4M to $5M monthly advertising budget reported by former growth lead Matt Swulinski.",
+    "derivation": "Calculated by annualizing the self-reported monthly digital advertising budget of $4M to $5M managed by Wispr Flow's former growth lead Matt Swulinski.",
     "source": {
-      "name": "Ryze",
+      "name": "Ryze AI",
       "url": "https://www.get-ryze.ai/blog/wispr-flow-marketing-strategy",
-      "date": "2026-12"
+      "date": "2027"
     }
   },
   "trend_history": {
@@ -67,7 +67,7 @@
       },
       {
         "period": "2026",
-        "value": 67000000
+        "value": 7350000
       },
       {
         "period": "2026 (Estimate)",
@@ -105,11 +105,19 @@
   },
   "business_updates": [
     {
-      "headline": "Wispr AI raises $280 million Series B funding at a $2 billion valuation",
+      "headline": "Wispr AI raises $280M Series B round led by Menlo Ventures, reaching $2B valuation",
       "date": "2026-08-17",
       "source": {
-        "name": "MetaWhisp",
-        "url": "https://metawhisp.com/blog/wispr-flow-valuation-funding"
+        "name": "LeadWave",
+        "url": "https://getleadwave.io/dossier/wispr-flow"
+      }
+    },
+    {
+      "headline": "Wispr Flow achieves four consecutive quarters of quarter-over-quarter growth above 150%",
+      "date": "2026-08-01",
+      "source": {
+        "name": "Unicorn Screener",
+        "url": "https://unicornscreener.vc/blog/wispr-flow-revenue-funding-and-business-model-2026"
       }
     }
   ]

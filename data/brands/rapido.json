@@ -4,56 +4,56 @@
   "parent": "Roppen Transportation Services Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Ride-hailing",
-  "description": "Rapido is an Indian ride-hailing and logistics platform operating bike taxis, autos, cabs, parcel delivery, and food delivery services, owned by Roppen Transportation Services Pvt Ltd.",
-  "last_refreshed": "2026-12-30T11:15:19.310Z",
+  "description": "Rapido is an Indian ride-hailing and logistics platform operating bike taxis, autos, cabs, and parcel/food delivery services, owned by Roppen Transportation Services Pvt Ltd.",
+  "last_refreshed": "2027-01-02T10:56:17.194Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Rapido is a private company registered under Roppen Transportation Services Pvt Ltd and is not publicly listed on stock exchanges.",
+    "note": "Rapido is a private unlisted entity planning an IPO by the end of 2026.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 9344400000,
+    "value": 934.44,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "The Free Press Journal",
+      "name": "Free Press Journal",
       "url": "https://www.freepressjournal.in/business/rapido-parent-roppen-transportation-narrows-fy25-loss-to-258-crore-revenue-jumps-44-to-934-crore-plans-ipo-by-end-2026",
       "date": "2026-01-22"
     }
   },
   "operating_profit": {
-    "value": -2580000000,
+    "value": -225.6,
     "currency": "INR",
     "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "The Free Press Journal",
-      "url": "https://www.freepressjournal.in/business/rapido-parent-roppen-transportation-narrows-fy25-loss-to-258-crore-revenue-jumps-44-to-934-crore-plans-ipo-by-end-2026",
+      "name": "Unlisted Sahi Hai",
+      "url": "https://www.unlistedsahihai.com/company/rapido/report.pdf",
       "date": "2026-01-22"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Advertising",
-        "value": 2520000000,
+        "label": "Advertising spend",
+        "value": 252,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 2520000000,
-    "value_high": 2520000000,
+    "value_low": 252,
+    "value_high": 252,
     "currency": "INR",
     "period": "FY2025",
     "tier": "1_disclosed",
-    "derivation": "Disclosed advertising expense of ₹252 crore in FY25 financial data reported by Rupeia independent research report.",
+    "derivation": "Disclosed advertising expense of ₹252 crore in FY25 financial reports, accounting for approximately 27% of operating revenue.",
     "source": {
       "name": "Rupeia",
       "url": "https://www.rupeia.com/aif/independent-report/rupeia-deep-report-16-rapido",
@@ -73,11 +73,11 @@
       },
       {
         "period": "FY2024",
-        "value": 6480000000
+        "value": 648
       },
       {
         "period": "FY2025",
-        "value": 9344400000
+        "value": 934.44
       },
       {
         "period": "FY23",
@@ -99,7 +99,7 @@
   },
   "business_updates": [
     {
-      "headline": "Rapido raised $240 million in primary funding led by Prosus within a $730 million round, valuing the company at $3 billion",
+      "headline": "Rapido raises $240 million in Series F led by Prosus at $3 billion valuation",
       "date": "2026-05-01",
       "source": {
         "name": "Rupeia",
@@ -107,18 +107,10 @@
       }
     },
     {
-      "headline": "Rapido launched Ownly, a zero-commission food delivery service operating on a subscription model",
-      "date": "2026-01-01",
-      "source": {
-        "name": "Unlisted Sahi Hai",
-        "url": "https://www.unlistedsahihai.com/company/rapido"
-      }
-    },
-    {
-      "headline": "Rapido parent Roppen Transportation narrowed FY25 loss to ₹258 crore and targets initiating IPO by end-2026",
+      "headline": "Rapido parent Roppen Transportation narrows FY25 loss to ₹258 crore as revenue surges 44%",
       "date": "2026-01-22",
       "source": {
-        "name": "The Free Press Journal",
+        "name": "Free Press Journal",
         "url": "https://www.freepressjournal.in/business/rapido-parent-roppen-transportation-narrows-fy25-loss-to-258-crore-revenue-jumps-44-to-934-crore-plans-ipo-by-end-2026"
       }
     }

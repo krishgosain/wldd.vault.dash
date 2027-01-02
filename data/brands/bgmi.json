@@ -4,47 +4,51 @@
   "parent": "Krafton Inc.",
   "entity_type": "public_parent",
   "category": "Gaming",
-  "description": "BGMI (Battlegrounds Mobile India) is a mobile battle royale game developed and published by South Korea's Krafton Inc.",
-  "last_refreshed": "2026-12-30T11:10:30.559Z",
+  "description": "Battlegrounds Mobile India (BGMI) is a mobile battle royale game published and operated by South Korean game developer Krafton Inc.",
+  "last_refreshed": "2027-01-02T10:52:53.933Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "KRW",
-    "ticker": null,
+    "ticker": "259960.KS",
     "as_of": null,
     "note": "Reflects parent company Krafton Inc. (259960.KS), not BGMI specifically.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": null,
+    "value": 3326600000000,
     "currency": "KRW",
-    "period": "Q3 2026",
-    "confidence": "not_found",
-    "source": null
+    "period": "FY2025",
+    "confidence": "disclosed",
+    "source": {
+      "name": "Respawn Outlook India",
+      "url": "https://respawn.outlookindia.com/amp/story/gaming/gaming-news/bgmi-paying-users-jump-27-yoy-as-krafton-hits-record-revenue",
+      "date": "2025-02-01"
+    }
   },
   "operating_profit": {
-    "value": null,
+    "value": 1054400000000,
     "currency": "KRW",
-    "period": "Q3 2026",
-    "confidence": "not_found",
-    "source": null
+    "period": "FY2025",
+    "confidence": "disclosed",
+    "source": {
+      "name": "Respawn Outlook India",
+      "url": "https://respawn.outlookindia.com/amp/story/gaming/gaming-news/bgmi-paying-users-jump-27-yoy-as-krafton-hits-record-revenue",
+      "date": "2025-02-01"
+    }
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 75645000000,
-    "value_high": 100860000000,
-    "currency": "KRW",
-    "period": "Q3 2026",
+    "value_low": 228000000,
+    "value_high": 342000000,
+    "currency": "USD",
+    "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled by applying a standard 15%–20% mobile gaming industry marketing-to-revenue ratio to Krafton's Q3 2026 mobile segment revenue of KRW 504.3 billion, which encompasses BGMI.",
-    "source": {
-      "name": "Krafton Q3 2026 Revenue Up 11.6%, Operating Profit Down 35.5%",
-      "url": "https://todaynewshours.com/news/articles/8432-krafton-reports-11-6-revenue-growth-in-q3-2026-while-operating-profit-declines",
-      "date": "2026-11-10"
-    }
+    "derivation": "Estimated by applying a standard mobile gaming industry marketing-to-revenue ratio of 10%–15% against Krafton's total FY2025 revenue of ~$2.28B (KRW 3.3266 trillion), driven significantly by BGMI monetization growth.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -182,27 +186,27 @@
   },
   "business_updates": [
     {
-      "headline": "BGMI Air lighter version surpasses 14 million pre-registrations on Google Play in India ahead of launch",
-      "date": "2026-11-10",
+      "headline": "BGMI paying users jump 27% YoY as Krafton records ₩3.3266T revenue in FY2025",
+      "date": "2025-02-01",
       "source": {
-        "name": "Krafton Q3 2026 Revenue Up 11.6%, Operating Profit Down 35.5%",
-        "url": "https://todaynewshours.com/news/articles/8432-krafton-reports-11-6-revenue-growth-in-q3-2026-while-operating-profit-declines"
-      }
-    },
-    {
-      "headline": "BGMI paying users jump 27% YoY driving monetization growth for Krafton in India",
-      "date": "2026-01-01",
-      "source": {
-        "name": "BGMI Paying Users Jump 27% YoY as Krafton Hits Record Revenue",
+        "name": "Respawn Outlook India",
         "url": "https://respawn.outlookindia.com/amp/story/gaming/gaming-news/bgmi-paying-users-jump-27-yoy-as-krafton-hits-record-revenue"
       }
     },
     {
-      "headline": "BGMI rolls out version 4.7 update featuring Arctic Chronicles mode and Samay Raina collaboration",
-      "date": "2026-11-10",
+      "headline": "Krafton reports record Q1 2026 revenue of KRW 1.3714 trillion led by strong BGMI engagement in India",
+      "date": "2026-04-30",
       "source": {
-        "name": "Krafton Q3 2026 Results in INR: Revenue, BGMI and India » TalkEsport",
-        "url": "https://www.talkesport.com/mobile-gaming/bgmi/krafton-q3-2026-results-inr-krafton-india-bgmi-air"
+        "name": "UP18 News",
+        "url": "https://www.facebook.com/UP18NEWS/posts/krafton-hits-record-q1-2026-revenue-bgmi-drives-strong-engagement-in-indiabengal/1630435329088506"
+      }
+    },
+    {
+      "headline": "BGMI surpasses 200 million downloads and drives 35.7% YoY mobile revenue growth for Krafton",
+      "date": "2025-02-01",
+      "source": {
+        "name": "YourStory",
+        "url": "https://yourstory.com/2025/02/bgmi-hits-record-sales-in-2024-fuels-kraftons-357-yoy-mobile-revenue-growth"
       }
     }
   ]

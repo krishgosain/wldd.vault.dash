@@ -4,71 +4,51 @@
   "parent": "The Coca-Cola Company",
   "entity_type": "public_parent",
   "category": "F&B",
-  "description": "Coca-Cola is a flagship non-alcoholic beverage brand owned by US-listed beverage giant The Coca-Cola Company, with Indian brand and commercial operations managed via Coca-Cola India Pvt Ltd.",
-  "last_refreshed": "2026-12-30T11:16:15.187Z",
+  "description": "Coca-Cola is a global non-alcoholic beverage brand flagship under parent entity The Coca-Cola Company (NYSE: KO).",
+  "last_refreshed": "2027-01-02T10:58:00.472Z",
   "stock": {
-    "applicable": false,
-    "value": 94.86,
+    "applicable": true,
+    "value": null,
     "currency": "USD",
-    "ticker": "KO",
-    "as_of": "2025-12-29",
-    "note": "Reflects parent company The Coca-Cola Company (NYSE: KO), not Coca-Cola India specifically.",
-    "confidence": "not_applicable"
+    "ticker": "NYSE: KO",
+    "as_of": null,
+    "note": "Reflects parent company (The Coca-Cola Company), not the Coca-Cola brand specifically.",
+    "confidence": "disclosed"
   },
   "revenue": {
-    "value": 4876.95,
-    "currency": "INR Crore",
-    "period": "FY26",
+    "value": 48062000000,
+    "currency": "USD",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Indian Retailer",
-      "url": "https://www.indianretailer.com/news/retail-india-news-coca-cola-eyes-1-bn-ipo-hindustan-coca-cola-beverages",
-      "date": "unknown"
+      "name": "Yahoo Finance",
+      "url": "https://ca.finance.yahoo.com/quote/KO",
+      "date": ""
     }
   },
   "operating_profit": {
-    "value": 524.39,
-    "currency": "INR Crore",
-    "period": "FY26",
+    "value": 13107000000,
+    "currency": "USD",
+    "period": "FY2025",
     "confidence": "disclosed",
     "source": {
-      "name": "Indian Retailer",
-      "url": "https://www.indianretailer.com/news/retail-india-news-coca-cola-eyes-1-bn-ipo-hindustan-coca-cola-beverages",
-      "date": "unknown"
+      "name": "Yahoo Finance",
+      "url": "https://ca.finance.yahoo.com/quote/KO",
+      "date": ""
     }
   },
   "expenses": {
-    "breakdown": [
-      {
-        "label": "Advertising and sales promotion expense",
-        "value": 1343.28,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Cost royalty paid to parent company",
-        "value": 544.54,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Total expenses",
-        "value": 4317.27,
-        "confidence": "disclosed"
-      }
-    ],
-    "confidence": "disclosed"
+    "breakdown": [],
+    "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1343.28,
-    "value_high": 1343.28,
-    "currency": "INR Crore",
-    "period": "FY26",
-    "tier": "1_disclosed",
-    "derivation": "Disclosed in MCA filings: Coca-Cola India spent ₹1,343.28 crore on advertising and sales promotion in FY26, up 2.45% from ₹1,311.13 crore in FY25.",
-    "source": {
-      "name": "The Economic Times",
-      "url": "https://m.economictimes.com/industry/cons-products/food/coca-cola-indias-fizz-fades-as-profit-falls-to-rs-524-crore-revenue-slips-to-rs-4877-crore/amp_articleshow/137130059.cms",
-      "date": "unknown"
-    }
+    "value_low": 3844960000,
+    "value_high": 4806200000,
+    "currency": "USD",
+    "period": "FY2025",
+    "tier": "3_modeled",
+    "derivation": "Calculated by applying a standard global beverage industry ad-spend-to-revenue ratio of 8% to 10% against The Coca-Cola Company's FY2025 total revenue of $48.062 billion.",
+    "source": null
   },
   "trend_history": {
     "stock": [
@@ -136,19 +116,19 @@
       },
       {
         "period": "FY2022",
-        "value": 43004000000
+        "value": 43046000000
       },
       {
         "period": "FY2023",
-        "value": 45754000000
+        "value": 45784000000
       },
       {
         "period": "FY2024",
-        "value": 14021.55
+        "value": 46897000000
       },
       {
         "period": "FY2025",
-        "value": 47940000000
+        "value": 48062000000
       },
       {
         "period": "FY2026",
@@ -206,19 +186,19 @@
   },
   "business_updates": [
     {
-      "headline": "Hindustan Coca-Cola Holdings files draft papers with SEBI for OFS-based bottling IPO",
-      "date": "unknown",
+      "headline": "Hindustan Coca-Cola Holdings files DRHP for up to 15% stake sale ahead of 2027 IPO",
+      "date": "2026-11-11",
       "source": {
-        "name": "Upstox",
-        "url": "https://upstox.com/news/business-news/latest-updates/coca-cola-india-s-fy-26-profit-falls-14-73-to-524-cr-revenue-slips-3-28-to-4-877-cr/article-205741"
+        "name": "Univest",
+        "url": "https://univest.in/blogs/coca-cola-india-ipo-hcch-drhp-offer-for-sale-15-percent-stake-hindustan-coca-cola-beverages-11-november-2026"
       }
     },
     {
-      "headline": "The Coca-Cola Company divests 40% stake in Indian bottling operations (HCCB) to Jubilant Bhartia Group",
-      "date": "unknown",
+      "headline": "Coca-Cola India FY25 profit rises 46.3% to Rs 615 crore with revenue of Rs 5,042.56 crore",
+      "date": "2025-12-19",
       "source": {
-        "name": "Adgully",
-        "url": "https://www.adgully.com/post/25530/coca-cola-indias-ad-spends-rise-245-as-fy26-profit-and-revenue-fall"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/topic/hccb-financials"
       }
     }
   ]

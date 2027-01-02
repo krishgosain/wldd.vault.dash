@@ -3,16 +3,16 @@
   "slug": "paper-boat",
   "parent": "Hector Beverages Pvt Ltd",
   "entity_type": "india_private_registered",
-  "category": "F&B",
-  "description": "Paper Boat is an Indian beverage brand owned by Hector Beverages Pvt Ltd, known for traditional and fruit-based drinks.",
-  "last_refreshed": "2026-12-30T11:12:25.357Z",
+  "category": "Food & Beverage",
+  "description": "Paper Boat is an Indian beverage and food brand owned by Hector Beverages Pvt Ltd, specializing in traditional fruit drinks and ethnic beverages.",
+  "last_refreshed": "2027-01-02T10:53:32.085Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Not applicable as Hector Beverages Pvt Ltd is a privately held Indian company.",
+    "note": "Paper Boat is owned by Hector Beverages Pvt Ltd, a private unlisted company in India.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -21,9 +21,9 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zane Marketing",
-      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
-      "date": "2026-08-08"
+      "name": "Entrackr",
+      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "date": "2026-03-31"
     }
   },
   "operating_profit": {
@@ -32,26 +32,21 @@
     "period": "FY2026",
     "confidence": "disclosed",
     "source": {
-      "name": "Zane Marketing",
-      "url": "https://zane.marketing/news/paper-boat-fy26-revenue-profit-decline",
-      "date": "2026-08-08"
+      "name": "Entrackr",
+      "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163",
+      "date": "2026-03-31"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Selling and Distribution Expenses",
-        "value": 670000000,
+        "label": "Total operating expenses",
+        "value": 7760000000,
         "confidence": "disclosed"
       },
       {
-        "label": "Advertising and Promotional Expenditure",
+        "label": "Advertising and promotional expenditure",
         "value": 280000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Job Work Charges",
-        "value": 250000000,
         "confidence": "disclosed"
       }
     ],
@@ -63,11 +58,11 @@
     "currency": "INR",
     "period": "FY2026",
     "tier": "1_disclosed",
-    "derivation": "Disclosed in annual financial filings with the Registrar of Companies (RoC) as advertising and promotional expenditure of ₹28 crore for FY26.",
+    "derivation": "Directly disclosed in the company's FY26 financial statements filed with the Registrar of Companies (RoC) as ₹28 crore for advertising and promotional expenditure (up 55.6% YoY).",
     "source": {
-      "name": "StartUp Now Daily",
-      "url": "https://startupnowdaily.com/paper-boat-parent-hector-beverages-reports-%E2%82%B9760-crore-revenue-in-fy26-profit-drops-96",
-      "date": "2026-08-08"
+      "name": "Lapaas Voice",
+      "url": "https://lapaasvoice.com/paper-boat-revenue-hits-₹760-crore-profit-drops-96-in-fy26",
+      "date": "2026-03-31"
     }
   },
   "trend_history": {
@@ -105,11 +100,19 @@
   },
   "business_updates": [
     {
-      "headline": "Hector Beverages Reports ₹760 Crore Revenue in FY26 as Operating Expenses Surges 22%",
-      "date": "2026-08-08",
+      "headline": "Hector Beverages reports ₹760 crore revenue in FY26 while net profit drops 96% to ₹2 crore",
+      "date": "2026-03-31",
       "source": {
-        "name": "MitchelLake",
-        "url": "https://mitchellake.com/intelligence/wire/hector-beverages-restructuring-2026-08-08"
+        "name": "Entrackr",
+        "url": "https://entrackr.com/fintrackr/paper-boat-parent-reports-rs-760-cr-revenue-in-fy26-profit-shrinks-96-12241163"
+      }
+    },
+    {
+      "headline": "Paper Boat steps up brand investments with a 55.6% jump in advertising spending to ₹28 crore in FY26",
+      "date": "2026-03-31",
+      "source": {
+        "name": "Lapaas Voice",
+        "url": "https://lapaasvoice.com/paper-boat-revenue-hits-₹760-crore-profit-drops-96-in-fy26"
       }
     }
   ]

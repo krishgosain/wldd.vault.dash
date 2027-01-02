@@ -4,15 +4,15 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "OTT",
-  "description": "Prime Video is an over-the-top (OTT) video streaming platform operated by Amazon.com Inc., offering movies, TV series, original content, and live sports.",
-  "last_refreshed": "2026-12-30T11:09:45.843Z",
+  "description": "Prime Video is an over-the-top (OTT) subscription video-on-demand and streaming service operated by Amazon.",
+  "last_refreshed": "2027-01-02T10:52:03.375Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "USD",
     "ticker": null,
     "as_of": null,
-    "note": "Reflects parent company Amazon (NASDAQ: AMZN), not Prime Video specifically.",
+    "note": "Reflects parent company Amazon (AMZN), not Prime Video directly.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -37,7 +37,7 @@
         "confidence": "disclosed"
       },
       {
-        "label": "Video and music expense (9M 2026)",
+        "label": "Video and music expense (Jan–Sep 2026)",
         "value": 18800000000,
         "confidence": "disclosed"
       }
@@ -50,7 +50,7 @@
     "currency": "USD",
     "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Modeled using an estimated 10% to 15% marketing-to-revenue benchmark for major streaming services applied against Prime Video's disclosed annual revenue run rate in the tens of billions of dollars ($20B–$30B+).",
+    "derivation": "Modeled using Prime Video's reported annualized revenue run rate in the 'tens of billions' ($20B+) and applying a standard OTT industry marketing spend benchmark of 10% to 15% of revenue.",
     "source": {
       "name": "FilmBunch",
       "url": "https://www.filmbunch.com/2026/10/amazon-prime-video-profitable-q3-2026-content-spending-5-9bn",
@@ -145,19 +145,19 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon CEO Andy Jassy discloses Prime Video is profitable in its own right with revenue run rate in tens of billions",
+      "headline": "Amazon CEO Andy Jassy states Prime Video is profitable in its own right with annualized revenue in tens of billions",
       "date": "2026-10-29",
       "source": {
-        "name": "FilmBunch",
-        "url": "https://www.filmbunch.com/2026/10/amazon-prime-video-profitable-q3-2026-content-spending-5-9bn"
+        "name": "Yahoo News Malaysia",
+        "url": "https://malaysia.news.yahoo.com/amazon-shares-sink-over-5-203152072.html"
       }
     },
     {
-      "headline": "Amazon reports Q3 2026 video and music expense of $5.9 billion",
-      "date": "2026-10-29",
+      "headline": "Amazon MGM Studios reaches over $1.2 billion in global box office gross for 2026",
+      "date": "2026-10-30",
       "source": {
-        "name": "FilmBunch",
-        "url": "https://www.filmbunch.com/2026/10/amazon-prime-video-profitable-q3-2026-content-spending-5-9bn"
+        "name": "tafs uz",
+        "url": "https://tafs.uz/en/2026/10/30/prime-video-named-a-business-with-tens-of-billions-of-dollars-in-revenue-for-the-first-time"
       }
     }
   ]

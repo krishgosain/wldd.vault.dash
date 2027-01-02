@@ -4,15 +4,15 @@
   "parent": "Agilitas Sports Private Limited",
   "entity_type": "india_private_registered",
   "category": "Footwear / Sports",
-  "description": "Agilitas is an Indian sportswear and performance footwear company operated by parent entity Agilitas Sports Private Limited.",
-  "last_refreshed": "2026-12-30T11:14:13.479Z",
+  "description": "Agilitas is an Indian sports and athleisure footwear manufacturer and retailer, operating as a brand under Agilitas Sports Private Limited.",
+  "last_refreshed": "2027-01-02T10:54:57.346Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Agilitas Sports Private Limited is a privately registered company and is not publicly listed.",
+    "note": "Agilitas Sports Private Limited is a privately held company and is not publicly listed on any stock exchange.",
     "confidence": "not_applicable"
   },
   "revenue": {
@@ -23,31 +23,27 @@
     "source": {
       "name": "Inc42",
       "url": "https://inc42.com/company/agilitas-sports",
-      "date": "2026-01-01"
+      "date": "2025-03-31"
     }
   },
   "operating_profit": {
-    "value": -861000000,
+    "value": null,
     "currency": "INR",
     "period": "FY2025",
-    "confidence": "press_estimate",
-    "source": {
-      "name": "ETTextile",
-      "url": "https://textile.economictimes.indiatimes.com/news/manufacturing-retailing/agilitas-plans-50-new-stores-as-hoka-enters-india/136765104",
-      "date": "2026-01-01"
-    }
+    "confidence": "not_found",
+    "source": null
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 812000000,
-    "value_high": 1218000000,
+    "value_low": 609060000,
+    "value_high": 1015100000,
     "currency": "INR",
     "period": "FY2025",
     "tier": "3_modeled",
-    "derivation": "Modeled assuming a standard marketing-to-revenue benchmark of 8% to 12% for fast-growing sportswear and performance footwear brands in India, applied to Agilitas Sports' FY25 revenue of ₹1,015.1 Cr.",
+    "derivation": "Modeled by applying an industry benchmark marketing-to-revenue ratio of 6% to 10% for Indian sportswear and footwear retail brands against Agilitas Sports' disclosed FY25 revenue of ₹1,015.1 Cr (₹10,151,000,000).",
     "source": null
   },
   "trend_history": {
@@ -69,19 +65,27 @@
   },
   "business_updates": [
     {
-      "headline": "Agilitas Plans 50 New Stores and Retail Push for HOKA Shoes in India",
-      "date": "2026-01-01",
+      "headline": "Agilitas Sports reported ₹1,015.1 Cr revenue for FY25, up ~40% YoY, while expanding retail presence and bringing HOKA to India.",
+      "date": "2025-03-31",
       "source": {
-        "name": "ETTextile",
-        "url": "https://textile.economictimes.indiatimes.com/news/manufacturing-retailing/agilitas-plans-50-new-stores-as-hoka-enters-india/136765104"
+        "name": "LinkedIn / Tracxn for Media",
+        "url": "https://www.linkedin.com/posts/tracxn-for-media_tracxninthenews-sportstech-retail-activity-7538549375560495105-J3UN"
       }
     },
     {
-      "headline": "Agilitas Sports Secures ₹225 Crore Funding from Nexus Venture Partners and Rainmatter",
-      "date": "2026-06-03",
+      "headline": "Virat Kohli invested ₹40 crore in Agilitas Sports and transferred his sports and lifestyle brand One8 to the company.",
+      "date": "2025-04-13",
       "source": {
-        "name": "VCCircle",
-        "url": "https://tracxn.com/d/companies/agilitas/__TSw7AGSFziiaFwBTtn9eb_qA2C_UcO1FMp0tD8E5a2Y"
+        "name": "Tavily Knowledge",
+        "url": "https://tavily.com/knowledge/company/mdDTLIq3Vti1"
+      }
+    },
+    {
+      "headline": "Agilitas Sports raised ₹225 crore in funding from Nexus Venture Partners and Rainmatter Capital.",
+      "date": "2026-06-01",
+      "source": {
+        "name": "Tavily Knowledge",
+        "url": "https://tavily.com/knowledge/company/mdDTLIq3Vti1"
       }
     }
   ]

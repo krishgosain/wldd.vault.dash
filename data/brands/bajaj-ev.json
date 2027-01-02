@@ -4,47 +4,55 @@
   "parent": "Bajaj Auto Ltd.",
   "entity_type": "public_parent",
   "category": "Auto / EV",
-  "description": "Bajaj EV is the electric vehicle business unit of listed Indian vehicle manufacturer Bajaj Auto Ltd., producing electric two-wheelers such as the Chetak electric scooter and electric three-wheelers.",
-  "last_refreshed": "2026-12-30T11:12:52.725Z",
+  "description": "Bajaj EV is the electric mobility division of listed vehicle manufacturer Bajaj Auto Ltd., producing electric scooters under the Chetak brand and electric three-wheelers.",
+  "last_refreshed": "2027-01-02T10:54:18.608Z",
   "stock": {
     "applicable": false,
-    "value": null,
+    "value": 10385,
     "currency": "INR",
-    "ticker": "BAJAJ-AUTO.NS",
-    "as_of": null,
-    "note": "Reflects parent company Bajaj Auto Ltd (BAJAJ-AUTO.NS), not Bajaj EV specifically.",
+    "ticker": null,
+    "as_of": "2026-12-28",
+    "note": "Reflects parent company Bajaj Auto Ltd. (BAJAJ-AUTO.NS), as Bajaj EV does not have a separate listing.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 55000000000,
+    "value": 200034000000,
     "currency": "INR",
-    "period": "H1 FY2026",
+    "period": "Q2 FY2027",
     "confidence": "disclosed",
     "source": {
-      "name": "Multibagg.ai",
-      "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse",
-      "date": "unknown"
+      "name": "Finology Ticker",
+      "url": "https://ticker.finology.in/discover/market-update/bajaj-auto-q2-fy27-results-analysis",
+      "date": "2026-10-28"
     }
   },
   "operating_profit": {
-    "value": null,
+    "value": 41708000000,
     "currency": "INR",
-    "period": "H1 FY2026",
-    "confidence": "not_found",
-    "source": null
+    "period": "Q2 FY2027",
+    "confidence": "disclosed",
+    "source": {
+      "name": "Finology Ticker",
+      "url": "https://ticker.finology.in/discover/market-update/bajaj-auto-q2-fy27-results-analysis",
+      "date": "2026-10-28"
+    }
   },
   "expenses": {
     "breakdown": [],
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 1100000000,
-    "value_high": 1650000000,
+    "value_low": 8809872000,
+    "value_high": 14683120000,
     "currency": "INR",
-    "period": "H1 FY2026",
+    "period": "FY2026",
     "tier": "3_modeled",
-    "derivation": "Estimated at 2.0% to 3.0% of Bajaj EV's reported H1 FY2026 revenue of Rs 5,500 crore (INR 55,000,000,000), reflecting standard automotive industry marketing-to-revenue benchmarks for electric vehicle product lines.",
-    "source": null
+    "derivation": "Modeled by applying a standard automotive industry marketing-to-revenue ratio of 1.5% to 2.5% to Bajaj Auto's full-year FY2026 standalone revenue of ₹587,324.8 million.",
+    "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS",
+      "date": "2026-03-31"
+    }
   },
   "trend_history": {
     "stock": [
@@ -111,6 +119,10 @@
       {
         "date": "2026-11-29",
         "value": 10485
+      },
+      {
+        "date": "2026-12-28",
+        "value": 10385
       }
     ],
     "revenue": [
@@ -136,11 +148,11 @@
       },
       {
         "period": "FY2024",
-        "value": 463064500000
+        "value": 448704300000
       },
       {
         "period": "FY2025",
-        "value": 55000000000
+        "value": 509945500000
       },
       {
         "period": "FY2025 (EV segment)",
@@ -148,7 +160,7 @@
       },
       {
         "period": "FY2026",
-        "value": 47170000000
+        "value": 587324800000
       },
       {
         "period": "H1 FY2026",
@@ -171,6 +183,10 @@
         "value": 197265900000
       },
       {
+        "period": "Q2 FY2027",
+        "value": 200034000000
+      },
+      {
         "period": "Sep 2025",
         "value": 163105400000
       }
@@ -178,15 +194,23 @@
   },
   "business_updates": [
     {
-      "headline": "Bajaj Auto reports EV H1 revenue of ~Rs 5,500 crore with EV margins lifting domestic business profit",
-      "date": "2025-11-07",
+      "headline": "EV business turns margin-accretive, contributing positively to parent margins in Q2 FY27",
+      "date": "2026-10-28",
       "source": {
-        "name": "Multibagg.ai",
-        "url": "https://www.multibagg.ai/market-pulse/articles/bajaj-auto-ev-margin-profit-concall-cmvzn0nea003k2vpefxn6mlse"
+        "name": "Facebook - Profit from It",
+        "url": "https://www.facebook.com/PROFITFROMIT/posts/-bajaj-auto-q2-fy27-earnings-alertbajaj-auto-delivered-a-strong-quarter-with-rec/1531149969036126"
       }
     },
     {
-      "headline": "Bajaj Auto EV business contributes nearly 35% of domestic revenue; plans Chetak production expansion to 80,000 units by Q4",
+      "headline": "Bajaj EV business accounts for nearly 35% of domestic revenue in Q2 FY27",
+      "date": "2026-10-28",
+      "source": {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/bajaj-auto-shares-rise-3-after-q2-beat-estimates-jpmorgan-upgrades-to-overweight-clsa-sees-29-upside-14062097.html/amp"
+      }
+    },
+    {
+      "headline": "Bajaj Auto plans to raise monthly Chetak EV production capacity to 80,000 units by Q4 FY27",
       "date": "2026-10-28",
       "source": {
         "name": "Moneycontrol",

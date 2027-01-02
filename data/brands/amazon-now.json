@@ -4,28 +4,28 @@
   "parent": "Amazon",
   "entity_type": "public_parent",
   "category": "Quick Commerce",
-  "description": "Amazon Now is the quick commerce delivery service offered by parent company Amazon.com, Inc.",
-  "last_refreshed": "2026-12-30T11:08:22.281Z",
+  "description": "Amazon Now is the quick commerce delivery service of parent company Amazon.com, Inc., offering ultra-fast delivery of everyday essentials.",
+  "last_refreshed": "2027-01-02T10:51:23.306Z",
   "stock": {
     "applicable": false,
-    "value": 259.3,
+    "value": null,
     "currency": "USD",
-    "ticker": "AMZN",
-    "as_of": "2026-11-06",
-    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), not Amazon Now specifically.",
+    "ticker": null,
+    "as_of": null,
+    "note": "Reflects parent company Amazon.com, Inc. (NASDAQ: AMZN), as Amazon Now is not an independently listed entity.",
     "confidence": "not_applicable"
   },
   "revenue": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "Q1 2026",
     "confidence": "not_found",
     "source": null
   },
   "operating_profit": {
     "value": null,
     "currency": "USD",
-    "period": "Q3 2026",
+    "period": "Q1 2026",
     "confidence": "not_found",
     "source": null
   },
@@ -34,12 +34,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 50000000,
-    "value_high": 150000000,
+    "value_low": 20000000,
+    "value_high": 50000000,
     "currency": "USD",
-    "period": "FY2026",
-    "tier": "3_modeled",
-    "derivation": "Modeled using quick-commerce industry benchmarks (3-5% of gross segment volume) relative to Amazon's overall retail footprint, as standalone marketing disclosures for the Amazon Now brand are subsumed within Amazon's consolidated financial reporting.",
+    "period": "FY2025",
+    "tier": "4_triangulated",
+    "derivation": "Triangulated estimate based on Amazon Now's strategic expansion across 100 cities with over 1,000 micro-fulfillment centers in India, scaled against standard quick-commerce promotional customer acquisition budgets.",
     "source": null
   },
   "trend_history": {
@@ -190,19 +190,11 @@
   },
   "business_updates": [
     {
-      "headline": "Amazon reported Q3 2026 net revenue of $201.944 billion, up 12% year-over-year, with operating income of $28.076 billion.",
-      "date": "2026-11-06",
+      "headline": "Amazon Now orders growing 25% month on month: CEO Andy Jassy in Q1 earnings call",
+      "date": "unknown",
       "source": {
-        "name": "Medium",
-        "url": "https://amir-raza@medium.com/@astrology.terminalfinance/amazon-amzn-stock-analysis-2027-earnings-aws-cloud-growth-ai-spending-and-valuation-91cdb9ef4c67"
-      }
-    },
-    {
-      "headline": "Amazon reported Q2 2026 revenue of $200.6 billion, up 20% year-over-year, and raised its 2026 cash CapEx guidance to $220 billion.",
-      "date": "2026-07-30",
-      "source": {
-        "name": "Simply Wall St",
-        "url": "https://simplywall.st/stocks/us/retail/nasdaq-amzn/amazoncom"
+        "name": "The Economic Times",
+        "url": "https://m.economictimes.com/topic/amazon-net-sales/news"
       }
     }
   ]

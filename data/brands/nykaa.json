@@ -4,64 +4,59 @@
   "parent": "FSN E-Commerce Ventures Ltd.",
   "entity_type": "public_standalone",
   "category": "E-commerce / Beauty",
-  "description": "Nykaa is an Indian e-commerce platform specializing in beauty, wellness, and fashion products, operated by parent company FSN E-Commerce Ventures Ltd.",
-  "last_refreshed": "2026-12-30T11:18:42.766Z",
+  "description": "Nykaa is an Indian e-commerce retailer specializing in beauty, personal care, and fashion products, operated by listed parent company FSN E-Commerce Ventures Ltd.",
+  "last_refreshed": "2027-01-02T11:00:57.103Z",
   "stock": {
     "applicable": true,
-    "value": 265.2,
+    "value": 388.25,
     "currency": "INR",
     "ticker": "NYKAA.NS",
     "as_of": null,
-    "note": "Reflects parent company FSN E-Commerce Ventures Ltd. stock price on NSE",
+    "note": "Reflects parent entity FSN E-Commerce Ventures Ltd.",
     "confidence": "disclosed"
   },
   "revenue": {
-    "value": 100220000000,
+    "value": 30060400000,
     "currency": "INR",
-    "period": "FY2026",
+    "period": "Q2 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "IndianRetailer.com",
-      "url": "https://www.linkedin.com/posts/indianretailer_retail-businessnews-market-activity-7469342406002376719-jVPc",
+      "name": "Ticker Finology",
+      "url": "https://ticker.finology.in/discover/market-update/nykaa-q2-fy27-results-analysis",
       "date": "unknown"
     }
   },
   "operating_profit": {
-    "value": 2360000000,
+    "value": 2630000000,
     "currency": "INR",
-    "period": "Q1 FY27",
+    "period": "Q2 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "Investing.com",
-      "url": "https://ng.investing.com/news/transcripts/earnings-call-transcript-nykaa-q1-2026-growth-accelerates-as-stock-eases-93CH-2636702",
+      "name": "Ticker Finology",
+      "url": "https://ticker.finology.in/discover/market-update/nykaa-q2-fy27-results-analysis",
       "date": "unknown"
     }
   },
   "expenses": {
     "breakdown": [
       {
-        "label": "Marketing & S&D Spend (Q1 FY27)",
-        "value": 4120000000,
-        "confidence": "disclosed"
-      },
-      {
-        "label": "Marketing Expenses (Q2 FY26)",
-        "value": 3680000000,
+        "label": "Marketing and sales distribution costs",
+        "value": 3800000000,
         "confidence": "disclosed"
       }
     ],
     "confidence": "disclosed"
   },
   "marketing_spend": {
-    "value_low": 4120000000,
-    "value_high": 4120000000,
+    "value_low": 3800000000,
+    "value_high": 3800000000,
     "currency": "INR",
     "period": "Q1 FY27",
     "tier": "1_disclosed",
-    "derivation": "Disclosed directly in Q1 FY27 earnings disclosures as ₹412 crore for Marketing & S&D Spend, representing 14.8% of operating revenue.",
+    "derivation": "Disclosed in BSE investor presentation filing for Q1 FY27 where marketing and sales distribution costs were reported at ₹380 crore.",
     "source": {
-      "name": "Storyboard18",
-      "url": "https://www.linkedin.com/posts/brandstoryboard_nykaa-q1fy27-earnings-activity-7490383583346614272-gI9C",
+      "name": "LinkedIn / BSE Investor Presentation",
+      "url": "https://www.linkedin.com/pulse/nykaa-steps-up-adex-26-amid-creator-led-marketing-push-shriram-d7ltc",
       "date": "unknown"
     }
   },
@@ -137,11 +132,15 @@
       },
       {
         "date": "Q2 FY26",
-        "value": 261.95
+        "value": 265.3
       },
       {
         "date": "Q3 FY26",
         "value": 355.1
+      },
+      {
+        "date": "Recent",
+        "value": 388.25
       }
     ],
     "revenue": [
@@ -206,6 +205,10 @@
         "value": 23459800000
       },
       {
+        "period": "Q2 FY27",
+        "value": 30060400000
+      },
+      {
         "period": "Q3 FY2026",
         "value": 30060400000
       },
@@ -229,19 +232,19 @@
   },
   "business_updates": [
     {
-      "headline": "Nykaa Crosses $1 Billion Revenue Milestone in FY26",
+      "headline": "Nykaa parent FSN E-Commerce Ventures completes 82% acquisition in Simply Nam Beauty",
       "date": "unknown",
       "source": {
-        "name": "IndianRetailer.com",
-        "url": "https://www.linkedin.com/posts/indianretailer_retail-businessnews-market-activity-7469342406002376719-jVPc"
+        "name": "Financial Express",
+        "url": "https://www.financialexpress.com/business/industry/nykaa-parent-fsn-e-commerce-ventures-completes-82-acquisition-in-simply-nam-beauty/4400060/lite"
       }
     },
     {
-      "headline": "Nykaa Q1 FY27: 227% PAT Growth, Higher Marketing Spends",
+      "headline": "Nykaa Q2 FY27 Net Profit Surges 207% YoY to ₹101.19 Crore",
       "date": "unknown",
       "source": {
-        "name": "Storyboard18",
-        "url": "https://www.linkedin.com/posts/brandstoryboard_nykaa-q1fy27-earnings-activity-7490383583346614272-gI9C"
+        "name": "Ticker Finology",
+        "url": "https://ticker.finology.in/discover/market-update/nykaa-q2-fy27-results-analysis"
       }
     }
   ]

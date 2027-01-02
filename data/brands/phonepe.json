@@ -4,32 +4,32 @@
   "parent": "PhonePe Pvt Ltd",
   "entity_type": "india_private_registered",
   "category": "Fintech",
-  "description": "PhonePe is an Indian digital payments and financial services platform majority-owned by Walmart.",
-  "last_refreshed": "2026-12-30T11:18:12.187Z",
+  "description": "PhonePe is an Indian digital payments and fintech platform majority-owned by Walmart.",
+  "last_refreshed": "2027-01-02T11:00:12.602Z",
   "stock": {
     "applicable": false,
     "value": null,
     "currency": "INR",
     "ticker": null,
     "as_of": null,
-    "note": "Privately held and majority-owned by Walmart; currently preparing for an IPO in Q1 2027.",
+    "note": "Not separately listed; preparing for an IPO between January and March 2027.",
     "confidence": "not_applicable"
   },
   "revenue": {
-    "value": 48890000000,
+    "value": 4889,
     "currency": "INR",
-    "period": "H1 FY2027",
+    "period": "H1 FY27",
     "confidence": "disclosed",
     "source": {
-      "name": "CEOWORLD magazine",
-      "url": "https://ceoworld.biz/2026/12/09/phonepe-posts-first-consolidated-profit-as-walmart-revives-15-billion-ipo",
+      "name": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351",
       "date": "2026-12-09"
     }
   },
   "operating_profit": {
-    "value": 201200000,
+    "value": 1120,
     "currency": "INR",
-    "period": "H1 FY2027",
+    "period": "H1 FY27",
     "confidence": "disclosed",
     "source": {
       "name": "CEOWORLD magazine",
@@ -42,12 +42,12 @@
     "confidence": "not_found"
   },
   "marketing_spend": {
-    "value_low": 7333500000,
-    "value_high": 9778000000,
+    "value_low": 489,
+    "value_high": 733,
     "currency": "INR",
-    "period": "H1 FY2027",
+    "period": "H1 FY27",
     "tier": "3_modeled",
-    "derivation": "Modeled as 15% to 20% of reported H1 FY2027 revenue (₹4,889 crore), aligned with standard marketing-to-revenue expense ratios for major Indian fintech platforms.",
+    "derivation": "Modeled by applying a category-typical fintech marketing-to-revenue ratio of 10% to 15% against reported H1 FY27 revenue from operations of Rs 4,889 crore.",
     "source": null
   },
   "trend_history": {
@@ -99,37 +99,29 @@
       },
       {
         "period": "H1 FY26",
-        "value": 39140000000
+        "value": 3914
       },
       {
         "period": "H1 FY27",
-        "value": 48890000000
+        "value": 4889
       }
     ]
   },
   "business_updates": [
     {
-      "headline": "PhonePe reports first-ever consolidated net profit of ₹201.2 crore in H1 FY27",
+      "headline": "PhonePe reports first consolidated net profit of Rs 201 crore in H1 FY27",
+      "date": "2026-12-09",
+      "source": {
+        "name": "Channel NewsAsia",
+        "url": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351"
+      }
+    },
+    {
+      "headline": "PhonePe revives IPO plans targeting $12 billion to $15 billion valuation in Q1 2027",
       "date": "2026-12-09",
       "source": {
         "name": "CEOWORLD magazine",
         "url": "https://ceoworld.biz/2026/12/09/phonepe-posts-first-consolidated-profit-as-walmart-revives-15-billion-ipo"
-      }
-    },
-    {
-      "headline": "PhonePe revives IPO plans targeting $12–15 billion valuation ahead of Q1 2027 market debut",
-      "date": "2026-12-09",
-      "source": {
-        "name": "Orissa POST Live",
-        "url": "https://x.com/OrissaPOSTLive/status/2130541225489150428"
-      }
-    },
-    {
-      "headline": "PhonePe lending revenue grows 143% to ₹902 crore as merchant services drive H1 FY27 growth",
-      "date": "2026-12-09",
-      "source": {
-        "name": "YourStory",
-        "url": "https://x.com/YourStoryCo/status/2130546899728142659"
       }
     }
   ]
